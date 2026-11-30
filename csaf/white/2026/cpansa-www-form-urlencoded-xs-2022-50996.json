@@ -1,0 +1,135 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "WWW::Form::UrlEncoded::XS versions before 0.28 for Perl write past the end of the Perl argument stack when parse_urlencoded returns many pairs.\n\nparse_urlencoded returns its result as a list, pushing each decoded key and value onto the argument stack without first extending the stack to fit them. parse_urlencoded_arrayref returns an array reference and is not affected.\n\nA remote client that sends a query string or request body with many pairs to an application parsing it with parse_urlencoded can corrupt memory and crash the process.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-WWW-Form-UrlEncoded-XS-2022-50996 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-www-form-urlencoded-xs-2022-50996.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/kazeburo/WWW-Form-UrlEncoded-XS/commit/9c14314c51f5745da316286131df49d5a53c0bdc.patch",
+            "url": "https://github.com/kazeburo/WWW-Form-UrlEncoded-XS/commit/9c14314c51f5745da316286131df49d5a53c0bdc.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/kazeburo/WWW-Form-UrlEncoded-XS/issues/6",
+            "url": "https://github.com/kazeburo/WWW-Form-UrlEncoded-XS/issues/6"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/kazeburo/WWW-Form-UrlEncoded-XS/pull/8",
+            "url": "https://github.com/kazeburo/WWW-Form-UrlEncoded-XS/pull/8"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/KAZEBURO/WWW-Form-UrlEncoded-XS-0.28/changes",
+            "url": "https://metacpan.org/release/KAZEBURO/WWW-Form-UrlEncoded-XS-0.28/changes"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2022-50996 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-50996"
+         }
+      ],
+      "title": "WWW-Form-UrlEncoded-XS vulnerability",
+      "tracking": {
+         "current_release_date": "2026-11-25T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-WWW-Form-UrlEncoded-XS-2022-50996",
+         "initial_release_date": "2026-11-25T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-11-25T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<0.28",
+                  "product": {
+                     "name": "WWW-Form-UrlEncoded-XS less than 0.28",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/WWW-Form-UrlEncoded-XS"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.28",
+                  "product": {
+                     "name": "WWW-Form-UrlEncoded-XS greater than or equal 0.28",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/WWW-Form-UrlEncoded-XS"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "WWW-Form-UrlEncoded-XS"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2022-50996",
+         "cwe": {
+            "id": "CWE-787",
+            "name": "Out-of-bounds Write"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "WWW::Form::UrlEncoded::XS versions before 0.28 for Perl write past the end of the Perl argument stack when parse_urlencoded returns many pairs.\n\nparse_urlencoded returns its result as a list, pushing each decoded key and value onto the argument stack without first extending the stack to fit them. parse_urlencoded_arrayref returns an array reference and is not affected.\n\nA remote client that sends a query string or request body with many pairs to an application parsing it with parse_urlencoded can corrupt memory and crash the process.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         }
+      }
+   ]
+}

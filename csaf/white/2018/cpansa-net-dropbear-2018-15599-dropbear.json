@@ -1,0 +1,152 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "critical"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "The recv_msg_userauth_request function in svr-auth.c in Dropbear through 2018.76 is prone to a user enumeration vulnerability because username validity affects how fields in SSH_MSG_USERAUTH messages are handled, a similar issue to CVE-2018-15473 in an unrelated codebase.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Net-Dropbear-2018-15599-dropbear JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2018/cpansa-net-dropbear-2018-15599-dropbear.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/ATRODO/Net-Dropbear-0.15/changes",
+            "url": "https://metacpan.org/release/ATRODO/Net-Dropbear-0.15/changes"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.ucc.gu.uwa.edu.au/pipermail/dropbear/2018q3/002108.html",
+            "url": "http://lists.ucc.gu.uwa.edu.au/pipermail/dropbear/2018q3/002108.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.ucc.gu.uwa.edu.au/pipermail/dropbear/2018q3/002109.html",
+            "url": "http://lists.ucc.gu.uwa.edu.au/pipermail/dropbear/2018q3/002109.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.debian.org/debian-lts-announce/2018/08/msg00026.html",
+            "url": "https://lists.debian.org/debian-lts-announce/2018/08/msg00026.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://matt.ucc.asn.au/dropbear/CHANGES",
+            "url": "https://matt.ucc.asn.au/dropbear/CHANGES"
+         },
+         {
+            "category": "external",
+            "summary": "https://old.reddit.com/r/blackhat/comments/97ywnm/openssh_username_enumeration/e4e05n2/",
+            "url": "https://old.reddit.com/r/blackhat/comments/97ywnm/openssh_username_enumeration/e4e05n2/"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2018-15599 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-15599"
+         }
+      ],
+      "title": "Net-Dropbear vulnerability",
+      "tracking": {
+         "current_release_date": "2018-08-20T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Net-Dropbear-2018-15599-dropbear",
+         "initial_release_date": "2018-08-20T00:00:00",
+         "revision_history": [
+            {
+               "date": "2018-08-20T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.01|<=0.07",
+                  "product": {
+                     "name": "Net-Dropbear greater than or equal 0.01 and less than or equal 0.07",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Net-Dropbear"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Net-Dropbear"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2018-15599",
+         "cwe": {
+            "id": "CWE-200",
+            "name": "Exposure of Sensitive Information to an Unauthorized Actor"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "The recv_msg_userauth_request function in svr-auth.c in Dropbear through 2018.76 is prone to a user enumeration vulnerability because username validity affects how fields in SSH_MSG_USERAUTH messages are handled, a similar issue to CVE-2018-15473 in an unrelated codebase.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 5.0,
+                  "vectorString": "AV:N/AC:L/Au:N/C:P/I:N/A:N",
+                  "version": "2.0"
+               },
+               "cvss_v3": {
+                  "baseScore": 5.3,
+                  "baseSeverity": "MEDIUM",
+                  "vectorString": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+                  "version": "3.0"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

@@ -1,0 +1,125 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Crypt::JWT versions before 0.024 for Perl skip issuer, subject, audience and JWT ID checks when the claim is absent or the option is a plain string.\n\ndecode_jwt runs the verify_iss, verify_sub, verify_aud and verify_jti checks only when the token carries the claim, and honours an option only as a Regexp or CODE reference. Any other value, such as verify_aud => 'myapp', is ignored.\n\nAn application that relies on these checks accepts a validly signed token meant for a different issuer, subject or audience.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Crypt-JWT-2018-25445 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-crypt-jwt-2018-25445.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/DCIT/perl-Crypt-JWT/commit/b0578979b012fd5ce57be2038a3cda1b3e65ae97.patch",
+            "url": "https://github.com/DCIT/perl-Crypt-JWT/commit/b0578979b012fd5ce57be2038a3cda1b3e65ae97.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/MIK/Crypt-JWT-0.024/changes",
+            "url": "https://metacpan.org/release/MIK/Crypt-JWT-0.024/changes"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2018-25445 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-25445"
+         }
+      ],
+      "title": "Crypt-JWT vulnerability",
+      "tracking": {
+         "current_release_date": "2026-11-25T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Crypt-JWT-2018-25445",
+         "initial_release_date": "2026-11-25T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-11-25T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<0.024",
+                  "product": {
+                     "name": "Crypt-JWT less than 0.024",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Crypt-JWT"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.024",
+                  "product": {
+                     "name": "Crypt-JWT greater than or equal 0.024",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Crypt-JWT"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Crypt-JWT"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2018-25445",
+         "cwe": {
+            "id": "CWE-636",
+            "name": "Not Failing Securely ('Failing Open')"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Crypt::JWT versions before 0.024 for Perl skip issuer, subject, audience and JWT ID checks when the claim is absent or the option is a plain string.\n\ndecode_jwt runs the verify_iss, verify_sub, verify_aud and verify_jti checks only when the token carries the claim, and honours an option only as a Regexp or CODE reference. Any other value, such as verify_aud => 'myapp', is ignored.\n\nAn application that relies on these checks accepts a validly signed token meant for a different issuer, subject or audience.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         }
+      }
+   ]
+}

@@ -1,0 +1,130 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "WWW::Form::UrlEncoded::XS versions before 0.27 for Perl read one byte before the input buffer when parsing an empty string.\n\nparse_urlencoded and parse_urlencoded_arrayref check for a trailing \"&\" or \";\" by reading the last byte of the input, without first checking that the input has any bytes.\n\nA remote client that sends an empty query string or request body to an application parsing it with this module can crash the process.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-WWW-Form-UrlEncoded-XS-2022-50995 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-www-form-urlencoded-xs-2022-50995.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/kazeburo/WWW-Form-UrlEncoded-XS/commit/3a0a35e7509b42667b19ee027807253adaf07333.patch",
+            "url": "https://github.com/kazeburo/WWW-Form-UrlEncoded-XS/commit/3a0a35e7509b42667b19ee027807253adaf07333.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/kazeburo/WWW-Form-UrlEncoded-XS/pull/7",
+            "url": "https://github.com/kazeburo/WWW-Form-UrlEncoded-XS/pull/7"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/KAZEBURO/WWW-Form-UrlEncoded-XS-0.27/changes",
+            "url": "https://metacpan.org/release/KAZEBURO/WWW-Form-UrlEncoded-XS-0.27/changes"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2022-50995 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-50995"
+         }
+      ],
+      "title": "WWW-Form-UrlEncoded-XS vulnerability",
+      "tracking": {
+         "current_release_date": "2026-11-25T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-WWW-Form-UrlEncoded-XS-2022-50995",
+         "initial_release_date": "2026-11-25T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-11-25T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<0.27",
+                  "product": {
+                     "name": "WWW-Form-UrlEncoded-XS less than 0.27",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/WWW-Form-UrlEncoded-XS"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.27",
+                  "product": {
+                     "name": "WWW-Form-UrlEncoded-XS greater than or equal 0.27",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/WWW-Form-UrlEncoded-XS"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "WWW-Form-UrlEncoded-XS"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2022-50995",
+         "cwe": {
+            "id": "CWE-127",
+            "name": "Buffer Under-read"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "WWW::Form::UrlEncoded::XS versions before 0.27 for Perl read one byte before the input buffer when parsing an empty string.\n\nparse_urlencoded and parse_urlencoded_arrayref check for a trailing \"&\" or \";\" by reading the last byte of the input, without first checking that the input has any bytes.\n\nA remote client that sends an empty query string or request body to an application parsing it with this module can crash the process.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         }
+      }
+   ]
+}

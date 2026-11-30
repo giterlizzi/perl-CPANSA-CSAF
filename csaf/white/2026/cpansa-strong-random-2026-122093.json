@@ -1,0 +1,151 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Strong::Random versions through 0.96 for Perl allow every later rand output to be predicted from three earlier ones.\n\nThe generator keeps its state in a single number. Each call multiplies the state by a factor derived from it, and the returned digits encode that factor, so three consecutive outputs determine the state however the generator was seeded. Outputs are also biased: the first digit after the decimal point is never zero, so rand(256) never returns 1 to 24.\n\nAn attacker who sees three consecutive outputs can predict the tokens, passwords or key bytes that the same object later issues to other users.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Strong-Random-2026-122093 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-strong-random-2026-122093.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/TRUNAEV/Strong-Random-0.96/source/lib/Strong/Random.pm",
+            "url": "https://metacpan.org/release/TRUNAEV/Strong-Random-0.96/source/lib/Strong/Random.pm"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2026/11/25/1",
+            "url": "http://www.openwall.com/lists/oss-security/2026/11/25/1"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2026/11/26/2",
+            "url": "http://www.openwall.com/lists/oss-security/2026/11/26/2"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2026/11/27/11",
+            "url": "http://www.openwall.com/lists/oss-security/2026/11/27/11"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2026/11/27/3",
+            "url": "http://www.openwall.com/lists/oss-security/2026/11/27/3"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2026/11/27/4",
+            "url": "http://www.openwall.com/lists/oss-security/2026/11/27/4"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2026/11/27/5",
+            "url": "http://www.openwall.com/lists/oss-security/2026/11/27/5"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2026/11/27/6",
+            "url": "http://www.openwall.com/lists/oss-security/2026/11/27/6"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2026/11/27/7",
+            "url": "http://www.openwall.com/lists/oss-security/2026/11/27/7"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2026/11/27/8",
+            "url": "http://www.openwall.com/lists/oss-security/2026/11/27/8"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-122093 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122093"
+         }
+      ],
+      "title": "Strong-Random vulnerability",
+      "tracking": {
+         "current_release_date": "2026-11-25T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Strong-Random-2026-122093",
+         "initial_release_date": "2026-11-25T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-11-25T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>0",
+                  "product": {
+                     "name": "Strong-Random greater than 0",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Strong-Random"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Strong-Random"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-122093",
+         "cwe": {
+            "id": "CWE-327",
+            "name": "Use of a Broken or Risky Cryptographic Algorithm"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Strong::Random versions through 0.96 for Perl allow every later rand output to be predicted from three earlier ones.\n\nThe generator keeps its state in a single number. Each call multiplies the state by a factor derived from it, and the returned digits encode that factor, so three consecutive outputs determine the state however the generator was seeded. Outputs are also biased: the first digit after the decimal point is never zero, so rand(256) never returns 1 to 24.\n\nAn attacker who sees three consecutive outputs can predict the tokens, passwords or key bytes that the same object later issues to other users.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         }
+      }
+   ]
+}

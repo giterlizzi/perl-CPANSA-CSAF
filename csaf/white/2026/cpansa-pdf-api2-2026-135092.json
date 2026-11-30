@@ -1,0 +1,130 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "PDF::API2 versions before 2.049 for Perl allow unbounded recursion via circular cross-reference chains in readxrtr.\n\nWhen a PDF is opened, readxrtr reads each cross-reference table and calls itself on the offset in the trailer's /Prev entry. Nothing records which offsets it has already read, so a /Prev entry pointing back to an earlier table, or to its own, makes it recurse without end.\n\nAn attacker who supplies a crafted PDF can cause a denial of service in any application that opens it.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-PDF-API2-2026-135092 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-pdf-api2-2026-135092.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/ssimms/pdfapi2/commit/70a5ab29638bd92205ecc5186ca8728609f0f706.patch",
+            "url": "https://github.com/ssimms/pdfapi2/commit/70a5ab29638bd92205ecc5186ca8728609f0f706.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/SSIMMS/PDF-API2-2.049/changes",
+            "url": "https://metacpan.org/release/SSIMMS/PDF-API2-2.049/changes"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2026/11/25/12",
+            "url": "http://www.openwall.com/lists/oss-security/2026/11/25/12"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-135092 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135092"
+         }
+      ],
+      "title": "PDF-API2 vulnerability",
+      "tracking": {
+         "current_release_date": "2026-11-25T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-PDF-API2-2026-135092",
+         "initial_release_date": "2026-11-25T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-11-25T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<2.049",
+                  "product": {
+                     "name": "PDF-API2 less than 2.049",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/PDF-API2"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=2.049",
+                  "product": {
+                     "name": "PDF-API2 greater than or equal 2.049",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/PDF-API2"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "PDF-API2"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-135092",
+         "cwe": {
+            "id": "CWE-674",
+            "name": "Uncontrolled Recursion"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "PDF::API2 versions before 2.049 for Perl allow unbounded recursion via circular cross-reference chains in readxrtr.\n\nWhen a PDF is opened, readxrtr reads each cross-reference table and calls itself on the offset in the trailer's /Prev entry. Nothing records which offsets it has already read, so a /Prev entry pointing back to an earlier table, or to its own, makes it recurse without end.\n\nAn attacker who supplies a crafted PDF can cause a denial of service in any application that opens it.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         }
+      }
+   ]
+}

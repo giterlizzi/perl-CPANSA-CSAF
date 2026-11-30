@@ -1,0 +1,222 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "critical"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream. Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.0 to the latest available version: 1.0.10 or 1.1.1 or 1.2.1.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-IO-Compress-Brotli-2026-111497-brotli JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-io-compress-brotli-2026-111497-brotli.json"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2026/10/23/25",
+            "url": "http://www.openwall.com/lists/oss-security/2026/10/23/25"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2026/10/24/6",
+            "url": "http://www.openwall.com/lists/oss-security/2026/10/24/6"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2026/10/26/12",
+            "url": "http://www.openwall.com/lists/oss-security/2026/10/26/12"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2026/10/26/13",
+            "url": "http://www.openwall.com/lists/oss-security/2026/10/26/13"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2026/10/26/16",
+            "url": "http://www.openwall.com/lists/oss-security/2026/10/26/16"
+         },
+         {
+            "category": "external",
+            "summary": "https://broccoli2shell.com",
+            "url": "https://broccoli2shell.com"
+         },
+         {
+            "category": "external",
+            "summary": "https://cert-portal.siemens.com/productcert/html/ssa-045512.html",
+            "url": "https://cert-portal.siemens.com/productcert/html/ssa-045512.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://cert-portal.siemens.com/productcert/html/ssa-443410.html",
+            "url": "https://cert-portal.siemens.com/productcert/html/ssa-443410.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://cert-portal.siemens.com/productcert/html/ssa-898633.html",
+            "url": "https://cert-portal.siemens.com/productcert/html/ssa-898633.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://ellio.tech/en/blog/node2shell-cve-2026-111497-rce-on-stock-nodejs-builds/",
+            "url": "https://ellio.tech/en/blog/node2shell-cve-2026-111497-rce-on-stock-nodejs-builds/"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/advisories/GHSA-9v8h-qqgm-4m35",
+            "url": "https://github.com/advisories/GHSA-9v8h-qqgm-4m35"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/andybalholm/brotli/releases/tag/v1.2.7",
+            "url": "https://github.com/andybalholm/brotli/releases/tag/v1.2.7"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/dotnet/announcements/issues/494",
+            "url": "https://github.com/dotnet/announcements/issues/494"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/google/brotli/releases/tag/v1.0.10",
+            "url": "https://github.com/google/brotli/releases/tag/v1.0.10"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/google/brotli/releases/tag/v1.1.1",
+            "url": "https://github.com/google/brotli/releases/tag/v1.1.1"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/google/brotli/releases/tag/v1.2.1",
+            "url": "https://github.com/google/brotli/releases/tag/v1.2.1"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.debian.org/debian-lts-announce/2026/10/msg00049.html",
+            "url": "https://lists.debian.org/debian-lts-announce/2026/10/msg00049.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://nodejs.org/en/blog/vulnerability/october-2026-security-releases#nodejs-brotli-decoder-out-of-bounds-write-permits-remote-code-execution-cve-2026-111497---high",
+            "url": "https://nodejs.org/en/blog/vulnerability/october-2026-security-releases#nodejs-brotli-decoder-out-of-bounds-write-permits-remote-code-execution-cve-2026-111497---high"
+         },
+         {
+            "category": "external",
+            "summary": "https://patchtheplanet.org/brotli",
+            "url": "https://patchtheplanet.org/brotli"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.aikido.dev/blog/node2shell-nodejs-brotli-rce-cve-2026-111497",
+            "url": "https://www.aikido.dev/blog/node2shell-nodejs-brotli-rce-cve-2026-111497"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-111497",
+            "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-111497"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-111497 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
+         }
+      ],
+      "title": "IO-Compress-Brotli vulnerability",
+      "tracking": {
+         "current_release_date": "2026-10-22T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-IO-Compress-Brotli-2026-111497-brotli",
+         "initial_release_date": "2026-10-22T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-10-22T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/0.004001",
+                  "product": {
+                     "name": "IO-Compress-Brotli equal 0.004001",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/IO-Compress-Brotli"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "IO-Compress-Brotli"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-111497",
+         "cwe": {
+            "id": "CWE-252",
+            "name": "Unchecked Return Value"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.\n\n\n\n\n\nUsers need to update any Brotli libraries or binaries between 1.0.3 through 1.2.0 to the latest available version: 1.0.10 or 1.1.1 or 1.2.1.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v3": {
+                  "baseScore": 9.8,
+                  "baseSeverity": "CRITICAL",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

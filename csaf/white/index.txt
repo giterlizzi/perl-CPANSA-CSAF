@@ -8,9 +8,11 @@
 2026/cpansa-yaml-2017-20285.json
 2026/cpansa-xs-parse-keyword-2026-85644.json
 2026/cpansa-xs-libbrotli-2026-115946.json
+2026/cpansa-xs-libbrotli-2026-111497-brotli.json
 2026/cpansa-xml-sig-2026-9487.json
 2026/cpansa-xml-sig-2026-9390.json
 2026/cpansa-xml-sig-2026-18568.json
+2026/cpansa-xml-sig-2026-134880.json
 2026/cpansa-xml-parser-2006-10003.json
 2026/cpansa-xml-parser-2006-10002.json
 2026/cpansa-xml-libxml-2026-8177.json
@@ -18,6 +20,8 @@
 2026/cpansa-xml-bare-2026-13401.json
 2026/cpansa-www-oauth-2025-40905.json
 2026/cpansa-www-mechanize-cached-2026-8612.json
+2026/cpansa-www-form-urlencoded-xs-2022-50996.json
+2026/cpansa-www-form-urlencoded-xs-2022-50995.json
 2026/cpansa-webdyne-2026-78192.json
 2026/cpansa-webdyne-2026-78191.json
 2026/cpansa-webdyne-2026-78190.json
@@ -45,6 +49,7 @@
 2026/cpansa-text-csv_xs-2026-110753.json
 2026/cpansa-text-csv_xs-2026-110752.json
 2026/cpansa-template-toolkit-2026-5090.json
+2026/cpansa-strong-random-2026-122093.json
 2026/cpansa-string-util-2026-14895.json
 2026/cpansa-storable-2026-57433.json
 2026/cpansa-storable-2017-20230.json
@@ -101,6 +106,7 @@
 2026/cpansa-perl-2026-13221.json
 2026/cpansa-pdf-webkit-2026-17431.json
 2026/cpansa-pdf-webkit-2026-16770.json
+2026/cpansa-pdf-api2-2026-135092.json
 2026/cpansa-pagi-middleware-session-store-cookie-2026-5087.json
 2026/cpansa-oidc-lite-2026-13089.json
 2026/cpansa-net-whois-raw-2026-19954.json
@@ -204,6 +210,7 @@
 2026/cpansa-io-socket-ssl-selfcertificate-2026-97230.json
 2026/cpansa-io-socket-ssl-2026-129892.json
 2026/cpansa-io-socket-ssl-2026-129891.json
+2026/cpansa-io-compress-brotli-2026-111497-brotli.json
 2026/cpansa-io-compress-2026-48962.json
 2026/cpansa-io-compress-2026-48961.json
 2026/cpansa-io-compress-2026-48959.json
@@ -256,6 +263,7 @@
 2026/cpansa-html-formfu-2026-19873.json
 2026/cpansa-html-bare-2026-57073.json
 2026/cpansa-html-bare-2026-13397.json
+2026/cpansa-harfbuzz-shaper-2026-22693-harfbuzz.json
 2026/cpansa-harfbuzz-shaper-2026-0943.json
 2026/cpansa-grid-machine-2026-4851.json
 2026/cpansa-google-auth-2026-74760.json
@@ -361,6 +369,10 @@
 2026/cpansa-crypt-openssl-pkcs12-2026-17510.json
 2026/cpansa-crypt-nacl-sodium-2026-30909.json
 2026/cpansa-crypt-nacl-sodium-2026-2588.json
+2026/cpansa-crypt-jwt-2026-8748.json
+2026/cpansa-crypt-jwt-2026-136796.json
+2026/cpansa-crypt-jwt-2026-136795.json
+2026/cpansa-crypt-jwt-2018-25445.json
 2026/cpansa-crypt-dsa-2026-8704.json
 2026/cpansa-crypt-dsa-2026-8700.json
 2026/cpansa-crypt-dsa-2026-14570.json
@@ -537,6 +549,7 @@
 2024/cpansa-crypt-openssl-rsa-2024-2467.json
 2024/cpansa-bson-xs-2024-6383-libbson.json
 2024/cpansa-bson-xs-2024-6381-libbson.json
+2024/cpansa-bson-xs-2023-0437-libbson.json
 2024/cpansa-app-cpanminus-2024-45321.json
 2023/cpansa-spreadsheet-parseexcel-2023-7101.json
 2023/cpansa-plack-middleware-xsrfblock-20230714-01.json
@@ -884,6 +897,7 @@
 2018/cpansa-perl-2018-18313.json
 2018/cpansa-perl-2018-18312.json
 2018/cpansa-perl-2018-18311.json
+2018/cpansa-net-dropbear-2018-15599-dropbear.json
 2018/cpansa-mysql-admin-2018-14042-bootstrap.json
 2018/cpansa-mysql-admin-2018-14041-bootstrap.json
 2018/cpansa-mysql-admin-2018-14040-bootstrap.json
@@ -995,6 +1009,7 @@
 2016/cpansa-nginx-perl-2016-0747-nginx.json
 2016/cpansa-nginx-perl-2016-0746-nginx.json
 2016/cpansa-nginx-perl-2016-0742-nginx.json
+2016/cpansa-nginx-engine-2016-0747-nginx.json
 2016/cpansa-nginx-engine-2016-0746-nginx.json
 2016/cpansa-nginx-engine-2016-0742-nginx.json
 2016/cpansa-module-provision-2016-1238.json
@@ -1040,6 +1055,7 @@
 2015/cpansa-mt-2013-2184.json
 2015/cpansa-mojolicious-2015-01.json
 2015/cpansa-image-png-simple-2015-8126-libpng.json
+2015/cpansa-image-png-simple-2015-7981-libpng.json
 2015/cpansa-html-scrubber-2015-5667.json
 2015/cpansa-git-xs-x-libgit2-2015-0001-libgit2.json
 2015/cpansa-git-raw-x-libgit2-2015-0001-libgit2.json
@@ -1052,7 +1068,9 @@
 2015/cpansa-dbd-sqlite-2013-7443.json
 2015/cpansa-dbd-mysql-2015-01.json
 2015/cpansa-cppadaptive2-2015-8126-libpng.json
+2015/cpansa-cppadaptive2-2015-7981-libpng.json
 2015/cpansa-cppadaptive1-2015-8126-libpng.json
+2015/cpansa-cppadaptive1-2015-7981-libpng.json
 2015/cpansa-alien-svn-2015-3187-svn.json
 2015/cpansa-alien-svn-2015-0251-subversion.json
 2015/cpansa-alien-svn-2015-0248-subversion.json
@@ -1240,6 +1258,7 @@
 2008/cpansa-tcl-2007-6067-tcl.json
 2008/cpansa-tcl-2007-4772-tcl.json
 2008/cpansa-perlbal-2008-1652.json
+2008/cpansa-perl6-pugs-2008-2371-libpcre.json
 2008/cpansa-perl-2008-1927.json
 2008/cpansa-net-snmp-2008-2292.json
 2008/cpansa-net-dns-2008-01.json
