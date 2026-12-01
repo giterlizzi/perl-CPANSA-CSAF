@@ -1,0 +1,132 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "medium"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "LibTomCrypt through 1.18.1 allows a memory-cache side-channel attack on ECDSA signatures, aka the Return Of the Hidden Number Problem or ROHNP. To discover an ECDSA key, the attacker needs access to either the local machine or a different virtual machine on the same physical host.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Net-Dropbear-2018-12437-libtomcrypt JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2018/cpansa-net-dropbear-2018-12437-libtomcrypt.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.nccgroup.trust/us/our-research/technical-advisory-return-of-the-hidden-number-problem/",
+            "url": "https://www.nccgroup.trust/us/our-research/technical-advisory-return-of-the-hidden-number-problem/"
+         },
+         {
+            "category": "external",
+            "summary": "https://security.gentoo.org/glsa/202007-53",
+            "url": "https://security.gentoo.org/glsa/202007-53"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2018-12437 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-12437"
+         }
+      ],
+      "title": "Net-Dropbear vulnerability",
+      "tracking": {
+         "current_release_date": "2018-06-15T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Net-Dropbear-2018-12437-libtomcrypt",
+         "initial_release_date": "2018-06-15T00:00:00",
+         "revision_history": [
+            {
+               "date": "2018-06-15T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.11|<=0.13",
+                  "product": {
+                     "name": "Net-Dropbear greater than or equal 0.11 and less than or equal 0.13",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Net-Dropbear"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Net-Dropbear"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2018-12437",
+         "cwe": {
+            "id": "CWE-200",
+            "name": "Exposure of Sensitive Information to an Unauthorized Actor"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "LibTomCrypt through 1.18.1 allows a memory-cache side-channel attack on ECDSA signatures, aka the Return Of the Hidden Number Problem or ROHNP. To discover an ECDSA key, the attacker needs access to either the local machine or a different virtual machine on the same physical host.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 1.9,
+                  "vectorString": "AV:L/AC:M/Au:N/C:P/I:N/A:N",
+                  "version": "2.0"
+               },
+               "cvss_v3": {
+                  "baseScore": 4.9,
+                  "baseSeverity": "MEDIUM",
+                  "vectorString": "CVSS:3.1/AV:P/AC:H/PR:N/UI:N/S:C/C:H/I:N/A:N",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

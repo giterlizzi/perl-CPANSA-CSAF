@@ -1,0 +1,130 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Net::WoRMS versions before 1.901 for Perl allow SQL injection via SOAP response fields in the SQL output of printRecord.\n\nNet::WoRMS is a tool for querying the World Register of Marine Species (WoRMS).\n\nThe SQL output format writes each record from the WoRMS SOAP service as an INSERT statement. String values escape ' as \\', which standard SQL does not treat as an escape, and backslashes are left as they are. The AphiaID and valid_AphiaID values are written unquoted with no numeric check. The default endpoint uses plain HTTP.\n\nAn attacker who controls the SOAP response, including anyone on the network path to the default endpoint, can run arbitrary SQL when the generated script is loaded into a database.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Net-WoRMS-2026-137097 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-net-worms-2026-137097.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/HUCKFINN/Net-WoRMS-1.901/diff/HUCKFINN/Net-WoRMS-1.9",
+            "url": "https://metacpan.org/release/HUCKFINN/Net-WoRMS-1.901/diff/HUCKFINN/Net-WoRMS-1.9"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/HUCKFINN/Net-WoRMS-1.901/source/CHANGELOG",
+            "url": "https://metacpan.org/release/HUCKFINN/Net-WoRMS-1.901/source/CHANGELOG"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2026/11/30/23",
+            "url": "http://www.openwall.com/lists/oss-security/2026/11/30/23"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-137097 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137097"
+         }
+      ],
+      "title": "Net-WoRMS vulnerability",
+      "tracking": {
+         "current_release_date": "2026-11-30T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Net-WoRMS-2026-137097",
+         "initial_release_date": "2026-11-30T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-11-30T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<1.901",
+                  "product": {
+                     "name": "Net-WoRMS less than 1.901",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Net-WoRMS"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=1.901",
+                  "product": {
+                     "name": "Net-WoRMS greater than or equal 1.901",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Net-WoRMS"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Net-WoRMS"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-137097",
+         "cwe": {
+            "id": "CWE-89",
+            "name": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Net::WoRMS versions before 1.901 for Perl allow SQL injection via SOAP response fields in the SQL output of printRecord.\n\nNet::WoRMS is a tool for querying the World Register of Marine Species (WoRMS).\n\nThe SQL output format writes each record from the WoRMS SOAP service as an INSERT statement. String values escape ' as \\', which standard SQL does not treat as an escape, and backslashes are left as they are. The AphiaID and valid_AphiaID values are written unquoted with no numeric check. The default endpoint uses plain HTTP.\n\nAn attacker who controls the SOAP response, including anyone on the network path to the default endpoint, can run arbitrary SQL when the generated script is loaded into a database.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         }
+      }
+   ]
+}

@@ -1,0 +1,125 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "FindBin::libs versions from 4.1.0 before 5.4.0 for Perl add the current directory to LD_LIBRARY_PATH with the ld_lib option.\n\nWhen LD_LIBRARY_PATH is unset, ld_lib sets it to the directories found followed by a trailing colon. The dynamic linker reads the empty element after it as the current directory. The option exists only in the module installed on Perl 5.40 and later.\n\nA local attacker who can write to the working directory of a program the script runs can plant a shared library that runs as the script's user.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-FindBin-libs-2026-120359 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-findbin-libs-2026-120359.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://gitlab.com/lembark/findbin-libs/-/commit/9cf0a05e97f56899f125d53b9a5e87ea265c9179.patch",
+            "url": "https://gitlab.com/lembark/findbin-libs/-/commit/9cf0a05e97f56899f125d53b9a5e87ea265c9179.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/LEMBARK/FindBin-libs-v5.4.0/changes",
+            "url": "https://metacpan.org/release/LEMBARK/FindBin-libs-v5.4.0/changes"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-120359 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120359"
+         }
+      ],
+      "title": "FindBin-libs vulnerability",
+      "tracking": {
+         "current_release_date": "2026-11-30T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-FindBin-libs-2026-120359",
+         "initial_release_date": "2026-11-30T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-11-30T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=4.1.0|<5.4.0",
+                  "product": {
+                     "name": "FindBin-libs greater than or equal 4.1.0 and less than 5.4.0",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/FindBin-libs"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=5.4.0",
+                  "product": {
+                     "name": "FindBin-libs greater than or equal 5.4.0",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/FindBin-libs"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "FindBin-libs"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-120359",
+         "cwe": {
+            "id": "CWE-427",
+            "name": "Uncontrolled Search Path Element"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "FindBin::libs versions from 4.1.0 before 5.4.0 for Perl add the current directory to LD_LIBRARY_PATH with the ld_lib option.\n\nWhen LD_LIBRARY_PATH is unset, ld_lib sets it to the directories found followed by a trailing colon. The dynamic linker reads the empty element after it as the current directory. The option exists only in the module installed on Perl 5.40 and later.\n\nA local attacker who can write to the working directory of a program the script runs can plant a shared library that runs as the script's user.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         }
+      }
+   ]
+}

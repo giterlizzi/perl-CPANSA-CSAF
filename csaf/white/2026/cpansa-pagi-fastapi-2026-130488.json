@@ -1,0 +1,125 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "PAGI::FastAPI versions from 1.0.0 before 1.4.0 for Perl serve requests without registered authentication or CSRF middleware in applications built with to_app.\n\nadd_middleware keeps middleware objects in a separate stack. These include PAGI::Middleware classes such as Auth::Basic, and the CSRF middleware that enable_csrf installs. to_app, the entry point the documentation deploys with, never applies that stack, and nothing warns that the middleware does not run. Middleware registered as a code reference is unaffected.\n\nA remote attacker can call protected routes without credentials and forge cross-site state-changing requests.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-PAGI-FastAPI-2026-130488 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-pagi-fastapi-2026-130488.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/MANWAR/PAGI-FastAPI-v1.4.0/changes",
+            "url": "https://metacpan.org/release/MANWAR/PAGI-FastAPI-v1.4.0/changes"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2026/11/29/5",
+            "url": "http://www.openwall.com/lists/oss-security/2026/11/29/5"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-130488 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130488"
+         }
+      ],
+      "title": "PAGI-FastAPI vulnerability",
+      "tracking": {
+         "current_release_date": "2026-11-29T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-PAGI-FastAPI-2026-130488",
+         "initial_release_date": "2026-11-29T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-11-29T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=1.0.0|<1.4.0",
+                  "product": {
+                     "name": "PAGI-FastAPI greater than or equal 1.0.0 and less than 1.4.0",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/PAGI-FastAPI"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=1.4.0",
+                  "product": {
+                     "name": "PAGI-FastAPI greater than or equal 1.4.0",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/PAGI-FastAPI"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "PAGI-FastAPI"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-130488",
+         "cwe": {
+            "id": "CWE-306",
+            "name": "Missing Authentication for Critical Function"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "PAGI::FastAPI versions from 1.0.0 before 1.4.0 for Perl serve requests without registered authentication or CSRF middleware in applications built with to_app.\n\nadd_middleware keeps middleware objects in a separate stack. These include PAGI::Middleware classes such as Auth::Basic, and the CSRF middleware that enable_csrf installs. to_app, the entry point the documentation deploys with, never applies that stack, and nothing warns that the middleware does not run. Middleware registered as a code reference is unaffected.\n\nA remote attacker can call protected routes without credentials and forge cross-site state-changing requests.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         }
+      }
+   ]
+}

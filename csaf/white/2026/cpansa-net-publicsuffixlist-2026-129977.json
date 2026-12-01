@@ -1,0 +1,125 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Net::PublicSuffixList versions before 0.99_01 for Perl return a public suffix one label too short for hosts under a wildcard rule.\n\nNet::PublicSuffixList looks up host name suffixes from the Mozilla Public Suffix List.\n\nparse_list and add_suffix strip the leading \"*.\" from a wildcard rule and store only the rest, so the rule \"*.ck\" makes \"ck\" the public suffix. In the Public Suffix List format the wildcard matches exactly one label, which makes \"test.ck\" the public suffix of \"b.test.ck\".\n\nAn application that derives registrable domains from the result treats hosts of different registrants, such as \"b.test.ck\" and \"c.test.ck\", as one domain, for example when scoping cookies.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Net-PublicSuffixList-2026-129977 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-net-publicsuffixlist-2026-129977.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/briandfoy/net-publicsuffixlist/commit/7b92f6aa0de2fecccdb7c9161c3bdc6cbdc80349.patch",
+            "url": "https://github.com/briandfoy/net-publicsuffixlist/commit/7b92f6aa0de2fecccdb7c9161c3bdc6cbdc80349.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/BRIANDFOY/Net-PublicSuffixList-1.001/changes",
+            "url": "https://metacpan.org/release/BRIANDFOY/Net-PublicSuffixList-1.001/changes"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-129977 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129977"
+         }
+      ],
+      "title": "Net-PublicSuffixList vulnerability",
+      "tracking": {
+         "current_release_date": "2026-12-01T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Net-PublicSuffixList-2026-129977",
+         "initial_release_date": "2026-12-01T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-12-01T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<0.99_01",
+                  "product": {
+                     "name": "Net-PublicSuffixList less than 0.99_01",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Net-PublicSuffixList"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.99_01",
+                  "product": {
+                     "name": "Net-PublicSuffixList greater than or equal 0.99_01",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Net-PublicSuffixList"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Net-PublicSuffixList"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-129977",
+         "cwe": {
+            "id": "CWE-1023",
+            "name": "Incomplete Comparison with Missing Factors"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Net::PublicSuffixList versions before 0.99_01 for Perl return a public suffix one label too short for hosts under a wildcard rule.\n\nNet::PublicSuffixList looks up host name suffixes from the Mozilla Public Suffix List.\n\nparse_list and add_suffix strip the leading \"*.\" from a wildcard rule and store only the rest, so the rule \"*.ck\" makes \"ck\" the public suffix. In the Public Suffix List format the wildcard matches exactly one label, which makes \"test.ck\" the public suffix of \"b.test.ck\".\n\nAn application that derives registrable domains from the result treats hosts of different registrants, such as \"b.test.ck\" and \"c.test.ck\", as one domain, for example when scoping cookies.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         }
+      }
+   ]
+}

@@ -1,0 +1,130 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Net::PublicSuffixList versions before 0.99_03 for Perl allow CPU and memory exhaustion via hosts with many labels in suffixes_in.\n\nNet::PublicSuffixList looks up host name suffixes from the Mozilla Public Suffix List.\n\nsuffixes_in builds one candidate suffix per label of the host, each a join of that label and every label to its right, and holds them all before any lookup. The work and the memory grow with the square of the label count, and nothing limits the host length. longest_suffix_in and split_host call suffixes_in.\n\nVersion 0.99_01 limited the candidates to the depth of the deepest loaded rule. Version 0.99_03 added an early return for an object with no rules loaded.\n\nAn attacker who supplies a host name with many labels can exhaust CPU and memory.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Net-PublicSuffixList-2026-129980 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-net-publicsuffixlist-2026-129980.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/briandfoy/net-publicsuffixlist/commit/4f79889956a93d6dabe26ec4ab2d4556f978af40.patch",
+            "url": "https://github.com/briandfoy/net-publicsuffixlist/commit/4f79889956a93d6dabe26ec4ab2d4556f978af40.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/briandfoy/net-publicsuffixlist/commit/f00bbe3274ecdf1f5d2f5d55132287d936a64366.patch",
+            "url": "https://github.com/briandfoy/net-publicsuffixlist/commit/f00bbe3274ecdf1f5d2f5d55132287d936a64366.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/BRIANDFOY/Net-PublicSuffixList-1.001/changes",
+            "url": "https://metacpan.org/release/BRIANDFOY/Net-PublicSuffixList-1.001/changes"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-129980 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129980"
+         }
+      ],
+      "title": "Net-PublicSuffixList vulnerability",
+      "tracking": {
+         "current_release_date": "2026-12-01T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Net-PublicSuffixList-2026-129980",
+         "initial_release_date": "2026-12-01T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-12-01T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<0.99_03",
+                  "product": {
+                     "name": "Net-PublicSuffixList less than 0.99_03",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Net-PublicSuffixList"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.99_03",
+                  "product": {
+                     "name": "Net-PublicSuffixList greater than or equal 0.99_03",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Net-PublicSuffixList"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Net-PublicSuffixList"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-129980",
+         "cwe": {
+            "id": "CWE-407",
+            "name": "Inefficient Algorithmic Complexity"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Net::PublicSuffixList versions before 0.99_03 for Perl allow CPU and memory exhaustion via hosts with many labels in suffixes_in.\n\nNet::PublicSuffixList looks up host name suffixes from the Mozilla Public Suffix List.\n\nsuffixes_in builds one candidate suffix per label of the host, each a join of that label and every label to its right, and holds them all before any lookup. The work and the memory grow with the square of the label count, and nothing limits the host length. longest_suffix_in and split_host call suffixes_in.\n\nVersion 0.99_01 limited the candidates to the depth of the deepest loaded rule. Version 0.99_03 added an early return for an object with no rules loaded.\n\nAn attacker who supplies a host name with many labels can exhaust CPU and memory.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         }
+      }
+   ]
+}

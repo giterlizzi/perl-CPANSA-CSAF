@@ -1,0 +1,130 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "HTTP::Message::Signature versions before 0.1.1 for Perl download public keys from a client-named host without a response size limit.\n\nTo verify a request, the module fetches the signatures directory from the host named in the Signature-Agent header. The default user agent sets no maximum response size, so the whole response is read into memory.\n\nA remote client can send a signed request naming its own server, which then returns an arbitrarily large response and exhausts the verifier's memory.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-HTTP-Message-Signature-2026-138258 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-http-message-signature-2026-138258.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/robrwo/perl-HTTP-Message-Signature/commit/c5f19544d6458e01e07d760c8481563a8b56b538.patch",
+            "url": "https://github.com/robrwo/perl-HTTP-Message-Signature/commit/c5f19544d6458e01e07d760c8481563a8b56b538.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/robrwo/perl-HTTP-Message-Signature/commit/e58ce6b710db6476c9dea4a69c06f945e906e791.patch",
+            "url": "https://github.com/robrwo/perl-HTTP-Message-Signature/commit/e58ce6b710db6476c9dea4a69c06f945e906e791.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/RRWO/HTTP-Message-Signature-v0.1.1/changes",
+            "url": "https://metacpan.org/release/RRWO/HTTP-Message-Signature-v0.1.1/changes"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-138258 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138258"
+         }
+      ],
+      "title": "HTTP-Message-Signature vulnerability",
+      "tracking": {
+         "current_release_date": "2026-11-29T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-HTTP-Message-Signature-2026-138258",
+         "initial_release_date": "2026-11-29T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-11-29T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<0.1.1",
+                  "product": {
+                     "name": "HTTP-Message-Signature less than 0.1.1",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/HTTP-Message-Signature"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.1.1",
+                  "product": {
+                     "name": "HTTP-Message-Signature greater than or equal 0.1.1",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/HTTP-Message-Signature"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "HTTP-Message-Signature"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-138258",
+         "cwe": {
+            "id": "CWE-770",
+            "name": "Allocation of Resources Without Limits or Throttling"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "HTTP::Message::Signature versions before 0.1.1 for Perl download public keys from a client-named host without a response size limit.\n\nTo verify a request, the module fetches the signatures directory from the host named in the Signature-Agent header. The default user agent sets no maximum response size, so the whole response is read into memory.\n\nA remote client can send a signed request naming its own server, which then returns an arbitrarily large response and exhausts the verifier's memory.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         }
+      }
+   ]
+}

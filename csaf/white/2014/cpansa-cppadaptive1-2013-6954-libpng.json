@@ -1,0 +1,240 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "The png_do_expand_palette function in libpng before 1.6.8 allows remote attackers to cause a denial of service (NULL pointer dereference and application crash) via (1) a PLTE chunk of zero bytes or (2) a NULL palette, related to pngrtran.c and pngset.c.'",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-cppAdaptive1-2013-6954-libpng JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2014/cpansa-cppadaptive1-2013-6954-libpng.json"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.libpng.org/pub/png/libpng.html",
+            "url": "http://www.libpng.org/pub/png/libpng.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://sourceforge.net/p/libpng/code/ci/1faa6ff32c648acfe3cf30a58d31d7aebc24968c",
+            "url": "http://sourceforge.net/p/libpng/code/ci/1faa6ff32c648acfe3cf30a58d31d7aebc24968c"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.kb.cert.org/vuls/id/650142",
+            "url": "http://www.kb.cert.org/vuls/id/650142"
+         },
+         {
+            "category": "external",
+            "summary": "https://bugzilla.redhat.com/show_bug.cgi?id=1045561",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1045561"
+         },
+         {
+            "category": "external",
+            "summary": "http://sourceforge.net/projects/libpng/files/libpng16/1.6.8/",
+            "url": "http://sourceforge.net/projects/libpng/files/libpng16/1.6.8/"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.mandriva.com/security/advisories?name=MDVSA-2014:035",
+            "url": "http://www.mandriva.com/security/advisories?name=MDVSA-2014:035"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.fedoraproject.org/pipermail/package-announce/2014-February/128098.html",
+            "url": "http://lists.fedoraproject.org/pipermail/package-announce/2014-February/128098.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.fedoraproject.org/pipermail/package-announce/2014-February/128099.html",
+            "url": "http://lists.fedoraproject.org/pipermail/package-announce/2014-February/128099.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.fedoraproject.org/pipermail/package-announce/2014-February/127947.html",
+            "url": "http://lists.fedoraproject.org/pipermail/package-announce/2014-February/127947.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.fedoraproject.org/pipermail/package-announce/2014-February/127952.html",
+            "url": "http://lists.fedoraproject.org/pipermail/package-announce/2014-February/127952.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://advisories.mageia.org/MGASA-2014-0075.html",
+            "url": "http://advisories.mageia.org/MGASA-2014-0075.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/bid/64493",
+            "url": "http://www.securityfocus.com/bid/64493"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.fedoraproject.org/pipermail/package-announce/2014-February/128114.html",
+            "url": "http://lists.fedoraproject.org/pipermail/package-announce/2014-February/128114.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.opensuse.org/opensuse-updates/2014-01/msg00071.html",
+            "url": "http://lists.opensuse.org/opensuse-updates/2014-01/msg00071.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.oracle.com/technetwork/topics/security/cpuapr2014-1972952.html",
+            "url": "http://www.oracle.com/technetwork/topics/security/cpuapr2014-1972952.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www-01.ibm.com/support/docview.wss?uid=swg21672080",
+            "url": "http://www-01.ibm.com/support/docview.wss?uid=swg21672080"
+         },
+         {
+            "category": "external",
+            "summary": "http://www-01.ibm.com/support/docview.wss?uid=swg21676746",
+            "url": "http://www-01.ibm.com/support/docview.wss?uid=swg21676746"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/58974",
+            "url": "http://secunia.com/advisories/58974"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/59058",
+            "url": "http://secunia.com/advisories/59058"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.ibm.com/support/docview.wss?uid=swg21675973",
+            "url": "https://www.ibm.com/support/docview.wss?uid=swg21675973"
+         },
+         {
+            "category": "external",
+            "summary": "http://security.gentoo.org/glsa/glsa-201406-32.xml",
+            "url": "http://security.gentoo.org/glsa/glsa-201406-32.xml"
+         },
+         {
+            "category": "external",
+            "summary": "http://marc.info/?l=bugtraq&m=140852974709252&w=2",
+            "url": "http://marc.info/?l=bugtraq&m=140852974709252&w=2"
+         },
+         {
+            "category": "external",
+            "summary": "http://marc.info/?l=bugtraq&m=140852886808946&w=2",
+            "url": "http://marc.info/?l=bugtraq&m=140852886808946&w=2"
+         },
+         {
+            "category": "external",
+            "summary": "https://access.redhat.com/errata/RHSA-2014:0414",
+            "url": "https://access.redhat.com/errata/RHSA-2014:0414"
+         },
+         {
+            "category": "external",
+            "summary": "https://access.redhat.com/errata/RHSA-2014:0413",
+            "url": "https://access.redhat.com/errata/RHSA-2014:0413"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2013-6954 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2013-6954"
+         }
+      ],
+      "title": "cppAdaptive1 vulnerability",
+      "tracking": {
+         "current_release_date": "2014-01-12T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-cppAdaptive1-2013-6954-libpng",
+         "initial_release_date": "2014-01-12T00:00:00",
+         "revision_history": [
+            {
+               "date": "2014-01-12T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/0.01",
+                  "product": {
+                     "name": "cppAdaptive1 equal 0.01",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/cppAdaptive1"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "cppAdaptive1"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2013-6954",
+         "notes": [
+            {
+               "category": "description",
+               "text": "The png_do_expand_palette function in libpng before 1.6.8 allows remote attackers to cause a denial of service (NULL pointer dereference and application crash) via (1) a PLTE chunk of zero bytes or (2) a NULL palette, related to pngrtran.c and pngset.c.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 5.0,
+                  "vectorString": "AV:N/AC:L/Au:N/C:N/I:N/A:P",
+                  "version": "2.0"
+               },
+               "cvss_v3": {
+                  "baseScore": 6.5,
+                  "baseSeverity": "MEDIUM",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}
