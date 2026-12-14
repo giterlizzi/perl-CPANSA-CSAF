@@ -1,0 +1,179 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Portable Network Graphics (PNG) library libpng 1.2.5 and earlier does not correctly calculate offsets, which allows remote attackers to cause a denial of service (crash) and possibly execute arbitrary code via a buffer overflow attack on the row buffers.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Tk-2002-1363-libpng JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2002/cpansa-tk-2002-1363-libpng.json"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.debian.org/security/2002/dsa-213",
+            "url": "http://www.debian.org/security/2002/dsa-213"
+         },
+         {
+            "category": "external",
+            "summary": "https://bugzilla.fedora.us/show_bug.cgi?id=1943",
+            "url": "https://bugzilla.fedora.us/show_bug.cgi?id=1943"
+         },
+         {
+            "category": "external",
+            "summary": "http://frontal2.mandriva.com/security/advisories?name=MDKSA-2003:008",
+            "url": "http://frontal2.mandriva.com/security/advisories?name=MDKSA-2003:008"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.mandrakesoft.com/security/advisories?name=MDKSA-2004:063",
+            "url": "http://www.mandrakesoft.com/security/advisories?name=MDKSA-2004:063"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.redhat.com/support/errata/RHSA-2003-006.html",
+            "url": "http://www.redhat.com/support/errata/RHSA-2003-006.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.redhat.com/support/errata/RHSA-2003-007.html",
+            "url": "http://www.redhat.com/support/errata/RHSA-2003-007.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.redhat.com/support/errata/RHSA-2003-119.html",
+            "url": "http://www.redhat.com/support/errata/RHSA-2003-119.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.redhat.com/support/errata/RHSA-2003-157.html",
+            "url": "http://www.redhat.com/support/errata/RHSA-2003-157.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.redhat.com/support/errata/RHSA-2004-249.html",
+            "url": "http://www.redhat.com/support/errata/RHSA-2004-249.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.redhat.com/support/errata/RHSA-2004-402.html",
+            "url": "http://www.redhat.com/support/errata/RHSA-2004-402.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.novell.com/linux/security/advisories/2003_004_libpng.html",
+            "url": "http://www.novell.com/linux/security/advisories/2003_004_libpng.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/bid/6431",
+            "url": "http://www.securityfocus.com/bid/6431"
+         },
+         {
+            "category": "external",
+            "summary": "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A3657",
+            "url": "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A3657"
+         },
+         {
+            "category": "external",
+            "summary": "https://exchange.xforce.ibmcloud.com/vulnerabilities/10925",
+            "url": "https://exchange.xforce.ibmcloud.com/vulnerabilities/10925"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2002-1363 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2002-1363"
+         }
+      ],
+      "title": "Tk vulnerability",
+      "tracking": {
+         "current_release_date": "2002-12-26T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Tk-2002-1363-libpng",
+         "initial_release_date": "2002-12-26T00:00:00",
+         "revision_history": [
+            {
+               "date": "2002-12-26T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>804.024|<=804.027",
+                  "product": {
+                     "name": "Tk greater than 804.024 and less than or equal 804.027",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Tk"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Tk"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2002-1363",
+         "notes": [
+            {
+               "category": "description",
+               "text": "Portable Network Graphics (PNG) library libpng 1.2.5 and earlier does not correctly calculate offsets, which allows remote attackers to cause a denial of service (crash) and possibly execute arbitrary code via a buffer overflow attack on the row buffers.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 7.5,
+                  "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+                  "version": "2.0"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

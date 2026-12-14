@@ -1,0 +1,159 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Buffer overflow in the png_read_IDAT_data function in pngrutil.c in libpng before 1.5.21 and 1.6.x before 1.6.16 allows context-dependent attackers to execute arbitrary code via IDAT data with a large width, a different vulnerability than CVE-2014-9495.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Tk-2015-0973-libpng JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2015/cpansa-tk-2015-0973-libpng.json"
+         },
+         {
+            "category": "external",
+            "summary": "http://tfpwn.com/files/libpng_heap_overflow_1.6.15.txt",
+            "url": "http://tfpwn.com/files/libpng_heap_overflow_1.6.15.txt"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2015/01/10/1",
+            "url": "http://www.openwall.com/lists/oss-security/2015/01/10/1"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2015/01/10/3",
+            "url": "http://www.openwall.com/lists/oss-security/2015/01/10/3"
+         },
+         {
+            "category": "external",
+            "summary": "http://sourceforge.net/p/png-mng/mailman/message/33173461/",
+            "url": "http://sourceforge.net/p/png-mng/mailman/message/33173461/"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/62725",
+            "url": "http://secunia.com/advisories/62725"
+         },
+         {
+            "category": "external",
+            "summary": "https://support.apple.com/HT206167",
+            "url": "https://support.apple.com/HT206167"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.apple.com/archives/security-announce/2016/Mar/msg00004.html",
+            "url": "http://lists.apple.com/archives/security-announce/2016/Mar/msg00004.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.oracle.com/technetwork/topics/security/bulletinjul2015-2511963.html",
+            "url": "http://www.oracle.com/technetwork/topics/security/bulletinjul2015-2511963.html"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2015-0973 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-0973"
+         }
+      ],
+      "title": "Tk vulnerability",
+      "tracking": {
+         "current_release_date": "2015-01-18T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Tk-2015-0973-libpng",
+         "initial_release_date": "2015-01-18T00:00:00",
+         "revision_history": [
+            {
+               "date": "2015-01-18T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>804.024|<=804.027",
+                  "product": {
+                     "name": "Tk greater than 804.024 and less than or equal 804.027",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Tk"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Tk"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2015-0973",
+         "cwe": {
+            "id": "CWE-119",
+            "name": "Improper Restriction of Operations within the Bounds of a Memory Buffer"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Buffer overflow in the png_read_IDAT_data function in pngrutil.c in libpng before 1.5.21 and 1.6.x before 1.6.16 allows context-dependent attackers to execute arbitrary code via IDAT data with a large width, a different vulnerability than CVE-2014-9495.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 7.5,
+                  "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+                  "version": "2.0"
+               },
+               "cvss_v3": {
+                  "baseScore": 8.8,
+                  "baseSeverity": "HIGH",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

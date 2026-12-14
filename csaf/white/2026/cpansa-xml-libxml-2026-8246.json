@@ -1,0 +1,140 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "XML::LibXML versions before 2.0210_11 for Perl abort on an integer overflow when joining more than 2 GiB of SAX character data.\n\nWith the join-character-data SAX feature enabled, XML::LibXML::SAX buffers each run of character data and joins it in CBufferCharacters. CBufferLength sums the buffered chunk lengths in bytes as a signed int, so a run longer than 2 GiB wraps the total. The output buffer is sized from the wrapped value, and the copy loop detects the mismatch and calls abort().\n\nThe abort cannot be caught with eval, so one untrusted document ends the parsing process.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-XML-LibXML-2026-8246 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-xml-libxml-2026-8246.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/cpan-authors/XML-LibXML/commit/f8afb1a51da2762a31fe2199198bfebf77db4e73.patch",
+            "url": "https://github.com/cpan-authors/XML-LibXML/commit/f8afb1a51da2762a31fe2199198bfebf77db4e73.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/cpan-authors/XML-LibXML/issues/135",
+            "url": "https://github.com/cpan-authors/XML-LibXML/issues/135"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/cpan-authors/XML-LibXML/pull/142",
+            "url": "https://github.com/cpan-authors/XML-LibXML/pull/142"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/TODDR/XML-LibXML-2.0211/changes",
+            "url": "https://metacpan.org/release/TODDR/XML-LibXML-2.0211/changes"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2026/12/12/2",
+            "url": "http://www.openwall.com/lists/oss-security/2026/12/12/2"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-8246 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-8246"
+         }
+      ],
+      "title": "XML-LibXML vulnerability",
+      "tracking": {
+         "current_release_date": "2026-12-12T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-XML-LibXML-2026-8246",
+         "initial_release_date": "2026-12-12T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-12-12T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<2.0210_11",
+                  "product": {
+                     "name": "XML-LibXML less than 2.0210_11",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/XML-LibXML"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=2.0210_11",
+                  "product": {
+                     "name": "XML-LibXML greater than or equal 2.0210_11",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/XML-LibXML"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "XML-LibXML"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-8246",
+         "cwe": {
+            "id": "CWE-190",
+            "name": "Integer Overflow or Wraparound"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "XML::LibXML versions before 2.0210_11 for Perl abort on an integer overflow when joining more than 2 GiB of SAX character data.\n\nWith the join-character-data SAX feature enabled, XML::LibXML::SAX buffers each run of character data and joins it in CBufferCharacters. CBufferLength sums the buffered chunk lengths in bytes as a signed int, so a run longer than 2 GiB wraps the total. The output buffer is sized from the wrapped value, and the copy loop detects the mismatch and calls abort().\n\nThe abort cannot be caught with eval, so one untrusted document ends the parsing process.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         }
+      }
+   ]
+}

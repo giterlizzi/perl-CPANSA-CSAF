@@ -1,0 +1,142 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "high"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Integer overflow in util.c in mod_dav_svn in Apache Subversion 1.7.x, 1.8.x before 1.8.15, and 1.9.x before 1.9.3 allows remote authenticated users to cause a denial of service (subversion server crash or memory consumption) and possibly execute arbitrary code via a skel-encoded request body, which triggers an out-of-bounds read and heap-based buffer overflow.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Alien-SVN-2015-5343-subversion JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2016/cpansa-alien-svn-2015-5343-subversion.json"
+         },
+         {
+            "category": "external",
+            "summary": "http://subversion.apache.org/security/CVE-2015-5343-advisory.txt",
+            "url": "http://subversion.apache.org/security/CVE-2015-5343-advisory.txt"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securitytracker.com/id/1034470",
+            "url": "http://www.securitytracker.com/id/1034470"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.debian.org/security/2015/dsa-3424",
+            "url": "http://www.debian.org/security/2015/dsa-3424"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.slackware.com/security/viewer.php?l=slackware-security&y=2016&m=slackware-security.405261",
+            "url": "http://www.slackware.com/security/viewer.php?l=slackware-security&y=2016&m=slackware-security.405261"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2015-5343 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-5343"
+         }
+      ],
+      "title": "Alien-SVN vulnerability",
+      "tracking": {
+         "current_release_date": "2016-04-14T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Alien-SVN-2015-5343-subversion",
+         "initial_release_date": "2016-04-14T00:00:00",
+         "revision_history": [
+            {
+               "date": "2016-04-14T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/1.8.11.0",
+                  "product": {
+                     "name": "Alien-SVN equal 1.8.11.0",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Alien-SVN"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Alien-SVN"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2015-5343",
+         "cwe": {
+            "id": "CWE-119",
+            "name": "Improper Restriction of Operations within the Bounds of a Memory Buffer"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Integer overflow in util.c in mod_dav_svn in Apache Subversion 1.7.x, 1.8.x before 1.8.15, and 1.9.x before 1.9.3 allows remote authenticated users to cause a denial of service (subversion server crash or memory consumption) and possibly execute arbitrary code via a skel-encoded request body, which triggers an out-of-bounds read and heap-based buffer overflow.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 8.0,
+                  "vectorString": "AV:N/AC:L/Au:S/C:P/I:P/A:C",
+                  "version": "2.0"
+               },
+               "cvss_v3": {
+                  "baseScore": 7.6,
+                  "baseSeverity": "HIGH",
+                  "vectorString": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:H",
+                  "version": "3.0"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

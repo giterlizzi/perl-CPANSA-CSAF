@@ -1,0 +1,163 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "PCRE before 8.36 mishandles the /((?(R)a|(?1)))+/ pattern and related patterns with certain recursion, which allows remote attackers to cause a denial of service (segmentation fault) or possibly have unspecified other impact via a crafted regular expression, as demonstrated by a JavaScript RegExp object encountered by Konqueror.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Perl6-Pugs-2015-2328-libpcre JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2015/cpansa-perl6-pugs-2015-2328-libpcre.json"
+         },
+         {
+            "category": "external",
+            "summary": "http://vcs.pcre.org/pcre/code/trunk/ChangeLog?view=markup",
+            "url": "http://vcs.pcre.org/pcre/code/trunk/ChangeLog?view=markup"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.fortiguard.com/advisory/FG-VD-15-014/",
+            "url": "http://www.fortiguard.com/advisory/FG-VD-15-014/"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2015/11/29/1",
+            "url": "http://www.openwall.com/lists/oss-security/2015/11/29/1"
+         },
+         {
+            "category": "external",
+            "summary": "https://jira.mongodb.org/browse/SERVER-17252",
+            "url": "https://jira.mongodb.org/browse/SERVER-17252"
+         },
+         {
+            "category": "external",
+            "summary": "https://bugs.exim.org/show_bug.cgi?id=1515",
+            "url": "https://bugs.exim.org/show_bug.cgi?id=1515"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.oracle.com/technetwork/topics/security/linuxbulletinapr2016-2952096.html",
+            "url": "http://www.oracle.com/technetwork/topics/security/linuxbulletinapr2016-2952096.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/bid/74924",
+            "url": "http://www.securityfocus.com/bid/74924"
+         },
+         {
+            "category": "external",
+            "summary": "http://www-01.ibm.com/support/docview.wss?uid=isg3T1023886",
+            "url": "http://www-01.ibm.com/support/docview.wss?uid=isg3T1023886"
+         },
+         {
+            "category": "external",
+            "summary": "http://rhn.redhat.com/errata/RHSA-2016-2750.html",
+            "url": "http://rhn.redhat.com/errata/RHSA-2016-2750.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://rhn.redhat.com/errata/RHSA-2016-1025.html",
+            "url": "http://rhn.redhat.com/errata/RHSA-2016-1025.html"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2015-2328 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-2328"
+         }
+      ],
+      "title": "Perl6-Pugs vulnerability",
+      "tracking": {
+         "current_release_date": "2015-12-02T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Perl6-Pugs-2015-2328-libpcre",
+         "initial_release_date": "2015-12-02T00:00:00",
+         "revision_history": [
+            {
+               "date": "2015-12-02T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=6.0.12|<=6.2.9",
+                  "product": {
+                     "name": "Perl6-Pugs greater than or equal 6.0.12 and less than or equal 6.2.9",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Perl6-Pugs"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Perl6-Pugs"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2015-2328",
+         "cwe": {
+            "id": "CWE-19",
+            "name": "Data Processing Errors"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "PCRE before 8.36 mishandles the /((?(R)a|(?1)))+/ pattern and related patterns with certain recursion, which allows remote attackers to cause a denial of service (segmentation fault) or possibly have unspecified other impact via a crafted regular expression, as demonstrated by a JavaScript RegExp object encountered by Konqueror.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 7.5,
+                  "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+                  "version": "2.0"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

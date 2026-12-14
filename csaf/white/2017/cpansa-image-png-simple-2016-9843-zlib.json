@@ -1,0 +1,288 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "critical"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "The crc32_big function in crc32.c in zlib 1.2.8 might allow context-dependent attackers to have unspecified impact via vectors involving big-endian CRC calculation.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Image-PNG-Simple-2016-9843-zlib JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2017/cpansa-image-png-simple-2016-9843-zlib.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/kmx/alien-freeimage/issues/4",
+            "url": "https://github.com/kmx/alien-freeimage/issues/4"
+         },
+         {
+            "category": "external",
+            "summary": "https://wiki.mozilla.org/MOSS/Secure_Open_Source/Completed#zlib",
+            "url": "https://wiki.mozilla.org/MOSS/Secure_Open_Source/Completed#zlib"
+         },
+         {
+            "category": "external",
+            "summary": "https://wiki.mozilla.org/images/0/09/Zlib-report.pdf",
+            "url": "https://wiki.mozilla.org/images/0/09/Zlib-report.pdf"
+         },
+         {
+            "category": "external",
+            "summary": "https://security.gentoo.org/glsa/201701-56",
+            "url": "https://security.gentoo.org/glsa/201701-56"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/madler/zlib/commit/d1d577490c15a0c6862473d7576352a9f18ef811",
+            "url": "https://github.com/madler/zlib/commit/d1d577490c15a0c6862473d7576352a9f18ef811"
+         },
+         {
+            "category": "external",
+            "summary": "https://bugzilla.redhat.com/show_bug.cgi?id=1402351",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1402351"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/bid/95131",
+            "url": "http://www.securityfocus.com/bid/95131"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2016/12/05/21",
+            "url": "http://www.openwall.com/lists/oss-security/2016/12/05/21"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.opensuse.org/opensuse-updates/2017-01/msg00053.html",
+            "url": "http://lists.opensuse.org/opensuse-updates/2017-01/msg00053.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.opensuse.org/opensuse-updates/2017-01/msg00050.html",
+            "url": "http://lists.opensuse.org/opensuse-updates/2017-01/msg00050.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.opensuse.org/opensuse-updates/2016-12/msg00127.html",
+            "url": "http://lists.opensuse.org/opensuse-updates/2016-12/msg00127.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securitytracker.com/id/1039427",
+            "url": "http://www.securitytracker.com/id/1039427"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.oracle.com/technetwork/security-advisory/cpuoct2017-3236626.html",
+            "url": "http://www.oracle.com/technetwork/security-advisory/cpuoct2017-3236626.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://support.apple.com/HT208144",
+            "url": "https://support.apple.com/HT208144"
+         },
+         {
+            "category": "external",
+            "summary": "https://support.apple.com/HT208115",
+            "url": "https://support.apple.com/HT208115"
+         },
+         {
+            "category": "external",
+            "summary": "https://support.apple.com/HT208113",
+            "url": "https://support.apple.com/HT208113"
+         },
+         {
+            "category": "external",
+            "summary": "https://support.apple.com/HT208112",
+            "url": "https://support.apple.com/HT208112"
+         },
+         {
+            "category": "external",
+            "summary": "https://access.redhat.com/errata/RHSA-2017:3047",
+            "url": "https://access.redhat.com/errata/RHSA-2017:3047"
+         },
+         {
+            "category": "external",
+            "summary": "https://access.redhat.com/errata/RHSA-2017:3046",
+            "url": "https://access.redhat.com/errata/RHSA-2017:3046"
+         },
+         {
+            "category": "external",
+            "summary": "https://access.redhat.com/errata/RHSA-2017:3453",
+            "url": "https://access.redhat.com/errata/RHSA-2017:3453"
+         },
+         {
+            "category": "external",
+            "summary": "https://access.redhat.com/errata/RHSA-2017:2999",
+            "url": "https://access.redhat.com/errata/RHSA-2017:2999"
+         },
+         {
+            "category": "external",
+            "summary": "https://access.redhat.com/errata/RHSA-2017:1222",
+            "url": "https://access.redhat.com/errata/RHSA-2017:1222"
+         },
+         {
+            "category": "external",
+            "summary": "https://access.redhat.com/errata/RHSA-2017:1221",
+            "url": "https://access.redhat.com/errata/RHSA-2017:1221"
+         },
+         {
+            "category": "external",
+            "summary": "https://access.redhat.com/errata/RHSA-2017:1220",
+            "url": "https://access.redhat.com/errata/RHSA-2017:1220"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.oracle.com/technetwork/security-advisory/cpujul2018-4258247.html",
+            "url": "http://www.oracle.com/technetwork/security-advisory/cpujul2018-4258247.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.oracle.com/technetwork/security-advisory/cpuoct2018-4428296.html",
+            "url": "http://www.oracle.com/technetwork/security-advisory/cpuoct2018-4428296.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securitytracker.com/id/1041888",
+            "url": "http://www.securitytracker.com/id/1041888"
+         },
+         {
+            "category": "external",
+            "summary": "https://security.netapp.com/advisory/ntap-20181018-0002/",
+            "url": "https://security.netapp.com/advisory/ntap-20181018-0002/"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.debian.org/debian-lts-announce/2019/03/msg00027.html",
+            "url": "https://lists.debian.org/debian-lts-announce/2019/03/msg00027.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://usn.ubuntu.com/4246-1/",
+            "url": "https://usn.ubuntu.com/4246-1/"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.debian.org/debian-lts-announce/2020/01/msg00030.html",
+            "url": "https://lists.debian.org/debian-lts-announce/2020/01/msg00030.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://usn.ubuntu.com/4292-1/",
+            "url": "https://usn.ubuntu.com/4292-1/"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.oracle.com/security-alerts/cpujul2020.html",
+            "url": "https://www.oracle.com/security-alerts/cpujul2020.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://security.gentoo.org/glsa/202007-54",
+            "url": "https://security.gentoo.org/glsa/202007-54"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2016-9843 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-9843"
+         }
+      ],
+      "title": "Image-PNG-Simple vulnerability",
+      "tracking": {
+         "current_release_date": "2017-05-23T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Image-PNG-Simple-2016-9843-zlib",
+         "initial_release_date": "2017-05-23T00:00:00",
+         "revision_history": [
+            {
+               "date": "2017-05-23T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.01|<=0.07",
+                  "product": {
+                     "name": "Image-PNG-Simple greater than or equal 0.01 and less than or equal 0.07",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Image-PNG-Simple"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Image-PNG-Simple"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2016-9843",
+         "notes": [
+            {
+               "category": "description",
+               "text": "The crc32_big function in crc32.c in zlib 1.2.8 might allow context-dependent attackers to have unspecified impact via vectors involving big-endian CRC calculation.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 7.5,
+                  "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+                  "version": "2.0"
+               },
+               "cvss_v3": {
+                  "baseScore": 9.8,
+                  "baseSeverity": "CRITICAL",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

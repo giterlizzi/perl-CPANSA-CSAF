@@ -1,0 +1,125 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "HTTP::Message::Signature versions before 0.2.1 for Perl include unescaped key ids from the Signature-Input header in error messages.\n\nHTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).\n\nWhen a signature's keyid is not found in the public keys, or does not match the signature algorithm, the error message includes the keyid as sent by the client. The error for a query-param component with multiple values includes the parameter name in the same way.\n\nA remote client can insert misleading text into logs that record these errors.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-HTTP-Message-Signature-2026-147788 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-http-message-signature-2026-147788.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/robrwo/perl-HTTP-Message-Signature/commit/c89b5251ae2675afbb895549e3176529ff8e3e02.patch",
+            "url": "https://github.com/robrwo/perl-HTTP-Message-Signature/commit/c89b5251ae2675afbb895549e3176529ff8e3e02.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/RRWO/HTTP-Message-Signature-v0.2.1/changes",
+            "url": "https://metacpan.org/release/RRWO/HTTP-Message-Signature-v0.2.1/changes"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-147788 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147788"
+         }
+      ],
+      "title": "HTTP-Message-Signature vulnerability",
+      "tracking": {
+         "current_release_date": "2026-12-09T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-HTTP-Message-Signature-2026-147788",
+         "initial_release_date": "2026-12-09T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-12-09T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<0.2.1",
+                  "product": {
+                     "name": "HTTP-Message-Signature less than 0.2.1",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/HTTP-Message-Signature"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.2.1",
+                  "product": {
+                     "name": "HTTP-Message-Signature greater than or equal 0.2.1",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/HTTP-Message-Signature"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "HTTP-Message-Signature"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-147788",
+         "cwe": {
+            "id": "CWE-117",
+            "name": "Improper Output Neutralization for Logs"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "HTTP::Message::Signature versions before 0.2.1 for Perl include unescaped key ids from the Signature-Input header in error messages.\n\nHTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).\n\nWhen a signature's keyid is not found in the public keys, or does not match the signature algorithm, the error message includes the keyid as sent by the client. The error for a query-param component with multiple values includes the parameter name in the same way.\n\nA remote client can insert misleading text into logs that record these errors.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         }
+      }
+   ]
+}

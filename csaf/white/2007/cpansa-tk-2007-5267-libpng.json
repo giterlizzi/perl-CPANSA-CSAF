@@ -1,0 +1,233 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Off-by-one error in ICC profile chunk handling in the png_set_iCCP function in pngset.c in libpng before 1.2.22 beta1 allows remote attackers to cause a denial of service (crash) via a crafted PNG image, due to an incorrect fix for CVE-2007-5266.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Tk-2007-5267-libpng JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2007/cpansa-tk-2007-5267-libpng.json"
+         },
+         {
+            "category": "external",
+            "summary": "http://sourceforge.net/mailarchive/forum.php?thread_name=47067C84.7010205%40playstation.sony.com&forum_name=png-mng-implement",
+            "url": "http://sourceforge.net/mailarchive/forum.php?thread_name=47067C84.7010205%40playstation.sony.com&forum_name=png-mng-implement"
+         },
+         {
+            "category": "external",
+            "summary": "http://sourceforge.net/mailarchive/message.php?msg_name=3.0.6.32.20071005143158.012ada08%40mail.comcast.net",
+            "url": "http://sourceforge.net/mailarchive/message.php?msg_name=3.0.6.32.20071005143158.012ada08%40mail.comcast.net"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/27130",
+            "url": "http://secunia.com/advisories/27130"
+         },
+         {
+            "category": "external",
+            "summary": "https://issues.rpath.com/browse/RPL-1814",
+            "url": "https://issues.rpath.com/browse/RPL-1814"
+         },
+         {
+            "category": "external",
+            "summary": "http://slackware.com/security/viewer.php?l=slackware-security&y=2007&m=slackware-security.520323",
+            "url": "http://slackware.com/security/viewer.php?l=slackware-security&y=2007&m=slackware-security.520323"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/bid/25957",
+            "url": "http://www.securityfocus.com/bid/25957"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/27284",
+            "url": "http://secunia.com/advisories/27284"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/27746",
+            "url": "http://secunia.com/advisories/27746"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.coresecurity.com/?action=item&id=2148",
+            "url": "http://www.coresecurity.com/?action=item&id=2148"
+         },
+         {
+            "category": "external",
+            "summary": "http://android-developers.blogspot.com/2008/03/android-sdk-update-m5-rc15-released.html",
+            "url": "http://android-developers.blogspot.com/2008/03/android-sdk-update-m5-rc15-released.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://docs.info.apple.com/article.html?artnum=307562",
+            "url": "http://docs.info.apple.com/article.html?artnum=307562"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.apple.com/archives/security-announce/2008/Mar/msg00001.html",
+            "url": "http://lists.apple.com/archives/security-announce/2008/Mar/msg00001.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/29420",
+            "url": "http://secunia.com/advisories/29420"
+         },
+         {
+            "category": "external",
+            "summary": "http://sunsolve.sun.com/search/document.do?assetkey=1-66-259989-1",
+            "url": "http://sunsolve.sun.com/search/document.do?assetkey=1-66-259989-1"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.vupen.com/english/advisories/2009/1462",
+            "url": "http://www.vupen.com/english/advisories/2009/1462"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/35302",
+            "url": "http://secunia.com/advisories/35302"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/35386",
+            "url": "http://secunia.com/advisories/35386"
+         },
+         {
+            "category": "external",
+            "summary": "http://support.avaya.com/elmodocs2/security/ASA-2009-208.htm",
+            "url": "http://support.avaya.com/elmodocs2/security/ASA-2009-208.htm"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.vupen.com/english/advisories/2009/1560",
+            "url": "http://www.vupen.com/english/advisories/2009/1560"
+         },
+         {
+            "category": "external",
+            "summary": "http://sunsolve.sun.com/search/document.do?assetkey=1-77-1020521.1-1",
+            "url": "http://sunsolve.sun.com/search/document.do?assetkey=1-77-1020521.1-1"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.vupen.com/english/advisories/2008/0924/references",
+            "url": "http://www.vupen.com/english/advisories/2008/0924/references"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.vupen.com/english/advisories/2007/3391",
+            "url": "http://www.vupen.com/english/advisories/2007/3391"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/archive/1/489135/100/0/threaded",
+            "url": "http://www.securityfocus.com/archive/1/489135/100/0/threaded"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/archive/1/483582/100/0/threaded",
+            "url": "http://www.securityfocus.com/archive/1/483582/100/0/threaded"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2007-5267 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2007-5267"
+         }
+      ],
+      "title": "Tk vulnerability",
+      "tracking": {
+         "current_release_date": "2007-10-08T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Tk-2007-5267-libpng",
+         "initial_release_date": "2007-10-08T00:00:00",
+         "revision_history": [
+            {
+               "date": "2007-10-08T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>804.024|<=804.027",
+                  "product": {
+                     "name": "Tk greater than 804.024 and less than or equal 804.027",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Tk"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Tk"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2007-5267",
+         "cwe": {
+            "id": "CWE-189",
+            "name": "Numeric Errors"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Off-by-one error in ICC profile chunk handling in the png_set_iCCP function in pngset.c in libpng before 1.2.22 beta1 allows remote attackers to cause a denial of service (crash) via a crafted PNG image, due to an incorrect fix for CVE-2007-5266.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 4.3,
+                  "vectorString": "AV:N/AC:M/Au:N/C:N/I:N/A:P",
+                  "version": "2.0"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

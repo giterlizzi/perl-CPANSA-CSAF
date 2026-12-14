@@ -1,0 +1,132 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "high"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Net::Server versions through 2.018 for Perl keep root's group privileges after the privilege drop when user is set without group.\n\nWhen group is not set, post_bind defaults it to the current group list. In a server started as root that list is root's own, so the gid change is skipped and only the uid changes. The real, effective and saved gid stay 0, and the supplementary groups of the starting process are kept. The documentation says group defaults to nobody.\n\nCode running in the server after the drop, such as a compromised request handler, keeps access to files open to group 0 and to root's supplementary groups.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Net-Server-2026-124298 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-net-server-2026-124298.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server.pm",
+            "url": "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server.pm"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server.pod",
+            "url": "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server.pod"
+         },
+         {
+            "category": "external",
+            "summary": "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124298-r1.patch",
+            "url": "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124298-r1.patch"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-124298 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124298"
+         }
+      ],
+      "title": "Net-Server vulnerability",
+      "tracking": {
+         "current_release_date": "2026-11-30T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Net-Server-2026-124298",
+         "initial_release_date": "2026-11-30T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-11-30T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>0",
+                  "product": {
+                     "name": "Net-Server greater than 0",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Net-Server"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Net-Server"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-124298",
+         "cwe": {
+            "id": "CWE-271",
+            "name": "Privilege Dropping / Lowering Errors"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Net::Server versions through 2.018 for Perl keep root's group privileges after the privilege drop when user is set without group.\n\nWhen group is not set, post_bind defaults it to the current group list. In a server started as root that list is root's own, so the gid change is skipped and only the uid changes. The real, effective and saved gid stay 0, and the supplementary groups of the starting process are kept. The documentation says group defaults to nobody.\n\nCode running in the server after the drop, such as a compromised request handler, keeps access to files open to group 0 and to root's supplementary groups.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v3": {
+                  "baseScore": 8.8,
+                  "baseSeverity": "HIGH",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

@@ -1,0 +1,234 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Buffer overflow in the png_decompress_chunk function in pngrutil.c in libpng before 1.2.12 allows context-dependent attackers to cause a denial of service and possibly execute arbitrary code via unspecified vectors related to \"chunk error processing,\" possibly involving the \"chunk_name\".",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Prima-codecs-win32-2006-3334-libpng JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2006/cpansa-prima-codecs-win32-2006-3334-libpng.json"
+         },
+         {
+            "category": "external",
+            "summary": "http://sourceforge.net/project/shownotes.php?group_id=5624&release_id=428123",
+            "url": "http://sourceforge.net/project/shownotes.php?group_id=5624&release_id=428123"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/bid/18698",
+            "url": "http://www.securityfocus.com/bid/18698"
+         },
+         {
+            "category": "external",
+            "summary": "http://security.gentoo.org/glsa/glsa-200607-06.xml",
+            "url": "http://security.gentoo.org/glsa/glsa-200607-06.xml"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.novell.com/linux/security/advisories/2006_16_sr.html",
+            "url": "http://www.novell.com/linux/security/advisories/2006_16_sr.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/22956",
+            "url": "http://secunia.com/advisories/22956"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/22957",
+            "url": "http://secunia.com/advisories/22957"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/22958",
+            "url": "http://secunia.com/advisories/22958"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.novell.com/linux/security/advisories/2006_28_sr.html",
+            "url": "http://www.novell.com/linux/security/advisories/2006_28_sr.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/23335",
+            "url": "http://secunia.com/advisories/23335"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/20960",
+            "url": "http://secunia.com/advisories/20960"
+         },
+         {
+            "category": "external",
+            "summary": "https://issues.rpath.com/browse/RPL-517",
+            "url": "https://issues.rpath.com/browse/RPL-517"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.mandriva.com/security/advisories?name=MDKSA-2006:209",
+            "url": "http://www.mandriva.com/security/advisories?name=MDKSA-2006:209"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.mandriva.com/security/advisories?name=MDKSA-2006:210",
+            "url": "http://www.mandriva.com/security/advisories?name=MDKSA-2006:210"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.mandriva.com/security/advisories?name=MDKSA-2006:211",
+            "url": "http://www.mandriva.com/security/advisories?name=MDKSA-2006:211"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.mandriva.com/security/advisories?name=MDKSA-2006:212",
+            "url": "http://www.mandriva.com/security/advisories?name=MDKSA-2006:212"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.mandriva.com/security/advisories?name=MDKSA-2006:213",
+            "url": "http://www.mandriva.com/security/advisories?name=MDKSA-2006:213"
+         },
+         {
+            "category": "external",
+            "summary": "http://docs.info.apple.com/article.html?artnum=307562",
+            "url": "http://docs.info.apple.com/article.html?artnum=307562"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.apple.com/archives/security-announce/2008/Mar/msg00001.html",
+            "url": "http://lists.apple.com/archives/security-announce/2008/Mar/msg00001.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/29420",
+            "url": "http://secunia.com/advisories/29420"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/33137",
+            "url": "http://secunia.com/advisories/33137"
+         },
+         {
+            "category": "external",
+            "summary": "http://security.gentoo.org/glsa/glsa-200812-15.xml",
+            "url": "http://security.gentoo.org/glsa/glsa-200812-15.xml"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.vupen.com/english/advisories/2008/0924/references",
+            "url": "http://www.vupen.com/english/advisories/2008/0924/references"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.vupen.com/english/advisories/2006/2585",
+            "url": "http://www.vupen.com/english/advisories/2006/2585"
+         },
+         {
+            "category": "external",
+            "summary": "https://exchange.xforce.ibmcloud.com/vulnerabilities/27468",
+            "url": "https://exchange.xforce.ibmcloud.com/vulnerabilities/27468"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/archive/1/440594/100/0/threaded",
+            "url": "http://www.securityfocus.com/archive/1/440594/100/0/threaded"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2006-3334 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2006-3334"
+         }
+      ],
+      "title": "Prima-codecs-win32 vulnerability",
+      "tracking": {
+         "current_release_date": "2006-06-30T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Prima-codecs-win32-2006-3334-libpng",
+         "initial_release_date": "2006-06-30T00:00:00",
+         "revision_history": [
+            {
+               "date": "2006-06-30T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=1.00|<=1.01",
+                  "product": {
+                     "name": "Prima-codecs-win32 greater than or equal 1.00 and less than or equal 1.01",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Prima-codecs-win32"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Prima-codecs-win32"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2006-3334",
+         "notes": [
+            {
+               "category": "description",
+               "text": "Buffer overflow in the png_decompress_chunk function in pngrutil.c in libpng before 1.2.12 allows context-dependent attackers to cause a denial of service and possibly execute arbitrary code via unspecified vectors related to \"chunk error processing,\" possibly involving the \"chunk_name\".",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 7.5,
+                  "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+                  "version": "2.0"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

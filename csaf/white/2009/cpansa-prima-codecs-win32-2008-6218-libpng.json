@@ -1,0 +1,193 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Memory leak in the png_handle_tEXt function in pngrutil.c in libpng before 1.2.33 rc02 and 1.4.0 beta36 allows context-dependent attackers to cause a denial of service (memory exhaustion) via a crafted PNG file.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Prima-codecs-win32-2008-6218-libpng JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2009/cpansa-prima-codecs-win32-2008-6218-libpng.json"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/32418",
+            "url": "http://secunia.com/advisories/32418"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securitytracker.com/id?1021104",
+            "url": "http://www.securitytracker.com/id?1021104"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/bid/31920",
+            "url": "http://www.securityfocus.com/bid/31920"
+         },
+         {
+            "category": "external",
+            "summary": "http://sourceforge.net/project/shownotes.php?release_id=635837",
+            "url": "http://sourceforge.net/project/shownotes.php?release_id=635837"
+         },
+         {
+            "category": "external",
+            "summary": "http://sourceforge.net/project/shownotes.php?release_id=635463&group_id=5624",
+            "url": "http://sourceforge.net/project/shownotes.php?release_id=635463&group_id=5624"
+         },
+         {
+            "category": "external",
+            "summary": "http://security.gentoo.org/glsa/glsa-200903-28.xml",
+            "url": "http://security.gentoo.org/glsa/glsa-200903-28.xml"
+         },
+         {
+            "category": "external",
+            "summary": "http://wiki.rpath.com/Advisories:rPSA-2009-0046",
+            "url": "http://wiki.rpath.com/Advisories:rPSA-2009-0046"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/34265",
+            "url": "http://secunia.com/advisories/34265"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/34320",
+            "url": "http://secunia.com/advisories/34320"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/34388",
+            "url": "http://secunia.com/advisories/34388"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.debian.org/security/2009/dsa-1750",
+            "url": "http://www.debian.org/security/2009/dsa-1750"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.vupen.com/english/advisories/2010/1837",
+            "url": "http://www.vupen.com/english/advisories/2010/1837"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.mandriva.com/security/advisories?name=MDVSA-2010:133",
+            "url": "http://www.mandriva.com/security/advisories?name=MDVSA-2010:133"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.vupen.com/english/advisories/2008/2917",
+            "url": "http://www.vupen.com/english/advisories/2008/2917"
+         },
+         {
+            "category": "external",
+            "summary": "https://exchange.xforce.ibmcloud.com/vulnerabilities/46115",
+            "url": "https://exchange.xforce.ibmcloud.com/vulnerabilities/46115"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/archive/1/501767/100/0/threaded",
+            "url": "http://www.securityfocus.com/archive/1/501767/100/0/threaded"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2008-6218 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2008-6218"
+         }
+      ],
+      "title": "Prima-codecs-win32 vulnerability",
+      "tracking": {
+         "current_release_date": "2009-02-20T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Prima-codecs-win32-2008-6218-libpng",
+         "initial_release_date": "2009-02-20T00:00:00",
+         "revision_history": [
+            {
+               "date": "2009-02-20T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=1.00|<=1.01",
+                  "product": {
+                     "name": "Prima-codecs-win32 greater than or equal 1.00 and less than or equal 1.01",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Prima-codecs-win32"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Prima-codecs-win32"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2008-6218",
+         "cwe": {
+            "id": "CWE-399",
+            "name": "Resource Management Errors"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Memory leak in the png_handle_tEXt function in pngrutil.c in libpng before 1.2.33 rc02 and 1.4.0 beta36 allows context-dependent attackers to cause a denial of service (memory exhaustion) via a crafted PNG file.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 7.1,
+                  "vectorString": "AV:N/AC:M/Au:N/C:N/I:N/A:C",
+                  "version": "2.0"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

@@ -1,0 +1,207 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "medium"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "In SQLite through 3.29.0, whereLoopAddBtreeIndex in sqlite3.c can crash a browser or other application because of missing validation of a sqlite_stat1 sz field, aka a \"severe division by zero in the query planner.\"",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-DBD-SQLite-2019-16168-sqlite JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2019/cpansa-dbd-sqlite-2019-16168-sqlite.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.sqlite.org/src/timeline?c=98357d8c1263920b",
+            "url": "https://www.sqlite.org/src/timeline?c=98357d8c1263920b"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.mail-archive.com/sqlite-users@mailinglists.sqlite.org/msg116312.html",
+            "url": "https://www.mail-archive.com/sqlite-users@mailinglists.sqlite.org/msg116312.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.sqlite.org/src/info/e4598ecbdd18bd82945f6029013296690e719a62",
+            "url": "https://www.sqlite.org/src/info/e4598ecbdd18bd82945f6029013296690e719a62"
+         },
+         {
+            "category": "external",
+            "summary": "https://security.netapp.com/advisory/ntap-20190926-0003/",
+            "url": "https://security.netapp.com/advisory/ntap-20190926-0003/"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.opensuse.org/opensuse-security-announce/2019-10/msg00033.html",
+            "url": "http://lists.opensuse.org/opensuse-security-announce/2019-10/msg00033.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.opensuse.org/opensuse-security-announce/2019-10/msg00032.html",
+            "url": "http://lists.opensuse.org/opensuse-security-announce/2019-10/msg00032.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://usn.ubuntu.com/4205-1/",
+            "url": "https://usn.ubuntu.com/4205-1/"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/XZARJHJJDBHI7CE5PZEBXS5HKK6HXKW2/",
+            "url": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/XZARJHJJDBHI7CE5PZEBXS5HKK6HXKW2/"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.oracle.com/security-alerts/cpujan2020.html",
+            "url": "https://www.oracle.com/security-alerts/cpujan2020.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://security.netapp.com/advisory/ntap-20200122-0003/",
+            "url": "https://security.netapp.com/advisory/ntap-20200122-0003/"
+         },
+         {
+            "category": "external",
+            "summary": "https://security.gentoo.org/glsa/202003-16",
+            "url": "https://security.gentoo.org/glsa/202003-16"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.oracle.com/security-alerts/cpuapr2020.html",
+            "url": "https://www.oracle.com/security-alerts/cpuapr2020.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.debian.org/debian-lts-announce/2020/08/msg00037.html",
+            "url": "https://lists.debian.org/debian-lts-announce/2020/08/msg00037.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.tenable.com/security/tns-2021-08",
+            "url": "https://www.tenable.com/security/tns-2021-08"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.tenable.com/security/tns-2021-11",
+            "url": "https://www.tenable.com/security/tns-2021-11"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.tenable.com/security/tns-2021-14",
+            "url": "https://www.tenable.com/security/tns-2021-14"
+         },
+         {
+            "category": "external",
+            "summary": "https://kc.mcafee.com/corporate/index?page=content&id=SB10365",
+            "url": "https://kc.mcafee.com/corporate/index?page=content&id=SB10365"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2019-16168 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-16168"
+         }
+      ],
+      "title": "DBD-SQLite vulnerability",
+      "tracking": {
+         "current_release_date": "2019-09-09T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-DBD-SQLite-2019-16168-sqlite",
+         "initial_release_date": "2019-09-09T00:00:00",
+         "revision_history": [
+            {
+               "date": "2019-09-09T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=1.00|<=1.02",
+                  "product": {
+                     "name": "DBD-SQLite greater than or equal 1.00 and less than or equal 1.02",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/DBD-SQLite"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "DBD-SQLite"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2019-16168",
+         "cwe": {
+            "id": "CWE-369",
+            "name": "Divide By Zero"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "In SQLite through 3.29.0, whereLoopAddBtreeIndex in sqlite3.c can crash a browser or other application because of missing validation of a sqlite_stat1 sz field, aka a \"severe division by zero in the query planner.\"",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 4.3,
+                  "vectorString": "AV:N/AC:M/Au:N/C:N/I:N/A:P",
+                  "version": "2.0"
+               },
+               "cvss_v3": {
+                  "baseScore": 6.5,
+                  "baseSeverity": "MEDIUM",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

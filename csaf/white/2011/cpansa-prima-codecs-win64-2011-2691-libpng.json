@@ -1,0 +1,207 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "medium"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "The png_err function in pngerror.c in libpng 1.0.x before 1.0.55, 1.2.x before 1.2.45, 1.4.x before 1.4.8, and 1.5.x before 1.5.4 makes a function call using a NULL pointer argument instead of an empty-string argument, which allows remote attackers to cause a denial of service (application crash) via a crafted PNG image.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Prima-codecs-win64-2011-2691-libpng JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2011/cpansa-prima-codecs-win64-2011-2691-libpng.json"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/45046",
+            "url": "http://secunia.com/advisories/45046"
+         },
+         {
+            "category": "external",
+            "summary": "http://libpng.git.sourceforge.net/git/gitweb.cgi?p=libpng/libpng;a=commit;h=9dad5e37aef295b4ef8dea39392b652deebc9261",
+            "url": "http://libpng.git.sourceforge.net/git/gitweb.cgi?p=libpng/libpng;a=commit;h=9dad5e37aef295b4ef8dea39392b652deebc9261"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2011/07/13/2",
+            "url": "http://www.openwall.com/lists/oss-security/2011/07/13/2"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.libpng.org/pub/png/libpng.html",
+            "url": "http://www.libpng.org/pub/png/libpng.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/bid/48660",
+            "url": "http://www.securityfocus.com/bid/48660"
+         },
+         {
+            "category": "external",
+            "summary": "https://bugzilla.redhat.com/show_bug.cgi?id=720608",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=720608"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.debian.org/security/2011/dsa-2287",
+            "url": "http://www.debian.org/security/2011/dsa-2287"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/45405",
+            "url": "http://secunia.com/advisories/45405"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.fedoraproject.org/pipermail/package-announce/2011-July/063118.html",
+            "url": "http://lists.fedoraproject.org/pipermail/package-announce/2011-July/063118.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/45492",
+            "url": "http://secunia.com/advisories/45492"
+         },
+         {
+            "category": "external",
+            "summary": "http://support.apple.com/kb/HT5002",
+            "url": "http://support.apple.com/kb/HT5002"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.apple.com/archives/Security-announce/2011//Oct/msg00003.html",
+            "url": "http://lists.apple.com/archives/Security-announce/2011//Oct/msg00003.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.mandriva.com/security/advisories?name=MDVSA-2011:151",
+            "url": "http://www.mandriva.com/security/advisories?name=MDVSA-2011:151"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/49660",
+            "url": "http://secunia.com/advisories/49660"
+         },
+         {
+            "category": "external",
+            "summary": "http://security.gentoo.org/glsa/glsa-201206-15.xml",
+            "url": "http://security.gentoo.org/glsa/glsa-201206-15.xml"
+         },
+         {
+            "category": "external",
+            "summary": "http://marc.info/?l=bugtraq&m=133951357207000&w=2",
+            "url": "http://marc.info/?l=bugtraq&m=133951357207000&w=2"
+         },
+         {
+            "category": "external",
+            "summary": "https://exchange.xforce.ibmcloud.com/vulnerabilities/68537",
+            "url": "https://exchange.xforce.ibmcloud.com/vulnerabilities/68537"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2011-2691 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2011-2691"
+         }
+      ],
+      "title": "Prima-codecs-win64 vulnerability",
+      "tracking": {
+         "current_release_date": "2011-07-17T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Prima-codecs-win64-2011-2691-libpng",
+         "initial_release_date": "2011-07-17T00:00:00",
+         "revision_history": [
+            {
+               "date": "2011-07-17T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=1.01|<=1.02",
+                  "product": {
+                     "name": "Prima-codecs-win64 greater than or equal 1.01 and less than or equal 1.02",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Prima-codecs-win64"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Prima-codecs-win64"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2011-2691",
+         "cwe": {
+            "id": "CWE-476",
+            "name": "NULL Pointer Dereference"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "The png_err function in pngerror.c in libpng 1.0.x before 1.0.55, 1.2.x before 1.2.45, 1.4.x before 1.4.8, and 1.5.x before 1.5.4 makes a function call using a NULL pointer argument instead of an empty-string argument, which allows remote attackers to cause a denial of service (application crash) via a crafted PNG image.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 4.3,
+                  "vectorString": "AV:N/AC:M/Au:N/C:N/I:N/A:P",
+                  "version": "2.0"
+               },
+               "cvss_v3": {
+                  "baseScore": 6.5,
+                  "baseSeverity": "MEDIUM",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

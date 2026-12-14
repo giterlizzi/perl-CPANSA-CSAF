@@ -1,0 +1,159 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "PCRE before 8.38 mishandles certain repeated conditional groups, which allows remote attackers to cause a denial of service (buffer overflow) or possibly have unspecified other impact via a crafted regular expression, as demonstrated by a JavaScript RegExp object encountered by Konqueror.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Perl6-Pugs-2015-8383-libpcre JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2015/cpansa-perl6-pugs-2015-8383-libpcre.json"
+         },
+         {
+            "category": "external",
+            "summary": "http://vcs.pcre.org/pcre/code/trunk/ChangeLog?view=markup",
+            "url": "http://vcs.pcre.org/pcre/code/trunk/ChangeLog?view=markup"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2015/11/29/1",
+            "url": "http://www.openwall.com/lists/oss-security/2015/11/29/1"
+         },
+         {
+            "category": "external",
+            "summary": "https://h20566.www2.hpe.com/portal/site/hpsc/public/kb/docDisplay?docId=emr_na-c05240731",
+            "url": "https://h20566.www2.hpe.com/portal/site/hpsc/public/kb/docDisplay?docId=emr_na-c05240731"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.fedoraproject.org/pipermail/package-announce/2016-January/174931.html",
+            "url": "http://lists.fedoraproject.org/pipermail/package-announce/2016-January/174931.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://bto.bluecoat.com/security-advisory/sa128",
+            "url": "https://bto.bluecoat.com/security-advisory/sa128"
+         },
+         {
+            "category": "external",
+            "summary": "https://security.gentoo.org/glsa/201607-02",
+            "url": "https://security.gentoo.org/glsa/201607-02"
+         },
+         {
+            "category": "external",
+            "summary": "https://access.redhat.com/errata/RHSA-2016:1132",
+            "url": "https://access.redhat.com/errata/RHSA-2016:1132"
+         },
+         {
+            "category": "external",
+            "summary": "http://rhn.redhat.com/errata/RHSA-2016-2750.html",
+            "url": "http://rhn.redhat.com/errata/RHSA-2016-2750.html"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2015-8383 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-8383"
+         }
+      ],
+      "title": "Perl6-Pugs vulnerability",
+      "tracking": {
+         "current_release_date": "2015-12-02T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Perl6-Pugs-2015-8383-libpcre",
+         "initial_release_date": "2015-12-02T00:00:00",
+         "revision_history": [
+            {
+               "date": "2015-12-02T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=6.0.12|<=6.2.9",
+                  "product": {
+                     "name": "Perl6-Pugs greater than or equal 6.0.12 and less than or equal 6.2.9",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Perl6-Pugs"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Perl6-Pugs"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2015-8383",
+         "cwe": {
+            "id": "CWE-119",
+            "name": "Improper Restriction of Operations within the Bounds of a Memory Buffer"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "PCRE before 8.38 mishandles certain repeated conditional groups, which allows remote attackers to cause a denial of service (buffer overflow) or possibly have unspecified other impact via a crafted regular expression, as demonstrated by a JavaScript RegExp object encountered by Konqueror.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 7.5,
+                  "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+                  "version": "2.0"
+               },
+               "cvss_v3": {
+                  "baseScore": 9.8,
+                  "baseSeverity": "CRITICAL",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

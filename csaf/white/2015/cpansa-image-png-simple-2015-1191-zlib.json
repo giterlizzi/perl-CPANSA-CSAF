@@ -1,0 +1,173 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Multiple directory traversal vulnerabilities in pigz 2.3.1 allow remote attackers to write to arbitrary files via a (1) full pathname or (2) .. (dot dot) in an archive.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Image-PNG-Simple-2015-1191-zlib JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2015/cpansa-image-png-simple-2015-1191-zlib.json"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.opensuse.org/opensuse-updates/2016-03/msg00013.html",
+            "url": "http://lists.opensuse.org/opensuse-updates/2016-03/msg00013.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.opensuse.org/opensuse-updates/2016-03/msg00017.html",
+            "url": "http://lists.opensuse.org/opensuse-updates/2016-03/msg00017.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2015/01/18/3",
+            "url": "http://www.openwall.com/lists/oss-security/2015/01/18/3"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/bid/72109",
+            "url": "http://www.securityfocus.com/bid/72109"
+         },
+         {
+            "category": "external",
+            "summary": "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=774978",
+            "url": "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=774978"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/madler/pigz/commit/fdad1406b3ec809f4954ff7cdf9e99eb18c2458f",
+            "url": "https://github.com/madler/pigz/commit/fdad1406b3ec809f4954ff7cdf9e99eb18c2458f"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.opensuse.org/opensuse-updates/2016-03/msg00013.html",
+            "url": "http://lists.opensuse.org/opensuse-updates/2016-03/msg00013.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.opensuse.org/opensuse-updates/2016-03/msg00017.html",
+            "url": "http://lists.opensuse.org/opensuse-updates/2016-03/msg00017.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2015/01/18/3",
+            "url": "http://www.openwall.com/lists/oss-security/2015/01/18/3"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/bid/72109",
+            "url": "http://www.securityfocus.com/bid/72109"
+         },
+         {
+            "category": "external",
+            "summary": "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=774978",
+            "url": "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=774978"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/madler/pigz/commit/fdad1406b3ec809f4954ff7cdf9e99eb18c2458f",
+            "url": "https://github.com/madler/pigz/commit/fdad1406b3ec809f4954ff7cdf9e99eb18c2458f"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2015-1191 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-1191"
+         }
+      ],
+      "title": "Image-PNG-Simple vulnerability",
+      "tracking": {
+         "current_release_date": "2015-01-21T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Image-PNG-Simple-2015-1191-zlib",
+         "initial_release_date": "2015-01-21T00:00:00",
+         "revision_history": [
+            {
+               "date": "2015-01-21T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.01|<=0.07",
+                  "product": {
+                     "name": "Image-PNG-Simple greater than or equal 0.01 and less than or equal 0.07",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Image-PNG-Simple"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Image-PNG-Simple"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2015-1191",
+         "cwe": {
+            "id": "CWE-22",
+            "name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Multiple directory traversal vulnerabilities in pigz 2.3.1 allow remote attackers to write to arbitrary files via a (1) full pathname or (2) .. (dot dot) in an archive.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 5.0,
+                  "vectorString": "AV:N/AC:L/Au:N/C:N/I:P/A:N",
+                  "version": "2.0"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

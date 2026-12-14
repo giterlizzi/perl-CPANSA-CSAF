@@ -1,0 +1,133 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "The png_push_read_chunk function in pngpread.c in the progressive decoder in libpng 1.6.x through 1.6.9 allows remote attackers to cause a denial of service (infinite loop and CPU consumption) via an IDAT chunk with a length of zero.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Image-PNG-Simple-2014-0333-libpng JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2014/cpansa-image-png-simple-2014-0333-libpng.json"
+         },
+         {
+            "category": "external",
+            "summary": "ftp://ftp.simplesystems.org/pub/png/src/libpng16/patch-libpng16-vu684412.diff",
+            "url": "ftp://ftp.simplesystems.org/pub/png/src/libpng16/patch-libpng16-vu684412.diff"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.kb.cert.org/vuls/id/684412",
+            "url": "http://www.kb.cert.org/vuls/id/684412"
+         },
+         {
+            "category": "external",
+            "summary": "https://sourceforge.net/projects/libpng/files/libpng16/patch-libpng16-vu684412.diff",
+            "url": "https://sourceforge.net/projects/libpng/files/libpng16/patch-libpng16-vu684412.diff"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.opensuse.org/opensuse-updates/2014-03/msg00029.html",
+            "url": "http://lists.opensuse.org/opensuse-updates/2014-03/msg00029.html"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2014-0333 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2014-0333"
+         }
+      ],
+      "title": "Image-PNG-Simple vulnerability",
+      "tracking": {
+         "current_release_date": "2014-02-27T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Image-PNG-Simple-2014-0333-libpng",
+         "initial_release_date": "2014-02-27T00:00:00",
+         "revision_history": [
+            {
+               "date": "2014-02-27T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.01|<=0.07",
+                  "product": {
+                     "name": "Image-PNG-Simple greater than or equal 0.01 and less than or equal 0.07",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Image-PNG-Simple"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Image-PNG-Simple"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2014-0333",
+         "cwe": {
+            "id": "CWE-189",
+            "name": "Numeric Errors"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "The png_push_read_chunk function in pngpread.c in the progressive decoder in libpng 1.6.x through 1.6.9 allows remote attackers to cause a denial of service (infinite loop and CPU consumption) via an IDAT chunk with a length of zero.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 5.0,
+                  "vectorString": "AV:N/AC:L/Au:N/C:N/I:N/A:P",
+                  "version": "2.0"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

@@ -1,0 +1,120 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "CPAN::InGit versions before 0.011 for Perl allow an upstream mirror to overwrite files outside the working tree via a .. path in its package index.\n\nCPAN::InGit manages custom CPAN trees in git to pin versions for projects.\n\nWhen cpangit-add imports a distribution, the path column of the upstream's 02packages.details.txt becomes the file name unchecked. With the target branch checked out, set_path creates each directory and writes the file in the working tree before libgit2 rejects the path, so a path such as ../../.git/config replaces that file with bytes the upstream serves.\n\nA malicious upstream, or an attacker on the network path to an http:// upstream, can overwrite any file the operator can write, including .git/config, where a planted setting runs commands on the next git command.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-CPAN-InGit-2026-144507 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-cpan-ingit-2026-144507.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/NERDVANA/CPAN-InGit-0.011/changes",
+            "url": "https://metacpan.org/release/NERDVANA/CPAN-InGit-0.011/changes"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-144507 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144507"
+         }
+      ],
+      "title": "CPAN-InGit vulnerability",
+      "tracking": {
+         "current_release_date": "2026-12-08T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-CPAN-InGit-2026-144507",
+         "initial_release_date": "2026-12-08T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-12-08T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<0.011",
+                  "product": {
+                     "name": "CPAN-InGit less than 0.011",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/CPAN-InGit"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.011",
+                  "product": {
+                     "name": "CPAN-InGit greater than or equal 0.011",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/CPAN-InGit"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "CPAN-InGit"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-144507",
+         "cwe": {
+            "id": "CWE-22",
+            "name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "CPAN::InGit versions before 0.011 for Perl allow an upstream mirror to overwrite files outside the working tree via a .. path in its package index.\n\nCPAN::InGit manages custom CPAN trees in git to pin versions for projects.\n\nWhen cpangit-add imports a distribution, the path column of the upstream's 02packages.details.txt becomes the file name unchecked. With the target branch checked out, set_path creates each directory and writes the file in the working tree before libgit2 rejects the path, so a path such as ../../.git/config replaces that file with bytes the upstream serves.\n\nA malicious upstream, or an attacker on the network path to an http:// upstream, can overwrite any file the operator can write, including .git/config, where a planted setting runs commands on the next git command.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         }
+      }
+   ]
+}

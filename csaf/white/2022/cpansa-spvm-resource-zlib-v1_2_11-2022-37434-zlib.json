@@ -1,0 +1,384 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "zlib through 1.2.12 has a heap-based buffer over-read or buffer overflow in inflate in inflate.c via a large gzip header extra field. NOTE: only applications that call inflateGetHeader are affected. Some common applications bundle the affected zlib source code but may be unable to call inflateGetHeader (e.g., see the nodejs/node reference).",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-SPVM-Resource-Zlib-V1_2_11-2022-37434-zlib JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2022/cpansa-spvm-resource-zlib-v1_2_11-2022-37434-zlib.json"
+         },
+         {
+            "category": "external",
+            "summary": "http://seclists.org/fulldisclosure/2022/Oct/37",
+            "url": "http://seclists.org/fulldisclosure/2022/Oct/37"
+         },
+         {
+            "category": "external",
+            "summary": "http://seclists.org/fulldisclosure/2022/Oct/38",
+            "url": "http://seclists.org/fulldisclosure/2022/Oct/38"
+         },
+         {
+            "category": "external",
+            "summary": "http://seclists.org/fulldisclosure/2022/Oct/41",
+            "url": "http://seclists.org/fulldisclosure/2022/Oct/41"
+         },
+         {
+            "category": "external",
+            "summary": "http://seclists.org/fulldisclosure/2022/Oct/42",
+            "url": "http://seclists.org/fulldisclosure/2022/Oct/42"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2022/08/05/2",
+            "url": "http://www.openwall.com/lists/oss-security/2022/08/05/2"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2022/08/09/1",
+            "url": "http://www.openwall.com/lists/oss-security/2022/08/09/1"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/curl/curl/issues/9271",
+            "url": "https://github.com/curl/curl/issues/9271"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/ivd38/zlib_overflow",
+            "url": "https://github.com/ivd38/zlib_overflow"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/madler/zlib/blob/21767c654d31d2dccdde4330529775c6c5fd5389/zlib.h#L1062-L1063",
+            "url": "https://github.com/madler/zlib/blob/21767c654d31d2dccdde4330529775c6c5fd5389/zlib.h#L1062-L1063"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/madler/zlib/commit/1eb7682f845ac9e9bf9ae35bbfb3bad5dacbd91d",
+            "url": "https://github.com/madler/zlib/commit/1eb7682f845ac9e9bf9ae35bbfb3bad5dacbd91d"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/madler/zlib/commit/eff308af425b67093bab25f80f1ae950166bece1",
+            "url": "https://github.com/madler/zlib/commit/eff308af425b67093bab25f80f1ae950166bece1"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/nodejs/node/blob/75b68c6e4db515f76df73af476eccf382bbcb00a/deps/zlib/inflate.c#L762-L764",
+            "url": "https://github.com/nodejs/node/blob/75b68c6e4db515f76df73af476eccf382bbcb00a/deps/zlib/inflate.c#L762-L764"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.debian.org/debian-lts-announce/2022/09/msg00012.html",
+            "url": "https://lists.debian.org/debian-lts-announce/2022/09/msg00012.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/JWN4VE3JQR4O2SOUS5TXNLANRPMHWV4I/",
+            "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/JWN4VE3JQR4O2SOUS5TXNLANRPMHWV4I/"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/NMBOJ77A7T7PQCARMDUK75TE6LLESZ3O/",
+            "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/NMBOJ77A7T7PQCARMDUK75TE6LLESZ3O/"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/PAVPQNCG3XRLCLNSQRM3KAN5ZFMVXVTY/",
+            "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/PAVPQNCG3XRLCLNSQRM3KAN5ZFMVXVTY/"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/X5U7OTKZSHY2I3ZFJSR2SHFHW72RKGDK/",
+            "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/X5U7OTKZSHY2I3ZFJSR2SHFHW72RKGDK/"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/YRQAI7H4M4RQZ2IWZUEEXECBE5D56BH2/",
+            "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/YRQAI7H4M4RQZ2IWZUEEXECBE5D56BH2/"
+         },
+         {
+            "category": "external",
+            "summary": "https://security.netapp.com/advisory/ntap-20220901-0005/",
+            "url": "https://security.netapp.com/advisory/ntap-20220901-0005/"
+         },
+         {
+            "category": "external",
+            "summary": "https://security.netapp.com/advisory/ntap-20230427-0007/",
+            "url": "https://security.netapp.com/advisory/ntap-20230427-0007/"
+         },
+         {
+            "category": "external",
+            "summary": "https://support.apple.com/kb/HT213488",
+            "url": "https://support.apple.com/kb/HT213488"
+         },
+         {
+            "category": "external",
+            "summary": "https://support.apple.com/kb/HT213489",
+            "url": "https://support.apple.com/kb/HT213489"
+         },
+         {
+            "category": "external",
+            "summary": "https://support.apple.com/kb/HT213490",
+            "url": "https://support.apple.com/kb/HT213490"
+         },
+         {
+            "category": "external",
+            "summary": "https://support.apple.com/kb/HT213491",
+            "url": "https://support.apple.com/kb/HT213491"
+         },
+         {
+            "category": "external",
+            "summary": "https://support.apple.com/kb/HT213493",
+            "url": "https://support.apple.com/kb/HT213493"
+         },
+         {
+            "category": "external",
+            "summary": "https://support.apple.com/kb/HT213494",
+            "url": "https://support.apple.com/kb/HT213494"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.debian.org/security/2022/dsa-5218",
+            "url": "https://www.debian.org/security/2022/dsa-5218"
+         },
+         {
+            "category": "external",
+            "summary": "http://seclists.org/fulldisclosure/2022/Oct/37",
+            "url": "http://seclists.org/fulldisclosure/2022/Oct/37"
+         },
+         {
+            "category": "external",
+            "summary": "http://seclists.org/fulldisclosure/2022/Oct/38",
+            "url": "http://seclists.org/fulldisclosure/2022/Oct/38"
+         },
+         {
+            "category": "external",
+            "summary": "http://seclists.org/fulldisclosure/2022/Oct/41",
+            "url": "http://seclists.org/fulldisclosure/2022/Oct/41"
+         },
+         {
+            "category": "external",
+            "summary": "http://seclists.org/fulldisclosure/2022/Oct/42",
+            "url": "http://seclists.org/fulldisclosure/2022/Oct/42"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2022/08/05/2",
+            "url": "http://www.openwall.com/lists/oss-security/2022/08/05/2"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2022/08/09/1",
+            "url": "http://www.openwall.com/lists/oss-security/2022/08/09/1"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/curl/curl/issues/9271",
+            "url": "https://github.com/curl/curl/issues/9271"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/ivd38/zlib_overflow",
+            "url": "https://github.com/ivd38/zlib_overflow"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/madler/zlib/blob/21767c654d31d2dccdde4330529775c6c5fd5389/zlib.h#L1062-L1063",
+            "url": "https://github.com/madler/zlib/blob/21767c654d31d2dccdde4330529775c6c5fd5389/zlib.h#L1062-L1063"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/madler/zlib/commit/eff308af425b67093bab25f80f1ae950166bece1",
+            "url": "https://github.com/madler/zlib/commit/eff308af425b67093bab25f80f1ae950166bece1"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/nodejs/node/blob/75b68c6e4db515f76df73af476eccf382bbcb00a/deps/zlib/inflate.c#L762-L764",
+            "url": "https://github.com/nodejs/node/blob/75b68c6e4db515f76df73af476eccf382bbcb00a/deps/zlib/inflate.c#L762-L764"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.debian.org/debian-lts-announce/2022/09/msg00012.html",
+            "url": "https://lists.debian.org/debian-lts-announce/2022/09/msg00012.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/JWN4VE3JQR4O2SOUS5TXNLANRPMHWV4I/",
+            "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/JWN4VE3JQR4O2SOUS5TXNLANRPMHWV4I/"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/NMBOJ77A7T7PQCARMDUK75TE6LLESZ3O/",
+            "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/NMBOJ77A7T7PQCARMDUK75TE6LLESZ3O/"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/PAVPQNCG3XRLCLNSQRM3KAN5ZFMVXVTY/",
+            "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/PAVPQNCG3XRLCLNSQRM3KAN5ZFMVXVTY/"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/X5U7OTKZSHY2I3ZFJSR2SHFHW72RKGDK/",
+            "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/X5U7OTKZSHY2I3ZFJSR2SHFHW72RKGDK/"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/YRQAI7H4M4RQZ2IWZUEEXECBE5D56BH2/",
+            "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/YRQAI7H4M4RQZ2IWZUEEXECBE5D56BH2/"
+         },
+         {
+            "category": "external",
+            "summary": "https://security.netapp.com/advisory/ntap-20220901-0005/",
+            "url": "https://security.netapp.com/advisory/ntap-20220901-0005/"
+         },
+         {
+            "category": "external",
+            "summary": "https://security.netapp.com/advisory/ntap-20230427-0007/",
+            "url": "https://security.netapp.com/advisory/ntap-20230427-0007/"
+         },
+         {
+            "category": "external",
+            "summary": "https://support.apple.com/kb/HT213488",
+            "url": "https://support.apple.com/kb/HT213488"
+         },
+         {
+            "category": "external",
+            "summary": "https://support.apple.com/kb/HT213489",
+            "url": "https://support.apple.com/kb/HT213489"
+         },
+         {
+            "category": "external",
+            "summary": "https://support.apple.com/kb/HT213490",
+            "url": "https://support.apple.com/kb/HT213490"
+         },
+         {
+            "category": "external",
+            "summary": "https://support.apple.com/kb/HT213491",
+            "url": "https://support.apple.com/kb/HT213491"
+         },
+         {
+            "category": "external",
+            "summary": "https://support.apple.com/kb/HT213493",
+            "url": "https://support.apple.com/kb/HT213493"
+         },
+         {
+            "category": "external",
+            "summary": "https://support.apple.com/kb/HT213494",
+            "url": "https://support.apple.com/kb/HT213494"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.debian.org/security/2022/dsa-5218",
+            "url": "https://www.debian.org/security/2022/dsa-5218"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/curl/curl/issues/9271",
+            "url": "https://github.com/curl/curl/issues/9271"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2022-37434 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-37434"
+         }
+      ],
+      "title": "SPVM-Resource-Zlib-V1_2_11 vulnerability",
+      "tracking": {
+         "current_release_date": "2022-08-05T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-SPVM-Resource-Zlib-V1_2_11-2022-37434-zlib",
+         "initial_release_date": "2022-08-05T00:00:00",
+         "revision_history": [
+            {
+               "date": "2022-08-05T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.01|<=0.02",
+                  "product": {
+                     "name": "SPVM-Resource-Zlib-V1_2_11 greater than or equal 0.01 and less than or equal 0.02",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/SPVM-Resource-Zlib-V1_2_11"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "SPVM-Resource-Zlib-V1_2_11"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2022-37434",
+         "cwe": {
+            "id": "CWE-787",
+            "name": "Out-of-bounds Write"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "zlib through 1.2.12 has a heap-based buffer over-read or buffer overflow in inflate in inflate.c via a large gzip header extra field. NOTE: only applications that call inflateGetHeader are affected. Some common applications bundle the affected zlib source code but may be unable to call inflateGetHeader (e.g., see the nodejs/node reference).",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v3": {
+                  "baseScore": 9.8,
+                  "baseSeverity": "CRITICAL",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

@@ -1,0 +1,142 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "high"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "cipher/elgamal.c in Libgcrypt through 1.8.2, when used to encrypt messages directly, improperly encodes plaintexts, which allows attackers to obtain sensitive information by reading ciphertext data (i.e., it does not have semantic security in face of a ciphertext-only attack). The Decisional Diffie-Hellman (DDH) assumption does not hold for Libgcrypt's ElGamal implementation.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Alien-GCrypt-2018-6829-libgcrypt JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2018/cpansa-alien-gcrypt-2018-6829-libgcrypt.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.gnupg.org/pipermail/gcrypt-devel/2018-February/004394.html",
+            "url": "https://lists.gnupg.org/pipermail/gcrypt-devel/2018-February/004394.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/weikengchen/attack-on-libgcrypt-elgamal/wiki",
+            "url": "https://github.com/weikengchen/attack-on-libgcrypt-elgamal/wiki"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/weikengchen/attack-on-libgcrypt-elgamal",
+            "url": "https://github.com/weikengchen/attack-on-libgcrypt-elgamal"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.oracle.com/security-alerts/cpujan2020.html",
+            "url": "https://www.oracle.com/security-alerts/cpujan2020.html"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2018-6829 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-6829"
+         }
+      ],
+      "title": "Alien-GCrypt vulnerability",
+      "tracking": {
+         "current_release_date": "2018-02-07T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Alien-GCrypt-2018-6829-libgcrypt",
+         "initial_release_date": "2018-02-07T00:00:00",
+         "revision_history": [
+            {
+               "date": "2018-02-07T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=1.6.2.0|<=1.6.2.1",
+                  "product": {
+                     "name": "Alien-GCrypt greater than or equal 1.6.2.0 and less than or equal 1.6.2.1",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Alien-GCrypt"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Alien-GCrypt"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2018-6829",
+         "cwe": {
+            "id": "CWE-327",
+            "name": "Use of a Broken or Risky Cryptographic Algorithm"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "cipher/elgamal.c in Libgcrypt through 1.8.2, when used to encrypt messages directly, improperly encodes plaintexts, which allows attackers to obtain sensitive information by reading ciphertext data (i.e., it does not have semantic security in face of a ciphertext-only attack). The Decisional Diffie-Hellman (DDH) assumption does not hold for Libgcrypt's ElGamal implementation.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 5.0,
+                  "vectorString": "AV:N/AC:L/Au:N/C:P/I:N/A:N",
+                  "version": "2.0"
+               },
+               "cvss_v3": {
+                  "baseScore": 7.5,
+                  "baseSeverity": "HIGH",
+                  "vectorString": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+                  "version": "3.0"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

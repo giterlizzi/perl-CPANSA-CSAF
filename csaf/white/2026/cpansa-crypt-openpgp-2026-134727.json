@@ -1,0 +1,148 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Crypt::OpenPGP versions before 1.22 for Perl decrypt messages that carry no modification detection code, so changes an attacker makes to the ciphertext alter the plaintext undetected.\n\nWhether the plaintext is checked against a modification detection code is decided by the type of the encrypted data packet in the message. A Symmetrically Encrypted Data packet carries none, and decrypt, and handle which calls it, accept one with no option to require the code. encrypt produces this packet type unless MDC is set.\n\nAn attacker who can alter a message before it is decrypted can flip chosen bits of the plaintext, as the data is encrypted in CFB mode, and the caller gets the changed plaintext with no error.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Crypt-OpenPGP-2026-134727 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-crypt-openpgp-2026-134727.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/9051cd1a739253cf5cf1c36cc487af1f5e4e001c.patch",
+            "url": "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/9051cd1a739253cf5cf1c36cc487af1f5e4e001c.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP/Ciphertext.pm",
+            "url": "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP/Ciphertext.pm"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes",
+            "url": "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.rfc-editor.org/rfc/rfc9580#section-5.7",
+            "url": "https://www.rfc-editor.org/rfc/rfc9580#section-5.7"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-134727 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134727"
+         }
+      ],
+      "title": "Crypt-OpenPGP vulnerability",
+      "tracking": {
+         "current_release_date": "2026-12-05T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Crypt-OpenPGP-2026-134727",
+         "initial_release_date": "2026-12-05T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-12-05T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<1.22",
+                  "product": {
+                     "name": "Crypt-OpenPGP less than 1.22",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Crypt-OpenPGP"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=1.22",
+                  "product": {
+                     "name": "Crypt-OpenPGP greater than or equal 1.22",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Crypt-OpenPGP"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Crypt-OpenPGP"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-134727",
+         "cwe": {
+            "id": "CWE-353",
+            "name": "Missing Support for Integrity Check"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Crypt::OpenPGP versions before 1.22 for Perl decrypt messages that carry no modification detection code, so changes an attacker makes to the ciphertext alter the plaintext undetected.\n\nWhether the plaintext is checked against a modification detection code is decided by the type of the encrypted data packet in the message. A Symmetrically Encrypted Data packet carries none, and decrypt, and handle which calls it, accept one with no option to require the code. encrypt produces this packet type unless MDC is set.\n\nAn attacker who can alter a message before it is decrypted can flip chosen bits of the plaintext, as the data is encrypted in CFB mode, and the caller gets the changed plaintext with no error.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v3": {
+                  "baseScore": 9.1,
+                  "baseSeverity": "CRITICAL",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

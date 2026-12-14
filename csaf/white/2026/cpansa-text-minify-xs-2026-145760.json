@@ -1,0 +1,138 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Text::Minify::XS versions before 0.7.10 for Perl terminate the process when minify is called with a number or a reference.\n\nText::Minify::XS removes indentation and trailing whitespace from multi-line text.\n\nminify and minify_ascii read the argument's string buffer directly, without converting a number or reference first. For such an argument the pointer and length are meaningless, and the call exits with an \"Out of memory\" error, or crashes, which eval cannot catch. minify_utf8 is an alias for minify.\n\nAn attacker who can send a number or a JSON boolean where an application expects a string, for example in a JSON request body passed to minify, can terminate the process.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Text-Minify-XS-2026-145760 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-text-minify-xs-2026-145760.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/robrwo/Text-Minify-XS/commit/3459af7081e697cd0149845038be22b3194f674f.patch",
+            "url": "https://github.com/robrwo/Text-Minify-XS/commit/3459af7081e697cd0149845038be22b3194f674f.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/RRWO/Text-Minify-XS-v0.7.10/changes",
+            "url": "https://metacpan.org/release/RRWO/Text-Minify-XS-v0.7.10/changes"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-145760 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145760"
+         }
+      ],
+      "title": "Text-Minify-XS vulnerability",
+      "tracking": {
+         "current_release_date": "2026-12-06T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Text-Minify-XS-2026-145760",
+         "initial_release_date": "2026-12-06T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-12-06T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<0.7.10",
+                  "product": {
+                     "name": "Text-Minify-XS less than 0.7.10",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Text-Minify-XS"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.7.10",
+                  "product": {
+                     "name": "Text-Minify-XS greater than or equal 0.7.10",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Text-Minify-XS"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Text-Minify-XS"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-145760",
+         "cwe": {
+            "id": "CWE-843",
+            "name": "Access of Resource Using Incompatible Type ('Type Confusion')"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Text::Minify::XS versions before 0.7.10 for Perl terminate the process when minify is called with a number or a reference.\n\nText::Minify::XS removes indentation and trailing whitespace from multi-line text.\n\nminify and minify_ascii read the argument's string buffer directly, without converting a number or reference first. For such an argument the pointer and length are meaningless, and the call exits with an \"Out of memory\" error, or crashes, which eval cannot catch. minify_utf8 is an alias for minify.\n\nAn attacker who can send a number or a JSON boolean where an application expects a string, for example in a JSON request body passed to minify, can terminate the process.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v3": {
+                  "baseScore": 7.5,
+                  "baseSeverity": "HIGH",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

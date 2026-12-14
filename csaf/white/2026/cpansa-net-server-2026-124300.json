@@ -1,0 +1,137 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "medium"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Net::Server::Thread versions through 2.018 for Perl terminate the whole server when a request timeout alarm fires in a handler thread.\n\nNet::Server::HTTP and Net::Server::PSGI time each request with alarm() and a local ALRM handler. Under the Thread server type that code runs in a handler thread, but the alarm is process-wide and the main thread installs no ALRM handler, so SIGALRM ends the server process.\n\nA remote client that connects and sends an incomplete request, or nothing, stops the server once the header timeout expires.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Net-Server-2026-124300 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-net-server-2026-124300.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/HTTP.pm",
+            "url": "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/HTTP.pm"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/PSGI.pm",
+            "url": "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/PSGI.pm"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Thread.pm",
+            "url": "https://metacpan.org/release/BBB/Net-Server-2.018/source/lib/Net/Server/Thread.pm"
+         },
+         {
+            "category": "external",
+            "summary": "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124300-r1.patch",
+            "url": "https://security.metacpan.org/patches/N/Net-Server/2.018/CVE-2026-124300-r1.patch"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-124300 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124300"
+         }
+      ],
+      "title": "Net-Server vulnerability",
+      "tracking": {
+         "current_release_date": "2026-11-30T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Net-Server-2026-124300",
+         "initial_release_date": "2026-11-30T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-11-30T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>0",
+                  "product": {
+                     "name": "Net-Server greater than 0",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Net-Server"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Net-Server"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-124300",
+         "cwe": {
+            "id": "CWE-705",
+            "name": "Incorrect Control Flow Scoping"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Net::Server::Thread versions through 2.018 for Perl terminate the whole server when a request timeout alarm fires in a handler thread.\n\nNet::Server::HTTP and Net::Server::PSGI time each request with alarm() and a local ALRM handler. Under the Thread server type that code runs in a handler thread, but the alarm is process-wide and the main thread installs no ALRM handler, so SIGALRM ends the server process.\n\nA remote client that connects and sends an incomplete request, or nothing, stops the server once the header timeout expires.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v3": {
+                  "baseScore": 6.5,
+                  "baseSeverity": "MEDIUM",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

@@ -1,0 +1,367 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "critical"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Buffer overflow in pngpread.c in libpng before 1.2.44 and 1.4.x before 1.4.3, as used in progressive applications, might allow remote attackers to execute arbitrary code via a PNG image that triggers an additional data row.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Prima-codecs-win32-2010-1205-libpng JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2010/cpansa-prima-codecs-win32-2010-1205-libpng.json"
+         },
+         {
+            "category": "external",
+            "summary": "http://libpng.git.sourceforge.net/git/gitweb.cgi?p=libpng/libpng;a=commitdiff;h=188eb6b42602bf7d7ae708a21897923b6a83fe7c#patch18",
+            "url": "http://libpng.git.sourceforge.net/git/gitweb.cgi?p=libpng/libpng;a=commitdiff;h=188eb6b42602bf7d7ae708a21897923b6a83fe7c#patch18"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.vupen.com/english/advisories/2010/1612",
+            "url": "http://www.vupen.com/english/advisories/2010/1612"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/40302",
+            "url": "http://secunia.com/advisories/40302"
+         },
+         {
+            "category": "external",
+            "summary": "https://bugzilla.redhat.com/show_bug.cgi?id=608238",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=608238"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/bid/41174",
+            "url": "http://www.securityfocus.com/bid/41174"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.libpng.org/pub/png/libpng.html",
+            "url": "http://www.libpng.org/pub/png/libpng.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://bugs.webkit.org/show_bug.cgi?id=40798",
+            "url": "https://bugs.webkit.org/show_bug.cgi?id=40798"
+         },
+         {
+            "category": "external",
+            "summary": "http://code.google.com/p/chromium/issues/detail?id=45983",
+            "url": "http://code.google.com/p/chromium/issues/detail?id=45983"
+         },
+         {
+            "category": "external",
+            "summary": "http://googlechromereleases.blogspot.com/2010/07/stable-channel-update.html",
+            "url": "http://googlechromereleases.blogspot.com/2010/07/stable-channel-update.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://trac.webkit.org/changeset/61816",
+            "url": "http://trac.webkit.org/changeset/61816"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/40472",
+            "url": "http://secunia.com/advisories/40472"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.vupen.com/english/advisories/2010/1755",
+            "url": "http://www.vupen.com/english/advisories/2010/1755"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.ubuntu.com/usn/USN-960-1",
+            "url": "http://www.ubuntu.com/usn/USN-960-1"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.mandriva.com/security/advisories?name=MDVSA-2010:133",
+            "url": "http://www.mandriva.com/security/advisories?name=MDVSA-2010:133"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.debian.org/security/2010/dsa-2072",
+            "url": "http://www.debian.org/security/2010/dsa-2072"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.fedoraproject.org/pipermail/package-announce/2010-July/044397.html",
+            "url": "http://lists.fedoraproject.org/pipermail/package-announce/2010-July/044397.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/40547",
+            "url": "http://secunia.com/advisories/40547"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.fedoraproject.org/pipermail/package-announce/2010-July/044283.html",
+            "url": "http://lists.fedoraproject.org/pipermail/package-announce/2010-July/044283.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.vupen.com/english/advisories/2010/1846",
+            "url": "http://www.vupen.com/english/advisories/2010/1846"
+         },
+         {
+            "category": "external",
+            "summary": "https://bugzilla.mozilla.org/show_bug.cgi?id=570451",
+            "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=570451"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.vupen.com/english/advisories/2010/1837",
+            "url": "http://www.vupen.com/english/advisories/2010/1837"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.vupen.com/english/advisories/2010/1877",
+            "url": "http://www.vupen.com/english/advisories/2010/1877"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.apple.com/archives/security-announce/2010//Aug/msg00003.html",
+            "url": "http://lists.apple.com/archives/security-announce/2010//Aug/msg00003.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://support.apple.com/kb/HT4312",
+            "url": "http://support.apple.com/kb/HT4312"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.opensuse.org/opensuse-security-announce/2010-09/msg00006.html",
+            "url": "http://lists.opensuse.org/opensuse-security-announce/2010-09/msg00006.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.vmware.com/security/advisories/VMSA-2010-0014.html",
+            "url": "http://www.vmware.com/security/advisories/VMSA-2010-0014.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/41574",
+            "url": "http://secunia.com/advisories/41574"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.vmware.com/pipermail/security-announce/2010/000105.html",
+            "url": "http://lists.vmware.com/pipermail/security-announce/2010/000105.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.vupen.com/english/advisories/2010/2491",
+            "url": "http://www.vupen.com/english/advisories/2010/2491"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.apple.com/archives/security-announce/2010//Nov/msg00000.html",
+            "url": "http://lists.apple.com/archives/security-announce/2010//Nov/msg00000.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://support.apple.com/kb/HT4435",
+            "url": "http://support.apple.com/kb/HT4435"
+         },
+         {
+            "category": "external",
+            "summary": "http://support.apple.com/kb/HT4456",
+            "url": "http://support.apple.com/kb/HT4456"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.apple.com/archives/security-announce/2010//Nov/msg00003.html",
+            "url": "http://lists.apple.com/archives/security-announce/2010//Nov/msg00003.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.vupen.com/english/advisories/2010/3045",
+            "url": "http://www.vupen.com/english/advisories/2010/3045"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.vupen.com/english/advisories/2010/3046",
+            "url": "http://www.vupen.com/english/advisories/2010/3046"
+         },
+         {
+            "category": "external",
+            "summary": "http://support.apple.com/kb/HT4457",
+            "url": "http://support.apple.com/kb/HT4457"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/42314",
+            "url": "http://secunia.com/advisories/42314"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/42317",
+            "url": "http://secunia.com/advisories/42317"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.apple.com/archives/security-announce/2011/Mar/msg00000.html",
+            "url": "http://lists.apple.com/archives/security-announce/2011/Mar/msg00000.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://support.apple.com/kb/HT4554",
+            "url": "http://support.apple.com/kb/HT4554"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.apple.com/archives/security-announce/2011//Mar/msg00004.html",
+            "url": "http://lists.apple.com/archives/security-announce/2011//Mar/msg00004.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://support.apple.com/kb/HT4566",
+            "url": "http://support.apple.com/kb/HT4566"
+         },
+         {
+            "category": "external",
+            "summary": "http://blackberry.com/btsc/KB27244",
+            "url": "http://blackberry.com/btsc/KB27244"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/40336",
+            "url": "http://secunia.com/advisories/40336"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.vupen.com/english/advisories/2010/1637",
+            "url": "http://www.vupen.com/english/advisories/2010/1637"
+         },
+         {
+            "category": "external",
+            "summary": "http://slackware.com/security/viewer.php?l=slackware-security&y=2010&m=slackware-security.613061",
+            "url": "http://slackware.com/security/viewer.php?l=slackware-security&y=2010&m=slackware-security.613061"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.mozilla.org/security/announce/2010/mfsa2010-41.html",
+            "url": "http://www.mozilla.org/security/announce/2010/mfsa2010-41.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://exchange.xforce.ibmcloud.com/vulnerabilities/59815",
+            "url": "https://exchange.xforce.ibmcloud.com/vulnerabilities/59815"
+         },
+         {
+            "category": "external",
+            "summary": "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A11851",
+            "url": "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A11851"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2010-1205 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2010-1205"
+         }
+      ],
+      "title": "Prima-codecs-win32 vulnerability",
+      "tracking": {
+         "current_release_date": "2010-06-30T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Prima-codecs-win32-2010-1205-libpng",
+         "initial_release_date": "2010-06-30T00:00:00",
+         "revision_history": [
+            {
+               "date": "2010-06-30T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=1.00|<=1.01",
+                  "product": {
+                     "name": "Prima-codecs-win32 greater than or equal 1.00 and less than or equal 1.01",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Prima-codecs-win32"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Prima-codecs-win32"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2010-1205",
+         "cwe": {
+            "id": "CWE-120",
+            "name": "Buffer Copy without Checking Size of Input ('Classic Buffer Overflow')"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Buffer overflow in pngpread.c in libpng before 1.2.44 and 1.4.x before 1.4.3, as used in progressive applications, might allow remote attackers to execute arbitrary code via a PNG image that triggers an additional data row.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 7.5,
+                  "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+                  "version": "2.0"
+               },
+               "cvss_v3": {
+                  "baseScore": 9.8,
+                  "baseSeverity": "CRITICAL",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

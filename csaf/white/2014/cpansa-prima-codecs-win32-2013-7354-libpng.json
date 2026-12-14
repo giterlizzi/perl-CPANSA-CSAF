@@ -1,0 +1,139 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Multiple integer overflows in libpng before 1.5.14rc03 allow remote attackers to cause a denial of service (crash) via a crafted image to the (1) png_set_sPLT or (2) png_set_text_2 function, which triggers a heap-based buffer overflow.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Prima-codecs-win32-2013-7354-libpng JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2014/cpansa-prima-codecs-win32-2013-7354-libpng.json"
+         },
+         {
+            "category": "external",
+            "summary": "http://seclists.org/oss-sec/2014/q2/83",
+            "url": "http://seclists.org/oss-sec/2014/q2/83"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.opensuse.org/opensuse-updates/2014-05/msg00015.html",
+            "url": "http://lists.opensuse.org/opensuse-updates/2014-05/msg00015.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://sourceforge.net/p/libpng/bugs/199/",
+            "url": "http://sourceforge.net/p/libpng/bugs/199/"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/bid/67344",
+            "url": "http://www.securityfocus.com/bid/67344"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2013-7354 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2013-7354"
+         }
+      ],
+      "title": "Prima-codecs-win32 vulnerability",
+      "tracking": {
+         "current_release_date": "2014-05-06T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Prima-codecs-win32-2013-7354-libpng",
+         "initial_release_date": "2014-05-06T00:00:00",
+         "revision_history": [
+            {
+               "date": "2014-05-06T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=1.00|<=1.01",
+                  "product": {
+                     "name": "Prima-codecs-win32 greater than or equal 1.00 and less than or equal 1.01",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Prima-codecs-win32"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Prima-codecs-win32"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2013-7354",
+         "cwe": {
+            "id": "CWE-189",
+            "name": "Numeric Errors"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Multiple integer overflows in libpng before 1.5.14rc03 allow remote attackers to cause a denial of service (crash) via a crafted image to the (1) png_set_sPLT or (2) png_set_text_2 function, which triggers a heap-based buffer overflow.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 5.0,
+                  "vectorString": "AV:N/AC:L/Au:N/C:N/I:N/A:P",
+                  "version": "2.0"
+               },
+               "cvss_v3": {
+                  "baseScore": 6.5,
+                  "baseSeverity": "MEDIUM",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

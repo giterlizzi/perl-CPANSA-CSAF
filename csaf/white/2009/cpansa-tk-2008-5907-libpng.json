@@ -1,0 +1,159 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "The png_check_keyword function in pngwutil.c in libpng before 1.0.42, and 1.2.x before 1.2.34, might allow context-dependent attackers to set the value of an arbitrary memory location to zero via vectors involving creation of crafted PNG files with keywords, related to an implicit cast of the '\\\\0' character constant to a NULL pointer. NOTE: some sources incorrectly report this as a double free vulnerability.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Tk-2008-5907-libpng JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2009/cpansa-tk-2008-5907-libpng.json"
+         },
+         {
+            "category": "external",
+            "summary": "http://libpng.sourceforge.net/index.html",
+            "url": "http://libpng.sourceforge.net/index.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://openwall.com/lists/oss-security/2009/01/09/1",
+            "url": "http://openwall.com/lists/oss-security/2009/01/09/1"
+         },
+         {
+            "category": "external",
+            "summary": "http://sourceforge.net/mailarchive/forum.php?thread_name=4B6F0239C13D0245820603C036D180BC79FBAA%40CABOTUKEXCH01.cabot.local&forum_name=png-mng-implement",
+            "url": "http://sourceforge.net/mailarchive/forum.php?thread_name=4B6F0239C13D0245820603C036D180BC79FBAA%40CABOTUKEXCH01.cabot.local&forum_name=png-mng-implement"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.opensuse.org/opensuse-security-announce/2009-02/msg00000.html",
+            "url": "http://lists.opensuse.org/opensuse-security-announce/2009-02/msg00000.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.mandriva.com/security/advisories?name=MDVSA-2009:051",
+            "url": "http://www.mandriva.com/security/advisories?name=MDVSA-2009:051"
+         },
+         {
+            "category": "external",
+            "summary": "http://security.gentoo.org/glsa/glsa-200903-28.xml",
+            "url": "http://security.gentoo.org/glsa/glsa-200903-28.xml"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/34320",
+            "url": "http://secunia.com/advisories/34320"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/34388",
+            "url": "http://secunia.com/advisories/34388"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.debian.org/security/2009/dsa-1750",
+            "url": "http://www.debian.org/security/2009/dsa-1750"
+         },
+         {
+            "category": "external",
+            "summary": "https://exchange.xforce.ibmcloud.com/vulnerabilities/48128",
+            "url": "https://exchange.xforce.ibmcloud.com/vulnerabilities/48128"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2008-5907 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2008-5907"
+         }
+      ],
+      "title": "Tk vulnerability",
+      "tracking": {
+         "current_release_date": "2009-01-15T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Tk-2008-5907-libpng",
+         "initial_release_date": "2009-01-15T00:00:00",
+         "revision_history": [
+            {
+               "date": "2009-01-15T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>804.024|<=804.027",
+                  "product": {
+                     "name": "Tk greater than 804.024 and less than or equal 804.027",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Tk"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Tk"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2008-5907",
+         "notes": [
+            {
+               "category": "description",
+               "text": "The png_check_keyword function in pngwutil.c in libpng before 1.0.42, and 1.2.x before 1.2.34, might allow context-dependent attackers to set the value of an arbitrary memory location to zero via vectors involving creation of crafted PNG files with keywords, related to an implicit cast of the '\\0' character constant to a NULL pointer.  NOTE: some sources incorrectly report this as a double free vulnerability.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 5.0,
+                  "vectorString": "AV:N/AC:L/Au:N/C:N/I:P/A:N",
+                  "version": "2.0"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

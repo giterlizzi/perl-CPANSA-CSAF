@@ -1,0 +1,145 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Time::Zone versions from 2.34_02 before 2.36 for Perl pass any zone name containing a slash to the C library as TZ, so a zone naming a FIFO or device blocks the process in tz_offset.\n\nTime::Zone provides miscellaneous time zone manipulation routines.\n\ntz_offset and tz2zone take such a name as an IANA time zone name, set the TZ environment variable to it and call tzset. The C library opens a TZ value that starts with \"/\" as a zone file, so a FIFO or blocking device hangs the process inside tzset. The zone argument of Date::Parse str2time and strptime reaches tz_offset too.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-TimeDate-2026-123098 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-timedate-2026-123098.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/cpan-authors/TimeDate/commit/82a93a7f36e63afb34417b9a2ca24bd18f734795.patch",
+            "url": "https://github.com/cpan-authors/TimeDate/commit/82a93a7f36e63afb34417b9a2ca24bd18f734795.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/cpan-authors/TimeDate/commit/9da4290167f334d391ac6b01ed7d0a58505e793f.patch",
+            "url": "https://github.com/cpan-authors/TimeDate/commit/9da4290167f334d391ac6b01ed7d0a58505e793f.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/cpan-authors/TimeDate/security/advisories/GHSA-978p-9q5g-2633",
+            "url": "https://github.com/cpan-authors/TimeDate/security/advisories/GHSA-978p-9q5g-2633"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/ATOOMIC/TimeDate-2.35/source/lib/Time/Zone.pm",
+            "url": "https://metacpan.org/release/ATOOMIC/TimeDate-2.35/source/lib/Time/Zone.pm"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/ATOOMIC/TimeDate-2.36/changes",
+            "url": "https://metacpan.org/release/ATOOMIC/TimeDate-2.36/changes"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2026/12/09/13",
+            "url": "http://www.openwall.com/lists/oss-security/2026/12/09/13"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-123098 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123098"
+         }
+      ],
+      "title": "TimeDate vulnerability",
+      "tracking": {
+         "current_release_date": "2026-12-09T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-TimeDate-2026-123098",
+         "initial_release_date": "2026-12-09T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-12-09T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=2.34_02|<2.36",
+                  "product": {
+                     "name": "TimeDate greater than or equal 2.34_02 and less than 2.36",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/TimeDate"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=2.36",
+                  "product": {
+                     "name": "TimeDate greater than or equal 2.36",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/TimeDate"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "TimeDate"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-123098",
+         "cwe": {
+            "id": "CWE-73",
+            "name": "External Control of File Name or Path"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Time::Zone versions from 2.34_02 before 2.36 for Perl pass any zone name containing a slash to the C library as TZ, so a zone naming a FIFO or device blocks the process in tz_offset.\n\nTime::Zone provides miscellaneous time zone manipulation routines.\n\ntz_offset and tz2zone take such a name as an IANA time zone name, set the TZ environment variable to it and call tzset. The C library opens a TZ value that starts with \"/\" as a zone file, so a FIFO or blocking device hangs the process inside tzset. The zone argument of Date::Parse str2time and strptime reaches tz_offset too.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         }
+      }
+   ]
+}

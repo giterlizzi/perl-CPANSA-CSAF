@@ -1,0 +1,147 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "medium"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "** DISPUTED ** A Memory Leak vulnerability exists in SQLite Project SQLite3 3.35.1 and 3.37.0 via maliciously crafted SQL Queries (made via editing the Database File), it is possible to query a record, and leak subsequent bytes of memory that extend beyond the record, which could let a malicious user obtain sensitive information. NOTE: The developer disputes this as a vulnerability stating that If you give SQLite a corrupted database file and submit a query against the database, it might read parts of the database that you did not intend or expect.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-DBD-SQLite-2021-45346-sqlite JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2022/cpansa-dbd-sqlite-2021-45346-sqlite.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/guyinatuxedo/sqlite3_record_leaking",
+            "url": "https://github.com/guyinatuxedo/sqlite3_record_leaking"
+         },
+         {
+            "category": "external",
+            "summary": "https://security.netapp.com/advisory/ntap-20220303-0001/",
+            "url": "https://security.netapp.com/advisory/ntap-20220303-0001/"
+         },
+         {
+            "category": "external",
+            "summary": "https://sqlite.org/forum/forumpost/53de8864ba114bf6",
+            "url": "https://sqlite.org/forum/forumpost/53de8864ba114bf6"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.sqlite.org/cves.html#status_of_recent_sqlite_cves",
+            "url": "https://www.sqlite.org/cves.html#status_of_recent_sqlite_cves"
+         },
+         {
+            "category": "external",
+            "summary": "https://sqlite.org/forum/forumpost/056d557c2f8c452ed5",
+            "url": "https://sqlite.org/forum/forumpost/056d557c2f8c452ed5"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2021-45346 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-45346"
+         }
+      ],
+      "title": "DBD-SQLite vulnerability",
+      "tracking": {
+         "current_release_date": "2022-02-14T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-DBD-SQLite-2021-45346-sqlite",
+         "initial_release_date": "2022-02-14T00:00:00",
+         "revision_history": [
+            {
+               "date": "2022-02-14T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/1.71_01",
+                  "product": {
+                     "name": "DBD-SQLite equal 1.71_01",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/DBD-SQLite"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "DBD-SQLite"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2021-45346",
+         "cwe": {
+            "id": "CWE-401",
+            "name": "Missing Release of Memory after Effective Lifetime"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "A Memory Leak vulnerability exists in SQLite Project SQLite3 3.35.1 and 3.37.0 via maliciously crafted SQL Queries (made via editing the Database File), it is possible to query a record, and leak subsequent bytes of memory that extend beyond the record, which could let a malicious user obtain sensitive information. NOTE: The developer disputes this as a vulnerability stating that If you give SQLite a corrupted database file and submit a query against the database, it might read parts of the database that you did not intend or expect.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 4.0,
+                  "vectorString": "AV:N/AC:L/Au:S/C:P/I:N/A:N",
+                  "version": "2.0"
+               },
+               "cvss_v3": {
+                  "baseScore": 4.3,
+                  "baseSeverity": "MEDIUM",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

@@ -1,0 +1,257 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "medium"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "In Bootstrap before 3.4.1 and 4.3.x before 4.3.1, XSS is possible in the tooltip or popover data-template attribute.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-MySQL-Admin-2019-8331-bootstrap JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2019/cpansa-mysql-admin-2019-8331-bootstrap.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/twbs/bootstrap/releases/tag/v4.3.1",
+            "url": "https://github.com/twbs/bootstrap/releases/tag/v4.3.1"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/twbs/bootstrap/pull/28236",
+            "url": "https://github.com/twbs/bootstrap/pull/28236"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/bid/107375",
+            "url": "http://www.securityfocus.com/bid/107375"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/twbs/bootstrap/releases/tag/v3.4.1",
+            "url": "https://github.com/twbs/bootstrap/releases/tag/v3.4.1"
+         },
+         {
+            "category": "external",
+            "summary": "https://blog.getbootstrap.com/2019/02/13/bootstrap-4-3-1-and-3-4-1/",
+            "url": "https://blog.getbootstrap.com/2019/02/13/bootstrap-4-3-1-and-3-4-1/"
+         },
+         {
+            "category": "external",
+            "summary": "https://support.f5.com/csp/article/K24383845",
+            "url": "https://support.f5.com/csp/article/K24383845"
+         },
+         {
+            "category": "external",
+            "summary": "https://seclists.org/bugtraq/2019/May/18",
+            "url": "https://seclists.org/bugtraq/2019/May/18"
+         },
+         {
+            "category": "external",
+            "summary": "http://seclists.org/fulldisclosure/2019/May/13",
+            "url": "http://seclists.org/fulldisclosure/2019/May/13"
+         },
+         {
+            "category": "external",
+            "summary": "http://seclists.org/fulldisclosure/2019/May/11",
+            "url": "http://seclists.org/fulldisclosure/2019/May/11"
+         },
+         {
+            "category": "external",
+            "summary": "http://seclists.org/fulldisclosure/2019/May/10",
+            "url": "http://seclists.org/fulldisclosure/2019/May/10"
+         },
+         {
+            "category": "external",
+            "summary": "https://access.redhat.com/errata/RHSA-2019:1456",
+            "url": "https://access.redhat.com/errata/RHSA-2019:1456"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.apache.org/thread.html/54df3aeb4239b64b50b356f0ca6f986e3c4ca5b84c515dce077c7854@%3Cuser.flink.apache.org%3E",
+            "url": "https://lists.apache.org/thread.html/54df3aeb4239b64b50b356f0ca6f986e3c4ca5b84c515dce077c7854@%3Cuser.flink.apache.org%3E"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.apache.org/thread.html/10f0f3aefd51444d1198c65f44ffdf2d78ca3359423dbc1c168c9731@%3Cdev.flink.apache.org%3E",
+            "url": "https://lists.apache.org/thread.html/10f0f3aefd51444d1198c65f44ffdf2d78ca3359423dbc1c168c9731@%3Cdev.flink.apache.org%3E"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.apache.org/thread.html/17ff53f7999e74fbe3cc0ceb4e1c3b00b180b7c5afec8e978837bc49@%3Cuser.flink.apache.org%3E",
+            "url": "https://lists.apache.org/thread.html/17ff53f7999e74fbe3cc0ceb4e1c3b00b180b7c5afec8e978837bc49@%3Cuser.flink.apache.org%3E"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.apache.org/thread.html/52bafac05ad174000ea465fe275fd3cc7bd5c25535a7631c0bc9bfb2@%3Cuser.flink.apache.org%3E",
+            "url": "https://lists.apache.org/thread.html/52bafac05ad174000ea465fe275fd3cc7bd5c25535a7631c0bc9bfb2@%3Cuser.flink.apache.org%3E"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.apache.org/thread.html/52e0e6b5df827ee7f1e68f7cc3babe61af3b2160f5d74a85469b7b0e@%3Cdev.superset.apache.org%3E",
+            "url": "https://lists.apache.org/thread.html/52e0e6b5df827ee7f1e68f7cc3babe61af3b2160f5d74a85469b7b0e@%3Cdev.superset.apache.org%3E"
+         },
+         {
+            "category": "external",
+            "summary": "https://access.redhat.com/errata/RHSA-2019:3023",
+            "url": "https://access.redhat.com/errata/RHSA-2019:3023"
+         },
+         {
+            "category": "external",
+            "summary": "https://access.redhat.com/errata/RHSA-2019:3024",
+            "url": "https://access.redhat.com/errata/RHSA-2019:3024"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.apache.org/thread.html/b0656d359c7d40ec9f39c8cc61bca66802ef9a2a12ee199f5b0c1442@%3Cdev.drill.apache.org%3E",
+            "url": "https://lists.apache.org/thread.html/b0656d359c7d40ec9f39c8cc61bca66802ef9a2a12ee199f5b0c1442@%3Cdev.drill.apache.org%3E"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.apache.org/thread.html/519eb0fd45642dcecd9ff74cb3e71c20a4753f7d82e2f07864b5108f@%3Cdev.drill.apache.org%3E",
+            "url": "https://lists.apache.org/thread.html/519eb0fd45642dcecd9ff74cb3e71c20a4753f7d82e2f07864b5108f@%3Cdev.drill.apache.org%3E"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.apache.org/thread.html/f9bc3e55f4e28d1dcd1a69aae6d53e609a758e34d2869b4d798e13cc@%3Cissues.drill.apache.org%3E",
+            "url": "https://lists.apache.org/thread.html/f9bc3e55f4e28d1dcd1a69aae6d53e609a758e34d2869b4d798e13cc@%3Cissues.drill.apache.org%3E"
+         },
+         {
+            "category": "external",
+            "summary": "https://support.f5.com/csp/article/K24383845?utm_source=f5support&amp;utm_medium=RSS",
+            "url": "https://support.f5.com/csp/article/K24383845?utm_source=f5support&amp;utm_medium=RSS"
+         },
+         {
+            "category": "external",
+            "summary": "http://packetstormsecurity.com/files/156743/OctoberCMS-Insecure-Dependencies.html",
+            "url": "http://packetstormsecurity.com/files/156743/OctoberCMS-Insecure-Dependencies.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.apache.org/thread.html/r3dc0cac8d856bca02bd6997355d7ff83027dcfc82f8646a29b89b714@%3Cissues.hbase.apache.org%3E",
+            "url": "https://lists.apache.org/thread.html/r3dc0cac8d856bca02bd6997355d7ff83027dcfc82f8646a29b89b714@%3Cissues.hbase.apache.org%3E"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.apache.org/thread.html/rd0e44e8ef71eeaaa3cf3d1b8b41eb25894372e2995ec908ce7624d26@%3Ccommits.pulsar.apache.org%3E",
+            "url": "https://lists.apache.org/thread.html/rd0e44e8ef71eeaaa3cf3d1b8b41eb25894372e2995ec908ce7624d26@%3Ccommits.pulsar.apache.org%3E"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.oracle.com/security-alerts/cpuApr2021.html",
+            "url": "https://www.oracle.com/security-alerts/cpuApr2021.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.tenable.com/security/tns-2021-14",
+            "url": "https://www.tenable.com/security/tns-2021-14"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2019-8331 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-8331"
+         }
+      ],
+      "title": "MySQL-Admin vulnerability",
+      "tracking": {
+         "current_release_date": "2019-02-20T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-MySQL-Admin-2019-8331-bootstrap",
+         "initial_release_date": "2019-02-20T00:00:00",
+         "revision_history": [
+            {
+               "date": "2019-02-20T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=1.14|<=1.18",
+                  "product": {
+                     "name": "MySQL-Admin greater than or equal 1.14 and less than or equal 1.18",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/MySQL-Admin"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "MySQL-Admin"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2019-8331",
+         "cwe": {
+            "id": "CWE-79",
+            "name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "In Bootstrap before 3.4.1 and 4.3.x before 4.3.1, XSS is possible in the tooltip or popover data-template attribute.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 4.3,
+                  "vectorString": "AV:N/AC:M/Au:N/C:N/I:P/A:N",
+                  "version": "2.0"
+               },
+               "cvss_v3": {
+                  "baseScore": 6.1,
+                  "baseSeverity": "MEDIUM",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

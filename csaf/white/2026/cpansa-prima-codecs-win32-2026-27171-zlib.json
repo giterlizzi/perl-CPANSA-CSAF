@@ -1,0 +1,144 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "zlib before 1.3.2 allows CPU consumption via crc32_combine64 and crc32_combine_gen64 because x2nmodp can do right shifts within a loop that has no termination condition.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Prima-codecs-win32-2026-27171-zlib JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-prima-codecs-win32-2026-27171-zlib.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://7asecurity.com/blog/2026/02/zlib-7asecurity-audit/",
+            "url": "https://7asecurity.com/blog/2026/02/zlib-7asecurity-audit/"
+         },
+         {
+            "category": "external",
+            "summary": "https://7asecurity.com/reports/pentest-report-zlib-RC1.1.pdf",
+            "url": "https://7asecurity.com/reports/pentest-report-zlib-RC1.1.pdf"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/madler/zlib/issues/904",
+            "url": "https://github.com/madler/zlib/issues/904"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/madler/zlib/releases/tag/v1.3.2",
+            "url": "https://github.com/madler/zlib/releases/tag/v1.3.2"
+         },
+         {
+            "category": "external",
+            "summary": "https://ostif.org/zlib-audit-complete/",
+            "url": "https://ostif.org/zlib-audit-complete/"
+         },
+         {
+            "category": "external",
+            "summary": "https://7asecurity.com/reports/pentest-report-zlib-RC1.1.pdf",
+            "url": "https://7asecurity.com/reports/pentest-report-zlib-RC1.1.pdf"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-27171 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-27171"
+         }
+      ],
+      "title": "Prima-codecs-win32 vulnerability",
+      "tracking": {
+         "current_release_date": "2026-02-18T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Prima-codecs-win32-2026-27171-zlib",
+         "initial_release_date": "2026-02-18T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-02-18T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=1.00|<=1.01",
+                  "product": {
+                     "name": "Prima-codecs-win32 greater than or equal 1.00 and less than or equal 1.01",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Prima-codecs-win32"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Prima-codecs-win32"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-27171",
+         "cwe": {
+            "id": "CWE-1284",
+            "name": "Improper Validation of Specified Quantity in Input"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "zlib before 1.3.2 allows CPU consumption via crc32_combine64 and crc32_combine_gen64 because x2nmodp can do right shifts within a loop that has no termination condition.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v3": {
+                  "baseScore": 2.9,
+                  "baseSeverity": "LOW",
+                  "vectorString": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

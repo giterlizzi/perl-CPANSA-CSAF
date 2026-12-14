@@ -1,0 +1,168 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Integer overflow in the gs_heap_alloc_bytes function in base/gsmalloc.c in Ghostscript 9.15 and earlier allows remote attackers to cause a denial of service (crash) via a crafted Postscript (ps) file, as demonstrated by using the ps2pdf command, which triggers an out-of-bounds read or write.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Win32-Printer-2015-3228-jquery JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2015/cpansa-win32-printer-2015-3228-jquery.json"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.ubuntu.com/usn/USN-2697-1",
+            "url": "http://www.ubuntu.com/usn/USN-2697-1"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.debian.org/security/2015/dsa-3326",
+            "url": "http://www.debian.org/security/2015/dsa-3326"
+         },
+         {
+            "category": "external",
+            "summary": "http://git.ghostscript.com/?p=ghostpdl.git;a=commitdiff;h=0c0b0859",
+            "url": "http://git.ghostscript.com/?p=ghostpdl.git;a=commitdiff;h=0c0b0859"
+         },
+         {
+            "category": "external",
+            "summary": "http://bugs.ghostscript.com/show_bug.cgi?id=696041",
+            "url": "http://bugs.ghostscript.com/show_bug.cgi?id=696041"
+         },
+         {
+            "category": "external",
+            "summary": "http://bugs.ghostscript.com/show_bug.cgi?id=696070",
+            "url": "http://bugs.ghostscript.com/show_bug.cgi?id=696070"
+         },
+         {
+            "category": "external",
+            "summary": "http://openwall.com/lists/oss-security/2015/07/23/14",
+            "url": "http://openwall.com/lists/oss-security/2015/07/23/14"
+         },
+         {
+            "category": "external",
+            "summary": "https://bugzilla.redhat.com/show_bug.cgi?id=1232805",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1232805"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.oracle.com/technetwork/topics/security/bulletinjul2016-3090568.html",
+            "url": "http://www.oracle.com/technetwork/topics/security/bulletinjul2016-3090568.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/bid/76017",
+            "url": "http://www.securityfocus.com/bid/76017"
+         },
+         {
+            "category": "external",
+            "summary": "https://security.gentoo.org/glsa/201612-33",
+            "url": "https://security.gentoo.org/glsa/201612-33"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securitytracker.com/id/1033149",
+            "url": "http://www.securitytracker.com/id/1033149"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2015-3228 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-3228"
+         }
+      ],
+      "title": "Win32-Printer vulnerability",
+      "tracking": {
+         "current_release_date": "2015-08-11T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Win32-Printer-2015-3228-jquery",
+         "initial_release_date": "2015-08-11T00:00:00",
+         "revision_history": [
+            {
+               "date": "2015-08-11T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.7.0|<0.9.0",
+                  "product": {
+                     "name": "Win32-Printer greater than or equal 0.7.0 and less than 0.9.0",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Win32-Printer"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Win32-Printer"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2015-3228",
+         "cwe": {
+            "id": "CWE-189",
+            "name": "Numeric Errors"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Integer overflow in the gs_heap_alloc_bytes function in base/gsmalloc.c in Ghostscript 9.15 and earlier allows remote attackers to cause a denial of service (crash) via a crafted Postscript (ps) file, as demonstrated by using the ps2pdf command, which triggers an out-of-bounds read or write.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 6.8,
+                  "vectorString": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+                  "version": "2.0"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

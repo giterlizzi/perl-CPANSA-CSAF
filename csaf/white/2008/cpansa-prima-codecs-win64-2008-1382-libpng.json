@@ -1,0 +1,403 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "libpng 1.0.6 through 1.0.32, 1.2.0 through 1.2.26, and 1.4.0beta01 through 1.4.0beta19 allows context-dependent attackers to cause a denial of service (crash) and possibly execute arbitrary code via a PNG file with zero length \"unknown\" chunks, which trigger an access of uninitialized memory.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Prima-codecs-win64-2008-1382-libpng JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2008/cpansa-prima-codecs-win64-2008-1382-libpng.json"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.ocert.org/advisories/ocert-2008-003.html",
+            "url": "http://www.ocert.org/advisories/ocert-2008-003.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://libpng.sourceforge.net/Advisory-1.2.26.txt",
+            "url": "http://libpng.sourceforge.net/Advisory-1.2.26.txt"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/29792",
+            "url": "http://secunia.com/advisories/29792"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/bid/28770",
+            "url": "http://www.securityfocus.com/bid/28770"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securitytracker.com/id?1019840",
+            "url": "http://www.securitytracker.com/id?1019840"
+         },
+         {
+            "category": "external",
+            "summary": "http://security.gentoo.org/glsa/glsa-200804-15.xml",
+            "url": "http://security.gentoo.org/glsa/glsa-200804-15.xml"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/29678",
+            "url": "http://secunia.com/advisories/29678"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.osvdb.org/44364",
+            "url": "http://www.osvdb.org/44364"
+         },
+         {
+            "category": "external",
+            "summary": "http://wiki.rpath.com/wiki/Advisories:rPSA-2008-0151",
+            "url": "http://wiki.rpath.com/wiki/Advisories:rPSA-2008-0151"
+         },
+         {
+            "category": "external",
+            "summary": "http://slackware.com/security/viewer.php?l=slackware-security&y=2008&m=slackware-security.541247",
+            "url": "http://slackware.com/security/viewer.php?l=slackware-security&y=2008&m=slackware-security.541247"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.opensuse.org/opensuse-security-announce/2008-04/msg00011.html",
+            "url": "http://lists.opensuse.org/opensuse-security-announce/2008-04/msg00011.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/29992",
+            "url": "http://secunia.com/advisories/29992"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/29957",
+            "url": "http://secunia.com/advisories/29957"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/30009",
+            "url": "http://secunia.com/advisories/30009"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.redhat.com/archives/fedora-package-announce/2008-May/msg00721.html",
+            "url": "https://www.redhat.com/archives/fedora-package-announce/2008-May/msg00721.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.redhat.com/archives/fedora-package-announce/2008-May/msg00960.html",
+            "url": "https://www.redhat.com/archives/fedora-package-announce/2008-May/msg00960.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.redhat.com/archives/fedora-package-announce/2008-May/msg00951.html",
+            "url": "https://www.redhat.com/archives/fedora-package-announce/2008-May/msg00951.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.redhat.com/archives/fedora-package-announce/2008-June/msg00033.html",
+            "url": "https://www.redhat.com/archives/fedora-package-announce/2008-June/msg00033.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.redhat.com/archives/fedora-package-announce/2008-June/msg00080.html",
+            "url": "https://www.redhat.com/archives/fedora-package-announce/2008-June/msg00080.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.redhat.com/archives/fedora-package-announce/2008-June/msg00111.html",
+            "url": "https://www.redhat.com/archives/fedora-package-announce/2008-June/msg00111.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/30402",
+            "url": "http://secunia.com/advisories/30402"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/30486",
+            "url": "http://secunia.com/advisories/30486"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.mandriva.com/security/advisories?name=MDVSA-2008:156",
+            "url": "http://www.mandriva.com/security/advisories?name=MDVSA-2008:156"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.apple.com/archives/security-announce//2008/Sep/msg00005.html",
+            "url": "http://lists.apple.com/archives/security-announce//2008/Sep/msg00005.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/31882",
+            "url": "http://secunia.com/advisories/31882"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.us-cert.gov/cas/techalerts/TA08-260A.html",
+            "url": "http://www.us-cert.gov/cas/techalerts/TA08-260A.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://security.gentoo.org/glsa/glsa-200805-10.xml",
+            "url": "http://security.gentoo.org/glsa/glsa-200805-10.xml"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/30174",
+            "url": "http://secunia.com/advisories/30174"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/30157",
+            "url": "http://secunia.com/advisories/30157"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/33137",
+            "url": "http://secunia.com/advisories/33137"
+         },
+         {
+            "category": "external",
+            "summary": "http://security.gentoo.org/glsa/glsa-200812-15.xml",
+            "url": "http://security.gentoo.org/glsa/glsa-200812-15.xml"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/34388",
+            "url": "http://secunia.com/advisories/34388"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.debian.org/security/2009/dsa-1750",
+            "url": "http://www.debian.org/security/2009/dsa-1750"
+         },
+         {
+            "category": "external",
+            "summary": "http://support.apple.com/kb/HT3549",
+            "url": "http://support.apple.com/kb/HT3549"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/35074",
+            "url": "http://secunia.com/advisories/35074"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.apple.com/archives/security-announce/2009/May/msg00002.html",
+            "url": "http://lists.apple.com/archives/security-announce/2009/May/msg00002.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.us-cert.gov/cas/techalerts/TA09-133A.html",
+            "url": "http://www.us-cert.gov/cas/techalerts/TA09-133A.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.vupen.com/english/advisories/2009/1297",
+            "url": "http://www.vupen.com/english/advisories/2009/1297"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/35258",
+            "url": "http://secunia.com/advisories/35258"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.vmware.com/security/advisories/VMSA-2009-0007.html",
+            "url": "http://www.vmware.com/security/advisories/VMSA-2009-0007.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.vupen.com/english/advisories/2009/1451",
+            "url": "http://www.vupen.com/english/advisories/2009/1451"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.vupen.com/english/advisories/2009/1462",
+            "url": "http://www.vupen.com/english/advisories/2009/1462"
+         },
+         {
+            "category": "external",
+            "summary": "http://sunsolve.sun.com/search/document.do?assetkey=1-66-259989-1",
+            "url": "http://sunsolve.sun.com/search/document.do?assetkey=1-66-259989-1"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/35302",
+            "url": "http://secunia.com/advisories/35302"
+         },
+         {
+            "category": "external",
+            "summary": "http://support.avaya.com/elmodocs2/security/ASA-2009-208.htm",
+            "url": "http://support.avaya.com/elmodocs2/security/ASA-2009-208.htm"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/35386",
+            "url": "http://secunia.com/advisories/35386"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.vupen.com/english/advisories/2009/1560",
+            "url": "http://www.vupen.com/english/advisories/2009/1560"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/34152",
+            "url": "http://secunia.com/advisories/34152"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.redhat.com/support/errata/RHSA-2009-0333.html",
+            "url": "http://www.redhat.com/support/errata/RHSA-2009-0333.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://sunsolve.sun.com/search/document.do?assetkey=1-77-1020521.1-1",
+            "url": "http://sunsolve.sun.com/search/document.do?assetkey=1-77-1020521.1-1"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.vupen.com/english/advisories/2008/1225/references",
+            "url": "http://www.vupen.com/english/advisories/2008/1225/references"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.vupen.com/english/advisories/2008/2584",
+            "url": "http://www.vupen.com/english/advisories/2008/2584"
+         },
+         {
+            "category": "external",
+            "summary": "https://exchange.xforce.ibmcloud.com/vulnerabilities/41800",
+            "url": "https://exchange.xforce.ibmcloud.com/vulnerabilities/41800"
+         },
+         {
+            "category": "external",
+            "summary": "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A6275",
+            "url": "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A6275"
+         },
+         {
+            "category": "external",
+            "summary": "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A10326",
+            "url": "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A10326"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/archive/1/503912/100/0/threaded",
+            "url": "http://www.securityfocus.com/archive/1/503912/100/0/threaded"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/archive/1/491424/100/0/threaded",
+            "url": "http://www.securityfocus.com/archive/1/491424/100/0/threaded"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/archive/1/490823/100/0/threaded",
+            "url": "http://www.securityfocus.com/archive/1/490823/100/0/threaded"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2008-1382 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2008-1382"
+         }
+      ],
+      "title": "Prima-codecs-win64 vulnerability",
+      "tracking": {
+         "current_release_date": "2008-04-14T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Prima-codecs-win64-2008-1382-libpng",
+         "initial_release_date": "2008-04-14T00:00:00",
+         "revision_history": [
+            {
+               "date": "2008-04-14T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=1.01|<=1.02",
+                  "product": {
+                     "name": "Prima-codecs-win64 greater than or equal 1.01 and less than or equal 1.02",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Prima-codecs-win64"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Prima-codecs-win64"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2008-1382",
+         "cwe": {
+            "id": "CWE-189",
+            "name": "Numeric Errors"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "libpng 1.0.6 through 1.0.32, 1.2.0 through 1.2.26, and 1.4.0beta01 through 1.4.0beta19 allows context-dependent attackers to cause a denial of service (crash) and possibly execute arbitrary code via a PNG file with zero length \"unknown\" chunks, which trigger an access of uninitialized memory.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 7.5,
+                  "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+                  "version": "2.0"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

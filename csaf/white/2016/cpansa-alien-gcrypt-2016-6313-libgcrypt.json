@@ -1,0 +1,177 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "medium"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "The mixing functions in the random number generator in Libgcrypt before 1.5.6, 1.6.x before 1.6.6, and 1.7.x before 1.7.3 and GnuPG before 1.4.21 make it easier for attackers to obtain the values of 160 bits by leveraging knowledge of the previous 4640 bits.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Alien-GCrypt-2016-6313-libgcrypt JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2016/cpansa-alien-gcrypt-2016-6313-libgcrypt.json"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.ubuntu.com/usn/USN-3065-1",
+            "url": "http://www.ubuntu.com/usn/USN-3065-1"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.ubuntu.com/usn/USN-3064-1",
+            "url": "http://www.ubuntu.com/usn/USN-3064-1"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.gnupg.org/pipermail/gnupg-announce/2016q3/000395.html",
+            "url": "https://lists.gnupg.org/pipermail/gnupg-announce/2016q3/000395.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://git.gnupg.org/cgi-bin/gitweb.cgi?p=libgcrypt.git;a=blob_plain;f=NEWS",
+            "url": "https://git.gnupg.org/cgi-bin/gitweb.cgi?p=libgcrypt.git;a=blob_plain;f=NEWS"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.debian.org/security/2016/dsa-3649",
+            "url": "http://www.debian.org/security/2016/dsa-3649"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.debian.org/security/2016/dsa-3650",
+            "url": "http://www.debian.org/security/2016/dsa-3650"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/bid/92527",
+            "url": "http://www.securityfocus.com/bid/92527"
+         },
+         {
+            "category": "external",
+            "summary": "https://security.gentoo.org/glsa/201612-01",
+            "url": "https://security.gentoo.org/glsa/201612-01"
+         },
+         {
+            "category": "external",
+            "summary": "https://security.gentoo.org/glsa/201610-04",
+            "url": "https://security.gentoo.org/glsa/201610-04"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securitytracker.com/id/1036635",
+            "url": "http://www.securitytracker.com/id/1036635"
+         },
+         {
+            "category": "external",
+            "summary": "http://rhn.redhat.com/errata/RHSA-2016-2674.html",
+            "url": "http://rhn.redhat.com/errata/RHSA-2016-2674.html"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2016-6313 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-6313"
+         }
+      ],
+      "title": "Alien-GCrypt vulnerability",
+      "tracking": {
+         "current_release_date": "2016-12-13T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Alien-GCrypt-2016-6313-libgcrypt",
+         "initial_release_date": "2016-12-13T00:00:00",
+         "revision_history": [
+            {
+               "date": "2016-12-13T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=1.6.2.0|<=1.6.2.1",
+                  "product": {
+                     "name": "Alien-GCrypt greater than or equal 1.6.2.0 and less than or equal 1.6.2.1",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Alien-GCrypt"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Alien-GCrypt"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2016-6313",
+         "cwe": {
+            "id": "CWE-200",
+            "name": "Exposure of Sensitive Information to an Unauthorized Actor"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "The mixing functions in the random number generator in Libgcrypt before 1.5.6, 1.6.x before 1.6.6, and 1.7.x before 1.7.3 and GnuPG before 1.4.21 make it easier for attackers to obtain the values of 160 bits by leveraging knowledge of the previous 4640 bits.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 5.0,
+                  "vectorString": "AV:N/AC:L/Au:N/C:P/I:N/A:N",
+                  "version": "2.0"
+               },
+               "cvss_v3": {
+                  "baseScore": 5.3,
+                  "baseSeverity": "MEDIUM",
+                  "vectorString": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+                  "version": "3.0"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

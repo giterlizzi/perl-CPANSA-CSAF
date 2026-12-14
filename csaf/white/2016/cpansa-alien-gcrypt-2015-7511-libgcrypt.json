@@ -1,0 +1,167 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "low"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Libgcrypt before 1.6.5 does not properly perform elliptic-point curve multiplication during decryption, which makes it easier for physically proximate attackers to extract ECDH keys by measuring electromagnetic emanations.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Alien-GCrypt-2015-7511-libgcrypt JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2016/cpansa-alien-gcrypt-2015-7511-libgcrypt.json"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.cs.tau.ac.IL/~tromer/ecdh/",
+            "url": "http://www.cs.tau.ac.IL/~tromer/ecdh/"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.debian.org/security/2016/dsa-3474",
+            "url": "http://www.debian.org/security/2016/dsa-3474"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.ubuntu.com/usn/USN-2896-1",
+            "url": "http://www.ubuntu.com/usn/USN-2896-1"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.gnupg.org/pipermail/gnupg-announce/2016q1/000384.html",
+            "url": "https://lists.gnupg.org/pipermail/gnupg-announce/2016q1/000384.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.debian.org/security/2016/dsa-3478",
+            "url": "http://www.debian.org/security/2016/dsa-3478"
+         },
+         {
+            "category": "external",
+            "summary": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/W2IL4PAEICHGA2XMQYRY3MIWHM4GMPAG/",
+            "url": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/W2IL4PAEICHGA2XMQYRY3MIWHM4GMPAG/"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/bid/83253",
+            "url": "http://www.securityfocus.com/bid/83253"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.opensuse.org/opensuse-updates/2016-05/msg00027.html",
+            "url": "http://lists.opensuse.org/opensuse-updates/2016-05/msg00027.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://security.gentoo.org/glsa/201610-04",
+            "url": "https://security.gentoo.org/glsa/201610-04"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2015-7511 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-7511"
+         }
+      ],
+      "title": "Alien-GCrypt vulnerability",
+      "tracking": {
+         "current_release_date": "2016-04-19T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Alien-GCrypt-2015-7511-libgcrypt",
+         "initial_release_date": "2016-04-19T00:00:00",
+         "revision_history": [
+            {
+               "date": "2016-04-19T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=1.6.2.0|<=1.6.2.1",
+                  "product": {
+                     "name": "Alien-GCrypt greater than or equal 1.6.2.0 and less than or equal 1.6.2.1",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Alien-GCrypt"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Alien-GCrypt"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2015-7511",
+         "cwe": {
+            "id": "CWE-200",
+            "name": "Exposure of Sensitive Information to an Unauthorized Actor"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Libgcrypt before 1.6.5 does not properly perform elliptic-point curve multiplication during decryption, which makes it easier for physically proximate attackers to extract ECDH keys by measuring electromagnetic emanations.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 1.9,
+                  "vectorString": "AV:L/AC:M/Au:N/C:P/I:N/A:N",
+                  "version": "2.0"
+               },
+               "cvss_v3": {
+                  "baseScore": 2.0,
+                  "baseSeverity": "LOW",
+                  "vectorString": "CVSS:3.0/AV:P/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+                  "version": "3.0"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

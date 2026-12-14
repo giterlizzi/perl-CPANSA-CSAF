@@ -1,0 +1,284 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Multiple integer overflows in the (1) png_read_png in pngread.c or (2) png_handle_sPLT functions in pngrutil.c or (3) progressive display image reading capability in libpng 1.2.5 and earlier allow remote attackers to cause a denial of service (application crash) via a malformed PNG image.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Tk-2004-0599-libpng JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2004/cpansa-tk-2004-0599-libpng.json"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/bid/10857",
+            "url": "http://www.securityfocus.com/bid/10857"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.us-cert.gov/cas/techalerts/TA04-217A.html",
+            "url": "http://www.us-cert.gov/cas/techalerts/TA04-217A.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://scary.beasts.org/security/CESA-2004-001.txt",
+            "url": "http://scary.beasts.org/security/CESA-2004-001.txt"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.apple.com/mhonarc/security-announce/msg00056.html",
+            "url": "http://lists.apple.com/mhonarc/security-announce/msg00056.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://distro.conectiva.com.br/atualizacoes/?id=a&anuncio=000856",
+            "url": "http://distro.conectiva.com.br/atualizacoes/?id=a&anuncio=000856"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.debian.org/security/2004/dsa-536",
+            "url": "http://www.debian.org/security/2004/dsa-536"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.debian.org/security/2004/dsa-570",
+            "url": "http://www.debian.org/security/2004/dsa-570"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.debian.org/security/2004/dsa-571",
+            "url": "http://www.debian.org/security/2004/dsa-571"
+         },
+         {
+            "category": "external",
+            "summary": "https://bugzilla.fedora.us/show_bug.cgi?id=1943",
+            "url": "https://bugzilla.fedora.us/show_bug.cgi?id=1943"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.gentoo.org/security/en/glsa/glsa-200408-03.xml",
+            "url": "http://www.gentoo.org/security/en/glsa/glsa-200408-03.xml"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.gentoo.org/security/en/glsa/glsa-200408-22.xml",
+            "url": "http://www.gentoo.org/security/en/glsa/glsa-200408-22.xml"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.redhat.com/support/errata/RHSA-2004-402.html",
+            "url": "http://www.redhat.com/support/errata/RHSA-2004-402.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.redhat.com/support/errata/RHSA-2004-421.html",
+            "url": "http://www.redhat.com/support/errata/RHSA-2004-421.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.redhat.com/support/errata/RHSA-2004-429.html",
+            "url": "http://www.redhat.com/support/errata/RHSA-2004-429.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.novell.com/linux/security/advisories/2004_23_libpng.html",
+            "url": "http://www.novell.com/linux/security/advisories/2004_23_libpng.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.trustix.net/errata/2004/0040/",
+            "url": "http://www.trustix.net/errata/2004/0040/"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.mozilla.org/projects/security/known-vulnerabilities.html",
+            "url": "http://www.mozilla.org/projects/security/known-vulnerabilities.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.kb.cert.org/vuls/id/160448",
+            "url": "http://www.kb.cert.org/vuls/id/160448"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.kb.cert.org/vuls/id/286464",
+            "url": "http://www.kb.cert.org/vuls/id/286464"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.kb.cert.org/vuls/id/477512",
+            "url": "http://www.kb.cert.org/vuls/id/477512"
+         },
+         {
+            "category": "external",
+            "summary": "ftp://ftp.sco.com/pub/updates/OpenServer/SCOSA-2005.49/SCOSA-2005.49.txt",
+            "url": "ftp://ftp.sco.com/pub/updates/OpenServer/SCOSA-2005.49/SCOSA-2005.49.txt"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/bid/15495",
+            "url": "http://www.securityfocus.com/bid/15495"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/22957",
+            "url": "http://secunia.com/advisories/22957"
+         },
+         {
+            "category": "external",
+            "summary": "http://secunia.com/advisories/22958",
+            "url": "http://secunia.com/advisories/22958"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.mandriva.com/security/advisories?name=MDKSA-2004:079",
+            "url": "http://www.mandriva.com/security/advisories?name=MDKSA-2004:079"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.mandriva.com/security/advisories?name=MDKSA-2006:212",
+            "url": "http://www.mandriva.com/security/advisories?name=MDKSA-2006:212"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.mandriva.com/security/advisories?name=MDKSA-2006:213",
+            "url": "http://www.mandriva.com/security/advisories?name=MDKSA-2006:213"
+         },
+         {
+            "category": "external",
+            "summary": "http://sunsolve.sun.com/search/document.do?assetkey=1-66-200663-1",
+            "url": "http://sunsolve.sun.com/search/document.do?assetkey=1-66-200663-1"
+         },
+         {
+            "category": "external",
+            "summary": "http://marc.info/?l=bugtraq&m=109163866717909&w=2",
+            "url": "http://marc.info/?l=bugtraq&m=109163866717909&w=2"
+         },
+         {
+            "category": "external",
+            "summary": "http://marc.info/?l=bugtraq&m=109761239318458&w=2",
+            "url": "http://marc.info/?l=bugtraq&m=109761239318458&w=2"
+         },
+         {
+            "category": "external",
+            "summary": "http://marc.info/?l=bugtraq&m=109181639602978&w=2",
+            "url": "http://marc.info/?l=bugtraq&m=109181639602978&w=2"
+         },
+         {
+            "category": "external",
+            "summary": "http://marc.info/?l=bugtraq&m=109900315219363&w=2",
+            "url": "http://marc.info/?l=bugtraq&m=109900315219363&w=2"
+         },
+         {
+            "category": "external",
+            "summary": "https://exchange.xforce.ibmcloud.com/vulnerabilities/16896",
+            "url": "https://exchange.xforce.ibmcloud.com/vulnerabilities/16896"
+         },
+         {
+            "category": "external",
+            "summary": "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A1479",
+            "url": "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A1479"
+         },
+         {
+            "category": "external",
+            "summary": "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A10938",
+            "url": "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A10938"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2004-0599 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2004-0599"
+         }
+      ],
+      "title": "Tk vulnerability",
+      "tracking": {
+         "current_release_date": "2004-11-23T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Tk-2004-0599-libpng",
+         "initial_release_date": "2004-11-23T00:00:00",
+         "revision_history": [
+            {
+               "date": "2004-11-23T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>804.024|<=804.027",
+                  "product": {
+                     "name": "Tk greater than 804.024 and less than or equal 804.027",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Tk"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Tk"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2004-0599",
+         "notes": [
+            {
+               "category": "description",
+               "text": "Multiple integer overflows in the (1) png_read_png in pngread.c or (2) png_handle_sPLT functions in pngrutil.c or (3) progressive display image reading capability in libpng 1.2.5 and earlier allow remote attackers to cause a denial of service (application crash) via a malformed PNG image.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 5.0,
+                  "vectorString": "AV:N/AC:L/Au:N/C:N/I:N/A:P",
+                  "version": "2.0"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

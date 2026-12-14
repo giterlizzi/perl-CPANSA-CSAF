@@ -1,0 +1,277 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "high"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Buffer overflow in the png_set_PLTE function in libpng before 1.0.65, 1.1.x and 1.2.x before 1.2.55, 1.3.x, 1.4.x before 1.4.18, 1.5.x before 1.5.25, and 1.6.x before 1.6.20 allows remote attackers to cause a denial of service (application crash) or possibly have unspecified other impact via a small bit-depth value in an IHDR (aka image header) chunk in a PNG image. NOTE: this vulnerability exists because of an incomplete fix for CVE-2015-8126.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-cppAdaptive2-2015-8472-libpng JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2016/cpansa-cppadaptive2-2015-8472-libpng.json"
+         },
+         {
+            "category": "external",
+            "summary": "http://sourceforge.net/projects/libpng/files/libpng16/1.6.20/",
+            "url": "http://sourceforge.net/projects/libpng/files/libpng16/1.6.20/"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.openwall.com/lists/oss-security/2015/12/03/6",
+            "url": "http://www.openwall.com/lists/oss-security/2015/12/03/6"
+         },
+         {
+            "category": "external",
+            "summary": "http://sourceforge.net/projects/libpng/files/libpng12/1.2.55/",
+            "url": "http://sourceforge.net/projects/libpng/files/libpng12/1.2.55/"
+         },
+         {
+            "category": "external",
+            "summary": "http://sourceforge.net/projects/libpng/files/libpng10/1.0.65/",
+            "url": "http://sourceforge.net/projects/libpng/files/libpng10/1.0.65/"
+         },
+         {
+            "category": "external",
+            "summary": "http://sourceforge.net/projects/libpng/files/libpng14/1.4.18/",
+            "url": "http://sourceforge.net/projects/libpng/files/libpng14/1.4.18/"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.securityfocus.com/bid/78624",
+            "url": "http://www.securityfocus.com/bid/78624"
+         },
+         {
+            "category": "external",
+            "summary": "http://sourceforge.net/projects/libpng/files/libpng15/1.5.25/",
+            "url": "http://sourceforge.net/projects/libpng/files/libpng15/1.5.25/"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.oracle.com/technetwork/topics/security/cpujan2016-2367955.html",
+            "url": "http://www.oracle.com/technetwork/topics/security/cpujan2016-2367955.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://support.apple.com/HT206167",
+            "url": "https://support.apple.com/HT206167"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.apple.com/archives/security-announce/2016/Mar/msg00004.html",
+            "url": "http://lists.apple.com/archives/security-announce/2016/Mar/msg00004.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.fedoraproject.org/pipermail/package-announce/2016-January/174905.html",
+            "url": "http://lists.fedoraproject.org/pipermail/package-announce/2016-January/174905.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://rhn.redhat.com/errata/RHSA-2015-2596.html",
+            "url": "http://rhn.redhat.com/errata/RHSA-2015-2596.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://rhn.redhat.com/errata/RHSA-2015-2595.html",
+            "url": "http://rhn.redhat.com/errata/RHSA-2015-2595.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.fedoraproject.org/pipermail/package-announce/2016-January/175073.html",
+            "url": "http://lists.fedoraproject.org/pipermail/package-announce/2016-January/175073.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.fedoraproject.org/pipermail/package-announce/2016-January/174936.html",
+            "url": "http://lists.fedoraproject.org/pipermail/package-announce/2016-January/174936.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://rhn.redhat.com/errata/RHSA-2015-2594.html",
+            "url": "http://rhn.redhat.com/errata/RHSA-2015-2594.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.oracle.com/technetwork/topics/security/linuxbulletinoct2015-2719645.html",
+            "url": "http://www.oracle.com/technetwork/topics/security/linuxbulletinoct2015-2719645.html"
+         },
+         {
+            "category": "external",
+            "summary": "https://access.redhat.com/errata/RHSA-2016:1430",
+            "url": "https://access.redhat.com/errata/RHSA-2016:1430"
+         },
+         {
+            "category": "external",
+            "summary": "https://kc.mcafee.com/corporate/index?page=content&id=SB10148",
+            "url": "https://kc.mcafee.com/corporate/index?page=content&id=SB10148"
+         },
+         {
+            "category": "external",
+            "summary": "http://rhn.redhat.com/errata/RHSA-2016-0057.html",
+            "url": "http://rhn.redhat.com/errata/RHSA-2016-0057.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://rhn.redhat.com/errata/RHSA-2016-0056.html",
+            "url": "http://rhn.redhat.com/errata/RHSA-2016-0056.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://rhn.redhat.com/errata/RHSA-2016-0055.html",
+            "url": "http://rhn.redhat.com/errata/RHSA-2016-0055.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.opensuse.org/opensuse-security-announce/2016-01/msg00038.html",
+            "url": "http://lists.opensuse.org/opensuse-security-announce/2016-01/msg00038.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.opensuse.org/opensuse-security-announce/2016-01/msg00044.html",
+            "url": "http://lists.opensuse.org/opensuse-security-announce/2016-01/msg00044.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.opensuse.org/opensuse-security-announce/2016-01/msg00042.html",
+            "url": "http://lists.opensuse.org/opensuse-security-announce/2016-01/msg00042.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.opensuse.org/opensuse-security-announce/2016-01/msg00048.html",
+            "url": "http://lists.opensuse.org/opensuse-security-announce/2016-01/msg00048.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.opensuse.org/opensuse-security-announce/2016-01/msg00045.html",
+            "url": "http://lists.opensuse.org/opensuse-security-announce/2016-01/msg00045.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.opensuse.org/opensuse-security-announce/2016-01/msg00043.html",
+            "url": "http://lists.opensuse.org/opensuse-security-announce/2016-01/msg00043.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.opensuse.org/opensuse-security-announce/2016-01/msg00041.html",
+            "url": "http://lists.opensuse.org/opensuse-security-announce/2016-01/msg00041.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://lists.opensuse.org/opensuse-security-announce/2016-01/msg00047.html",
+            "url": "http://lists.opensuse.org/opensuse-security-announce/2016-01/msg00047.html"
+         },
+         {
+            "category": "external",
+            "summary": "http://www.debian.org/security/2016/dsa-3443",
+            "url": "http://www.debian.org/security/2016/dsa-3443"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2015-8472 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-8472"
+         }
+      ],
+      "title": "cppAdaptive2 vulnerability",
+      "tracking": {
+         "current_release_date": "2016-01-21T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-cppAdaptive2-2015-8472-libpng",
+         "initial_release_date": "2016-01-21T00:00:00",
+         "revision_history": [
+            {
+               "date": "2016-01-21T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.01|<=3.0.3",
+                  "product": {
+                     "name": "cppAdaptive2 greater than or equal 0.01 and less than or equal 3.0.3",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/cppAdaptive2"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "cppAdaptive2"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2015-8472",
+         "cwe": {
+            "id": "CWE-119",
+            "name": "Improper Restriction of Operations within the Bounds of a Memory Buffer"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Buffer overflow in the png_set_PLTE function in libpng before 1.0.65, 1.1.x and 1.2.x before 1.2.55, 1.3.x, 1.4.x before 1.4.18, 1.5.x before 1.5.25, and 1.6.x before 1.6.20 allows remote attackers to cause a denial of service (application crash) or possibly have unspecified other impact via a small bit-depth value in an IHDR (aka image header) chunk in a PNG image.  NOTE: this vulnerability exists because of an incomplete fix for CVE-2015-8126.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v2": {
+                  "baseScore": 7.5,
+                  "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+                  "version": "2.0"
+               },
+               "cvss_v3": {
+                  "baseScore": 7.3,
+                  "baseSeverity": "HIGH",
+                  "vectorString": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+                  "version": "3.0"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}
