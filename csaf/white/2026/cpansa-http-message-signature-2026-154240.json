@@ -1,0 +1,146 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "medium"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "HTTP::Message::Signature versions from 0.0.3 before 0.2.4 for Perl include unescaped component names from the Signature-Input header in error messages.\n\nHTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).\n\nCovered component names are not required to be strings or tokens, so a client can send one as a byte sequence containing newlines or other control characters. The name appears unescaped in error messages, such as the one for an unsupported component, which are raised before the signature is checked.\n\nThis is an incomplete fix for CVE-2026-147788, which escaped key ids and query parameter names in version 0.2.1.\n\nA remote client without a valid signature can insert misleading text into logs that record these errors.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-HTTP-Message-Signature-2026-154240 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-http-message-signature-2026-154240.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/robrwo/perl-HTTP-Message-Signature/commit/a74e5a55be81c7854648ba9eebbd3812ba7668af.patch",
+            "url": "https://github.com/robrwo/perl-HTTP-Message-Signature/commit/a74e5a55be81c7854648ba9eebbd3812ba7668af.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/RRWO/HTTP-Message-Signature-v0.2.4/changes",
+            "url": "https://metacpan.org/release/RRWO/HTTP-Message-Signature-v0.2.4/changes"
+         },
+         {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-147788",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-147788"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-154240 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154240"
+         }
+      ],
+      "title": "HTTP-Message-Signature vulnerability",
+      "tracking": {
+         "current_release_date": "2026-12-16T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-HTTP-Message-Signature-2026-154240",
+         "initial_release_date": "2026-12-16T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-12-16T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.0.3|<0.2.4",
+                  "product": {
+                     "name": "HTTP-Message-Signature greater than or equal 0.0.3 and less than 0.2.4",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/HTTP-Message-Signature"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.2.4",
+                  "product": {
+                     "name": "HTTP-Message-Signature greater than or equal 0.2.4",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/HTTP-Message-Signature"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "HTTP-Message-Signature"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-154240",
+         "cwe": {
+            "id": "CWE-117",
+            "name": "Improper Output Neutralization for Logs"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "HTTP::Message::Signature versions from 0.0.3 before 0.2.4 for Perl include unescaped component names from the Signature-Input header in error messages.\n\nHTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).\n\nCovered component names are not required to be strings or tokens, so a client can send one as a byte sequence containing newlines or other control characters. The name appears unescaped in error messages, such as the one for an unsupported component, which are raised before the signature is checked.\n\nThis is an incomplete fix for CVE-2026-147788, which escaped key ids and query parameter names in version 0.2.1.\n\nA remote client without a valid signature can insert misleading text into logs that record these errors.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v3": {
+                  "baseScore": 5.3,
+                  "baseSeverity": "MEDIUM",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

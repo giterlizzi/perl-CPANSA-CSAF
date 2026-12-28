@@ -1,0 +1,136 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "medium"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Cookie::Domain versions before 0.5.0 for Perl load the public suffix list from a cache file in the shared temporary directory without checking its owner.\n\nCookie::Domain looks up domain names in the Public Suffix List.\n\nThe public suffix list is cached in public_suffix.json in the system temporary directory. load uses that file whenever it exists, without checking its owner or permissions, and judges its age from a timestamp inside the file. Cookie::Jar consults the list to decide which Domain attributes to accept.\n\nA local user who creates the file first controls the list for every other user. Removing a suffix such as co.uk makes their jars accept a cookie for that whole suffix and send it to unrelated sites.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Cookie-2026-149860 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-cookie-2026-149860.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes",
+            "url": "https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-149860 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149860"
+         }
+      ],
+      "title": "Cookie vulnerability",
+      "tracking": {
+         "current_release_date": "2026-12-15T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Cookie-2026-149860",
+         "initial_release_date": "2026-12-15T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-12-15T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<0.5.0",
+                  "product": {
+                     "name": "Cookie less than 0.5.0",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Cookie"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.5.0",
+                  "product": {
+                     "name": "Cookie greater than or equal 0.5.0",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Cookie"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Cookie"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-149860",
+         "cwe": {
+            "id": "CWE-379",
+            "name": "Creation of Temporary File in Directory with Insecure Permissions"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Cookie::Domain versions before 0.5.0 for Perl load the public suffix list from a cache file in the shared temporary directory without checking its owner.\n\nCookie::Domain looks up domain names in the Public Suffix List.\n\nThe public suffix list is cached in public_suffix.json in the system temporary directory. load uses that file whenever it exists, without checking its owner or permissions, and judges its age from a timestamp inside the file. Cookie::Jar consults the list to decide which Domain attributes to accept.\n\nA local user who creates the file first controls the list for every other user. Removing a suffix such as co.uk makes their jars accept a cookie for that whole suffix and send it to unrelated sites.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v3": {
+                  "baseScore": 6.1,
+                  "baseSeverity": "MEDIUM",
+                  "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:N",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

@@ -1,0 +1,148 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Template::VMethods versions before 3.107 for Perl expose private object members to templates via hash virtual methods.\n\nTemplate::VMethods implements the virtual methods that templates call on variables.\n\nTemplate Toolkit refuses template access to members whose names start with an underscore or a dot. The hash virtual methods, including keys, values, each and item, do not apply that rule to an object, and return its private members. Hash slices and import had the same gap.\n\nA template author can read fields an object keeps private by this convention, such as password hashes or tokens.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Template-Toolkit-2026-155044 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-template-toolkit-2026-155044.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/abw/Template2/commit/396aeabe754f485f09180baf1565855dd22e7297.patch",
+            "url": "https://github.com/abw/Template2/commit/396aeabe754f485f09180baf1565855dd22e7297.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/abw/Template2/commit/4b039aeb1c84cca9ae3adc0a086ad405d3312f1e.patch",
+            "url": "https://github.com/abw/Template2/commit/4b039aeb1c84cca9ae3adc0a086ad405d3312f1e.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/abw/Template2/commit/f2945d016b40536c71f94f29dcaf6b73ad70e394.patch",
+            "url": "https://github.com/abw/Template2/commit/f2945d016b40536c71f94f29dcaf6b73ad70e394.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes",
+            "url": "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-155044 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155044"
+         }
+      ],
+      "title": "Template-Toolkit vulnerability",
+      "tracking": {
+         "current_release_date": "2026-12-18T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Template-Toolkit-2026-155044",
+         "initial_release_date": "2026-12-18T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-12-18T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<3.107",
+                  "product": {
+                     "name": "Template-Toolkit less than 3.107",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Template-Toolkit"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=3.107",
+                  "product": {
+                     "name": "Template-Toolkit greater than or equal 3.107",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Template-Toolkit"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Template-Toolkit"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-155044",
+         "cwe": {
+            "id": "CWE-863",
+            "name": "Incorrect Authorization"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Template::VMethods versions before 3.107 for Perl expose private object members to templates via hash virtual methods.\n\nTemplate::VMethods implements the virtual methods that templates call on variables.\n\nTemplate Toolkit refuses template access to members whose names start with an underscore or a dot. The hash virtual methods, including keys, values, each and item, do not apply that rule to an object, and return its private members. Hash slices and import had the same gap.\n\nA template author can read fields an object keeps private by this convention, such as password hashes or tokens.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v3": {
+                  "baseScore": 6.5,
+                  "baseSeverity": "MEDIUM",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

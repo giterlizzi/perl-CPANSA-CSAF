@@ -1,0 +1,138 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Template::Context versions before 3.107 for Perl let a filter alias defined by one template replace the html filter in later requests.\n\nTemplate::Context is the runtime context in which templates are processed.\n\nA FILTER directive with an alias, such as FILTER html = trim, stores the alias in the context's filter cache. The cache lives as long as the Template object and is not reset between process() calls, so every later template rendered by that object gets trim wherever it uses the html filter.\n\nA template author can turn off HTML escaping in pages later rendered by the same Template object, including other users' pages, causing cross-site scripting.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Template-Toolkit-2026-155045 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-template-toolkit-2026-155045.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/abw/Template2/commit/081b1d42476ef5dc6d6465b7eacbf545475a7517.patch",
+            "url": "https://github.com/abw/Template2/commit/081b1d42476ef5dc6d6465b7eacbf545475a7517.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes",
+            "url": "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-155045 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155045"
+         }
+      ],
+      "title": "Template-Toolkit vulnerability",
+      "tracking": {
+         "current_release_date": "2026-12-18T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Template-Toolkit-2026-155045",
+         "initial_release_date": "2026-12-18T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-12-18T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<3.107",
+                  "product": {
+                     "name": "Template-Toolkit less than 3.107",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Template-Toolkit"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=3.107",
+                  "product": {
+                     "name": "Template-Toolkit greater than or equal 3.107",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Template-Toolkit"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Template-Toolkit"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-155045",
+         "cwe": {
+            "id": "CWE-79",
+            "name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Template::Context versions before 3.107 for Perl let a filter alias defined by one template replace the html filter in later requests.\n\nTemplate::Context is the runtime context in which templates are processed.\n\nA FILTER directive with an alias, such as FILTER html = trim, stores the alias in the context's filter cache. The cache lives as long as the Template object and is not reset between process() calls, so every later template rendered by that object gets trim wherever it uses the html filter.\n\nA template author can turn off HTML escaping in pages later rendered by the same Template object, including other users' pages, causing cross-site scripting.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v3": {
+                  "baseScore": 5.4,
+                  "baseSeverity": "MEDIUM",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

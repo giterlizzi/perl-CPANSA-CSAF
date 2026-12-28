@@ -1,0 +1,151 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "high"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Date::Parse versions before 2.37 for Perl take quadratic time to strip nested parenthesised comments in str2time and strptime.\n\nDate::Parse parses date strings into time values.\n\nComments are stripped one innermost parenthesised group at a time, each time rescanning from the start of the string. A run of nested opening parentheses followed by as many closing ones is rescanned once per level, so the time grows with the square of the nesting depth. Nothing limits the length of the date string. The Date::Language parsers are built from the same code.\n\nAn attacker who can supply a date string can exhaust CPU.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-TimeDate-2026-124547 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-timedate-2026-124547.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/cpan-authors/TimeDate/commit/89aa50a5a2e3d673a1e1c9db8556d052a7f1e359.patch",
+            "url": "https://github.com/cpan-authors/TimeDate/commit/89aa50a5a2e3d673a1e1c9db8556d052a7f1e359.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/cpan-authors/TimeDate/security/advisories/GHSA-g2g8-x385-9cv3",
+            "url": "https://github.com/cpan-authors/TimeDate/security/advisories/GHSA-g2g8-x385-9cv3"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/ATOOMIC/TimeDate-2.36/source/lib/Date/Parse.pm",
+            "url": "https://metacpan.org/release/ATOOMIC/TimeDate-2.36/source/lib/Date/Parse.pm"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/ATOOMIC/TimeDate-2.37/changes",
+            "url": "https://metacpan.org/release/ATOOMIC/TimeDate-2.37/changes"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-124547 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124547"
+         }
+      ],
+      "title": "TimeDate vulnerability",
+      "tracking": {
+         "current_release_date": "2026-12-14T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-TimeDate-2026-124547",
+         "initial_release_date": "2026-12-14T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-12-14T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<2.37",
+                  "product": {
+                     "name": "TimeDate less than 2.37",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/TimeDate"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=2.37",
+                  "product": {
+                     "name": "TimeDate greater than or equal 2.37",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/TimeDate"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "TimeDate"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-124547",
+         "cwe": {
+            "id": "CWE-407",
+            "name": "Inefficient Algorithmic Complexity"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Date::Parse versions before 2.37 for Perl take quadratic time to strip nested parenthesised comments in str2time and strptime.\n\nDate::Parse parses date strings into time values.\n\nComments are stripped one innermost parenthesised group at a time, each time rescanning from the start of the string. A run of nested opening parentheses followed by as many closing ones is rescanned once per level, so the time grows with the square of the nesting depth. Nothing limits the length of the date string. The Date::Language parsers are built from the same code.\n\nAn attacker who can supply a date string can exhaust CPU.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v3": {
+                  "baseScore": 7.5,
+                  "baseSeverity": "HIGH",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

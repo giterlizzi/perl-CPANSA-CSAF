@@ -1,0 +1,138 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Template::App::ttree versions before 3.107 for Perl keep the setuid bit after a failed chown with --preserve and write through destination symlinks with --link.\n\nTemplate::App::ttree is the backend of the ttree command, which processes a directory tree of templates.\n\nWith --preserve, ttree sets each file's mode after calling chown, even when the chown failed. A setuid or setgid source file then becomes a setuid or setgid file owned by the user running ttree.\n\nWith --link, ttree copies the file when the hard link fails, and the copy follows a symbolic link already present at the destination.\n\nA user who can write to the source or destination tree can obtain a setuid program owned by the user running ttree, or overwrite files that user can write.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Template-Toolkit-2026-155037 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-template-toolkit-2026-155037.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/abw/Template2/commit/4409150ee2006ca51aca1384f05d00f280d79c47.patch",
+            "url": "https://github.com/abw/Template2/commit/4409150ee2006ca51aca1384f05d00f280d79c47.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes",
+            "url": "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-155037 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155037"
+         }
+      ],
+      "title": "Template-Toolkit vulnerability",
+      "tracking": {
+         "current_release_date": "2026-12-18T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Template-Toolkit-2026-155037",
+         "initial_release_date": "2026-12-18T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-12-18T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<3.107",
+                  "product": {
+                     "name": "Template-Toolkit less than 3.107",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Template-Toolkit"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=3.107",
+                  "product": {
+                     "name": "Template-Toolkit greater than or equal 3.107",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Template-Toolkit"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Template-Toolkit"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-155037",
+         "cwe": {
+            "id": "CWE-59",
+            "name": "Improper Link Resolution Before File Access ('Link Following')"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Template::App::ttree versions before 3.107 for Perl keep the setuid bit after a failed chown with --preserve and write through destination symlinks with --link.\n\nTemplate::App::ttree is the backend of the ttree command, which processes a directory tree of templates.\n\nWith --preserve, ttree sets each file's mode after calling chown, even when the chown failed. A setuid or setgid source file then becomes a setuid or setgid file owned by the user running ttree.\n\nWith --link, ttree copies the file when the hard link fails, and the copy follows a symbolic link already present at the destination.\n\nA user who can write to the source or destination tree can obtain a setuid program owned by the user running ttree, or overwrite files that user can write.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v3": {
+                  "baseScore": 9.1,
+                  "baseSeverity": "CRITICAL",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

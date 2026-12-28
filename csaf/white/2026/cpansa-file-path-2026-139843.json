@@ -1,0 +1,141 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "medium"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "File::Path versions before 2.21 for Perl allow memory exhaustion via a deeply nested directory tree in remove_tree.\n\nFile::Path creates and removes directory trees.\n\nAt every directory level, remove_tree and rmtree keep the path from the top of the tree to the current entry, once for messages and once as the prefix passed to the next level. The walk uses chdir, so the system's path length limit does not bound the depth, and memory grows with the square of the depth.\n\nA local user who can create directories in a tree that another process removes can exhaust that process's memory.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-File-Path-2026-139843 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-file-path-2026-139843.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/jkeenan/File-Path/commit/ead90237bde0d4fe842b3f9e7ebaaab7a4444421.patch",
+            "url": "https://github.com/jkeenan/File-Path/commit/ead90237bde0d4fe842b3f9e7ebaaab7a4444421.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/JKEENAN/File-Path-2.21/changes",
+            "url": "https://metacpan.org/release/JKEENAN/File-Path-2.21/changes"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-139843 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139843"
+         }
+      ],
+      "title": "File-Path vulnerability",
+      "tracking": {
+         "current_release_date": "2026-12-14T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-File-Path-2026-139843",
+         "initial_release_date": "2026-12-14T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-12-14T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<2.21",
+                  "product": {
+                     "name": "File-Path less than 2.21",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/File-Path"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=2.21",
+                  "product": {
+                     "name": "File-Path greater than or equal 2.21",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/File-Path"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "File-Path"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-139843",
+         "cwe": {
+            "id": "CWE-407",
+            "name": "Inefficient Algorithmic Complexity"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "File::Path versions before 2.21 for Perl allow memory exhaustion via a deeply nested directory tree in remove_tree.\n\nFile::Path creates and removes directory trees.\n\nAt every directory level, remove_tree and rmtree keep the path from the top of the tree to the current entry, once for messages and once as the prefix passed to the next level. The walk uses chdir, so the system's path length limit does not bound the depth, and memory grows with the square of the depth.\n\nA local user who can create directories in a tree that another process removes can exhaust that process's memory.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v3": {
+                  "baseScore": 5.5,
+                  "baseSeverity": "MEDIUM",
+                  "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

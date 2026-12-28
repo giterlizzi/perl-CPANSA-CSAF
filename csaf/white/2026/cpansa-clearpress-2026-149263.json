@@ -1,0 +1,141 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "high"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "ClearPress::authenticator::session versions before 2026.12.13 for Perl do not authenticate session tokens, allowing a user to change the username in their own token.\n\nClearPress is a web application framework.\n\nA session token is the CBC-mode encryption of a YAML dump of the user's details, and decode_token decrypts and parses it with no integrity check. The login script shipped with ClearPress puts the username and password in the token, so a user knows the plaintext of their own token. Appending ciphertext blocks that decrypt to a second username line makes the parser return that username instead. Only the last appended block decrypts to chosen text, which limits the new username to a few characters, such as root.\n\nAn authenticated user can become another user without knowing the session key, even when the application sets its own.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-ClearPress-2026-149263 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-clearpress-2026-149263.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch",
+            "url": "https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes",
+            "url": "https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-149263 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149263"
+         }
+      ],
+      "title": "ClearPress vulnerability",
+      "tracking": {
+         "current_release_date": "2026-12-14T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-ClearPress-2026-149263",
+         "initial_release_date": "2026-12-14T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-12-14T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<2026.12.13",
+                  "product": {
+                     "name": "ClearPress less than 2026.12.13",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/ClearPress"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=2026.12.13",
+                  "product": {
+                     "name": "ClearPress greater than or equal 2026.12.13",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/ClearPress"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "ClearPress"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-149263",
+         "cwe": {
+            "id": "CWE-649",
+            "name": "Reliance on Obfuscation or Encryption of Security-Relevant Inputs without Integrity Checking"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "ClearPress::authenticator::session versions before 2026.12.13 for Perl do not authenticate session tokens, allowing a user to change the username in their own token.\n\nClearPress is a web application framework.\n\nA session token is the CBC-mode encryption of a YAML dump of the user's details, and decode_token decrypts and parses it with no integrity check. The login script shipped with ClearPress puts the username and password in the token, so a user knows the plaintext of their own token. Appending ciphertext blocks that decrypt to a second username line makes the parser return that username instead. Only the last appended block decrypts to chosen text, which limits the new username to a few characters, such as root.\n\nAn authenticated user can become another user without knowing the session key, even when the application sets its own.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v3": {
+                  "baseScore": 8.1,
+                  "baseSeverity": "HIGH",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

@@ -1,0 +1,138 @@
+{
+   "document": {
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Template::Document versions before 3.107 for Perl allow templates to run Perl and write files with EVAL_PERL disabled via the template variable.\n\nTemplate::Document is the compiled template object, which templates see as the template variable.\n\nA template can call new() and write_perl_file() on that object. new() compiles the Perl source passed as its BLOCK argument, and write_perl_file() writes a Perl file to any path.\n\nA template author can run arbitrary Perl and write files with the permissions of the rendering process.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Template-Toolkit-2026-155043 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-template-toolkit-2026-155043.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/abw/Template2/commit/f64d1fc98fe179d2823eeef278b1872e2c84403c.patch",
+            "url": "https://github.com/abw/Template2/commit/f64d1fc98fe179d2823eeef278b1872e2c84403c.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes",
+            "url": "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-155043 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155043"
+         }
+      ],
+      "title": "Template-Toolkit vulnerability",
+      "tracking": {
+         "current_release_date": "2026-12-18T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Template-Toolkit-2026-155043",
+         "initial_release_date": "2026-12-18T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-12-18T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<3.107",
+                  "product": {
+                     "name": "Template-Toolkit less than 3.107",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Template-Toolkit"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=3.107",
+                  "product": {
+                     "name": "Template-Toolkit greater than or equal 3.107",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Template-Toolkit"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Template-Toolkit"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-155043",
+         "cwe": {
+            "id": "CWE-749",
+            "name": "Exposed Dangerous Method or Function"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Template::Document versions before 3.107 for Perl allow templates to run Perl and write files with EVAL_PERL disabled via the template variable.\n\nTemplate::Document is the compiled template object, which templates see as the template variable.\n\nA template can call new() and write_perl_file() on that object. new() compiles the Perl source passed as its BLOCK argument, and write_perl_file() writes a Perl file to any path.\n\nA template author can run arbitrary Perl and write files with the permissions of the rendering process.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v3": {
+                  "baseScore": 7.8,
+                  "baseSeverity": "HIGH",
+                  "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

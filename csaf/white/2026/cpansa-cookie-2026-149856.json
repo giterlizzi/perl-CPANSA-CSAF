@@ -1,0 +1,141 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "high"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Cookie::Jar versions before 0.5.0 for Perl send cookies set without a Domain attribute to every host under the same registrable domain.\n\nCookie::Jar is a cookie jar for HTTP servers and clients.\n\nWhen a Set-Cookie header has no Domain attribute, extract stores the cookie under the registrable domain of the request host. add_request_header then sends it to any host with that registrable domain, and a cookie of the same name from such a host replaces it. RFC 6265 limits such a cookie to the host that set it.\n\nA sibling host receives the cookies of other hosts under the same registrable domain, including Secure and HttpOnly ones, and can overwrite them.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Cookie-2026-149856 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-cookie-2026-149856.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://datatracker.ietf.org/doc/html/rfc6265#section-5.3",
+            "url": "https://datatracker.ietf.org/doc/html/rfc6265#section-5.3"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes",
+            "url": "https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-149856 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149856"
+         }
+      ],
+      "title": "Cookie vulnerability",
+      "tracking": {
+         "current_release_date": "2026-12-15T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Cookie-2026-149856",
+         "initial_release_date": "2026-12-15T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-12-15T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<0.5.0",
+                  "product": {
+                     "name": "Cookie less than 0.5.0",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Cookie"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.5.0",
+                  "product": {
+                     "name": "Cookie greater than or equal 0.5.0",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Cookie"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Cookie"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-149856",
+         "cwe": {
+            "id": "CWE-201",
+            "name": "Insertion of Sensitive Information Into Sent Data"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Cookie::Jar versions before 0.5.0 for Perl send cookies set without a Domain attribute to every host under the same registrable domain.\n\nCookie::Jar is a cookie jar for HTTP servers and clients.\n\nWhen a Set-Cookie header has no Domain attribute, extract stores the cookie under the registrable domain of the request host. add_request_header then sends it to any host with that registrable domain, and a cookie of the same name from such a host replaces it. RFC 6265 limits such a cookie to the host that set it.\n\nA sibling host receives the cookies of other hosts under the same registrable domain, including Secure and HttpOnly ones, and can overwrite them.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v3": {
+                  "baseScore": 8.6,
+                  "baseSeverity": "HIGH",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:N",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

@@ -1,0 +1,136 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "high"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Cookie versions before 0.5.0 for Perl send a cookie value unencrypted when both sign and encrypt are enabled.\n\nCookie represents an HTTP cookie, with optional signing or encryption of its value.\n\nas_string checks the sign option first and the encrypt option only otherwise. With both set, the value is emitted in cleartext with a signature appended, and no warning is given.\n\nA value the application meant to encrypt is readable by the client and by anything that records the Set-Cookie header.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Cookie-2026-149854 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-cookie-2026-149854.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes",
+            "url": "https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-149854 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149854"
+         }
+      ],
+      "title": "Cookie vulnerability",
+      "tracking": {
+         "current_release_date": "2026-12-15T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Cookie-2026-149854",
+         "initial_release_date": "2026-12-15T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-12-15T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<0.5.0",
+                  "product": {
+                     "name": "Cookie less than 0.5.0",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Cookie"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.5.0",
+                  "product": {
+                     "name": "Cookie greater than or equal 0.5.0",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Cookie"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Cookie"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-149854",
+         "cwe": {
+            "id": "CWE-315",
+            "name": "Cleartext Storage of Sensitive Information in a Cookie"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Cookie versions before 0.5.0 for Perl send a cookie value unencrypted when both sign and encrypt are enabled.\n\nCookie represents an HTTP cookie, with optional signing or encryption of its value.\n\nas_string checks the sign option first and the encrypt option only otherwise. With both set, the value is emitted in cleartext with a signature appended, and no warning is given.\n\nA value the application meant to encrypt is readable by the client and by anything that records the Set-Cookie header.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v3": {
+                  "baseScore": 7.5,
+                  "baseSeverity": "HIGH",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

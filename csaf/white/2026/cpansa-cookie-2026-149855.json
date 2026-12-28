@@ -1,0 +1,136 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "medium"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Cookie::Jar versions before 0.5.0 for Perl write cookies to disk unencrypted when autosaving a jar created with encrypt enabled.\n\nCookie::Jar is a cookie jar for HTTP servers and clients.\n\nA jar created with a file and the encrypt option saves itself when it is destroyed. The automatic save passes the algorithm and key but not the encrypt option, which defaults to off, so the file is written as plain text. The automatic load does not decrypt either, so the plain file reloads without error.\n\nCookies the application chose to store encrypted can be read by anyone who can read the jar file or its backups.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Cookie-2026-149855 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-cookie-2026-149855.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes",
+            "url": "https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-149855 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149855"
+         }
+      ],
+      "title": "Cookie vulnerability",
+      "tracking": {
+         "current_release_date": "2026-12-15T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Cookie-2026-149855",
+         "initial_release_date": "2026-12-15T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-12-15T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<0.5.0",
+                  "product": {
+                     "name": "Cookie less than 0.5.0",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Cookie"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.5.0",
+                  "product": {
+                     "name": "Cookie greater than or equal 0.5.0",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Cookie"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Cookie"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-149855",
+         "cwe": {
+            "id": "CWE-313",
+            "name": "Cleartext Storage in a File or on Disk"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Cookie::Jar versions before 0.5.0 for Perl write cookies to disk unencrypted when autosaving a jar created with encrypt enabled.\n\nCookie::Jar is a cookie jar for HTTP servers and clients.\n\nA jar created with a file and the encrypt option saves itself when it is destroyed. The automatic save passes the algorithm and key but not the encrypt option, which defaults to off, so the file is written as plain text. The automatic load does not decrypt either, so the plain file reloads without error.\n\nCookies the application chose to store encrypted can be read by anyone who can read the jar file or its backups.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v3": {
+                  "baseScore": 6.2,
+                  "baseSeverity": "MEDIUM",
+                  "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

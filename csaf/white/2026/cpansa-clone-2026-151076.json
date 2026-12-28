@@ -1,0 +1,141 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "high"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Clone versions from 0.48_07 before 0.52 for Perl corrupt hash keys containing non-ASCII bytes when cloning a threads::shared hash.\n\nClone recursively copies Perl data structures.\n\nclone copies a threads::shared hash by iterating it through its tie, where each entry holds its key as a scalar. It tests the entry with HeKUTF8, which reads a byte of the key length in place of the key's flags. On little-endian platforms the test is always true, so every key is stored as UTF-8 without converting its bytes. From version 0.50 the same applies to a tied hash nested past the recursion limit.\n\nIn the copy, a byte-string key with non-ASCII bytes becomes a different key if those bytes are valid UTF-8, and malformed UTF-8 if not. Lookups by the original keys miss, distinct keys can merge, and a malformed key may be read past its end.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Clone-2026-151076 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-clone-2026-151076.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/cpan-authors/Clone/commit/fab64f887154d9798632cf29161db171368dd120.patch",
+            "url": "https://github.com/cpan-authors/Clone/commit/fab64f887154d9798632cf29161db171368dd120.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/ATOOMIC/Clone-0.52/changes",
+            "url": "https://metacpan.org/release/ATOOMIC/Clone-0.52/changes"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-151076 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151076"
+         }
+      ],
+      "title": "Clone vulnerability",
+      "tracking": {
+         "current_release_date": "2026-12-15T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Clone-2026-151076",
+         "initial_release_date": "2026-12-15T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-12-15T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.48_07|<0.52",
+                  "product": {
+                     "name": "Clone greater than or equal 0.48_07 and less than 0.52",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Clone"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.52",
+                  "product": {
+                     "name": "Clone greater than or equal 0.52",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Clone"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Clone"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-151076",
+         "cwe": {
+            "id": "CWE-843",
+            "name": "Access of Resource Using Incompatible Type ('Type Confusion')"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Clone versions from 0.48_07 before 0.52 for Perl corrupt hash keys containing non-ASCII bytes when cloning a threads::shared hash.\n\nClone recursively copies Perl data structures.\n\nclone copies a threads::shared hash by iterating it through its tie, where each entry holds its key as a scalar. It tests the entry with HeKUTF8, which reads a byte of the key length in place of the key's flags. On little-endian platforms the test is always true, so every key is stored as UTF-8 without converting its bytes. From version 0.50 the same applies to a tied hash nested past the recursion limit.\n\nIn the copy, a byte-string key with non-ASCII bytes becomes a different key if those bytes are valid UTF-8, and malformed UTF-8 if not. Lookups by the original keys miss, distinct keys can merge, and a malformed key may be read past its end.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v3": {
+                  "baseScore": 7.5,
+                  "baseSeverity": "HIGH",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

@@ -1,0 +1,141 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "medium"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "File::Path versions before 2.21 for Perl allow CPU and memory exhaustion via a long path of many components in make_path.\n\nFile::Path creates and removes directory trees.\n\nFor a missing directory, make_path and mkpath recurse on the parent before calling mkdir, and every level holds its own copy of the path. A path longer than the system allows fails every lookup, so the recursion runs once per component before the first mkdir fails. CPU time and memory grow with the square of the path length.\n\nAn attacker who can supply a path to make_path can exhaust CPU and memory with a single long path.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-File-Path-2026-139842 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-file-path-2026-139842.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/jkeenan/File-Path/commit/a9e666e9cd563a8442622f6642f6900ffbecf000.patch",
+            "url": "https://github.com/jkeenan/File-Path/commit/a9e666e9cd563a8442622f6642f6900ffbecf000.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/JKEENAN/File-Path-2.21/changes",
+            "url": "https://metacpan.org/release/JKEENAN/File-Path-2.21/changes"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-139842 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139842"
+         }
+      ],
+      "title": "File-Path vulnerability",
+      "tracking": {
+         "current_release_date": "2026-12-14T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-File-Path-2026-139842",
+         "initial_release_date": "2026-12-14T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-12-14T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<2.21",
+                  "product": {
+                     "name": "File-Path less than 2.21",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/File-Path"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=2.21",
+                  "product": {
+                     "name": "File-Path greater than or equal 2.21",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/File-Path"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "File-Path"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-139842",
+         "cwe": {
+            "id": "CWE-407",
+            "name": "Inefficient Algorithmic Complexity"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "File::Path versions before 2.21 for Perl allow CPU and memory exhaustion via a long path of many components in make_path.\n\nFile::Path creates and removes directory trees.\n\nFor a missing directory, make_path and mkpath recurse on the parent before calling mkdir, and every level holds its own copy of the path. A path longer than the system allows fails every lookup, so the recursion runs once per component before the first mkdir fails. CPU time and memory grow with the square of the path length.\n\nAn attacker who can supply a path to make_path can exhaust CPU and memory with a single long path.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v3": {
+                  "baseScore": 6.2,
+                  "baseSeverity": "MEDIUM",
+                  "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

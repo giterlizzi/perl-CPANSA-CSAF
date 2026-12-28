@@ -1,0 +1,166 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "high"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "Clone versions before 0.52 for Perl copy perl-internal and XS extension magic to the clone, causing memory corruption and binding clones of %ENV and %SIG to the process.\n\nClone recursively copies Perl data structures.\n\nclone copies nearly every type of magic from a value to its copy, including magic that holds caches, internal pointers or process state. A store into a clone of %ENV changes the process environment, and a store into a clone of %SIG installs a signal handler. Magic holding caches or internal pointers may cause out-of-bounds reads and writes.\n\nFrom version 0.48_03, extension magic with a dup callback is attached to the copy with the original's data pointer, and the callback is called with NULL parameters. Perl calls this callback only when it copies an interpreter for a new thread. A callback that does nothing on an unthreaded perl leaves both objects pointing at one C structure. A callback that uses its parameters on a threaded perl dereferences NULL.\n\nWhen two objects share a C structure, freeing either leaves the other using freed memory, and the structure is freed a second time when that one is destroyed.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-Clone-2026-149919 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-clone-2026-149919.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/cpan-authors/Clone/commit/18623b5602edb11490f6e09edbce6d3beab8b1a1.patch",
+            "url": "https://github.com/cpan-authors/Clone/commit/18623b5602edb11490f6e09edbce6d3beab8b1a1.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/cpan-authors/Clone/commit/5f1c78f77643c2aea2ac02a0e96aed01234f407e.patch",
+            "url": "https://github.com/cpan-authors/Clone/commit/5f1c78f77643c2aea2ac02a0e96aed01234f407e.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/cpan-authors/Clone/commit/af14b142bf1b5553b8a74e3f2d80c0b046582677.patch",
+            "url": "https://github.com/cpan-authors/Clone/commit/af14b142bf1b5553b8a74e3f2d80c0b046582677.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/cpan-authors/Clone/commit/ced8cab5bec14cf1e09d4b46e0de2d427908b395.patch",
+            "url": "https://github.com/cpan-authors/Clone/commit/ced8cab5bec14cf1e09d4b46e0de2d427908b395.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/cpan-authors/Clone/commit/d844ea8456e730b20d2197e97b05febfbc0991da.patch",
+            "url": "https://github.com/cpan-authors/Clone/commit/d844ea8456e730b20d2197e97b05febfbc0991da.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/cpan-authors/Clone/commit/fcfe3136b51a96d958ef993623ec4fbb4ce5257f.patch",
+            "url": "https://github.com/cpan-authors/Clone/commit/fcfe3136b51a96d958ef993623ec4fbb4ce5257f.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/ATOOMIC/Clone-0.52/changes",
+            "url": "https://metacpan.org/release/ATOOMIC/Clone-0.52/changes"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-149919 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149919"
+         }
+      ],
+      "title": "Clone vulnerability",
+      "tracking": {
+         "current_release_date": "2026-12-15T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-Clone-2026-149919",
+         "initial_release_date": "2026-12-15T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-12-15T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/<0.52",
+                  "product": {
+                     "name": "Clone less than 0.52",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Clone"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.52",
+                  "product": {
+                     "name": "Clone greater than or equal 0.52",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/Clone"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "Clone"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-149919",
+         "cwe": {
+            "id": "CWE-416",
+            "name": "Use After Free"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "Clone versions before 0.52 for Perl copy perl-internal and XS extension magic to the clone, causing memory corruption and binding clones of %ENV and %SIG to the process.\n\nClone recursively copies Perl data structures.\n\nclone copies nearly every type of magic from a value to its copy, including magic that holds caches, internal pointers or process state. A store into a clone of %ENV changes the process environment, and a store into a clone of %SIG installs a signal handler. Magic holding caches or internal pointers may cause out-of-bounds reads and writes.\n\nFrom version 0.48_03, extension magic with a dup callback is attached to the copy with the original's data pointer, and the callback is called with NULL parameters. Perl calls this callback only when it copies an interpreter for a new thread. A callback that does nothing on an unthreaded perl leaves both objects pointing at one C structure. A callback that uses its parameters on a threaded perl dereferences NULL.\n\nWhen two objects share a C structure, freeing either leaves the other using freed memory, and the structure is freed a second time when that one is destroyed.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v3": {
+                  "baseScore": 7.8,
+                  "baseSeverity": "HIGH",
+                  "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}

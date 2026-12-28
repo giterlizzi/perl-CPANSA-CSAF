@@ -1,0 +1,141 @@
+{
+   "document": {
+      "aggregate_severity": {
+         "text": "high"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+         "tlp": {
+            "label": "WHITE",
+            "url": "https://www.first.org/tlp/"
+         }
+      },
+      "lang": "en",
+      "notes": [
+         {
+            "category": "description",
+            "text": "HTTP::Message::Signature versions from 0.2.1 before 0.2.4 for Perl accept an expired signature when its label is not the first in the Signature-Input header.\n\nHTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).\n\ncheck_signature reads the expires parameter from the first Signature-Input member, not from the member for the label being verified. A client can place a member without an expires parameter in front of an expired signature, and the expiry test passes.\n\nAn attacker holding a captured signed request can replay it after its signature has expired.",
+            "title": "Vulnerability Description"
+         }
+      ],
+      "publisher": {
+         "category": "other",
+         "contact_details": "gdt@cpan.org",
+         "name": "giterlizzi",
+         "namespace": "https://github.com/giterlizzi/"
+      },
+      "references": [
+         {
+            "category": "self",
+            "summary": "CPANSA-HTTP-Message-Signature-2026-154241 JSON",
+            "url": "https://raw.githubusercontent.com/giterlizzi/perl-CPANSA-CSAF/develop/csaf/white/2026/cpansa-http-message-signature-2026-154241.json"
+         },
+         {
+            "category": "external",
+            "summary": "https://github.com/robrwo/perl-HTTP-Message-Signature/commit/7724cc1d4c250224cd8083b0afa8ad2d2ca1a277.patch",
+            "url": "https://github.com/robrwo/perl-HTTP-Message-Signature/commit/7724cc1d4c250224cd8083b0afa8ad2d2ca1a277.patch"
+         },
+         {
+            "category": "external",
+            "summary": "https://metacpan.org/release/RRWO/HTTP-Message-Signature-v0.2.4/changes",
+            "url": "https://metacpan.org/release/RRWO/HTTP-Message-Signature-v0.2.4/changes"
+         },
+         {
+            "category": "external",
+            "summary": "CVE-2026-154241 (NVD)",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154241"
+         }
+      ],
+      "title": "HTTP-Message-Signature vulnerability",
+      "tracking": {
+         "current_release_date": "2026-12-16T00:00:00",
+         "generator": {
+            "engine": {
+               "name": "CSAF Perl Toolkit",
+               "version": "0.26"
+            }
+         },
+         "id": "CPANSA-HTTP-Message-Signature-2026-154241",
+         "initial_release_date": "2026-12-16T00:00:00",
+         "revision_history": [
+            {
+               "date": "2026-12-16T00:00:00",
+               "number": "1",
+               "summary": "First release"
+            }
+         ],
+         "status": "final",
+         "version": "1"
+      }
+   },
+   "product_tree": {
+      "branches": [
+         {
+            "branches": [
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.2.1|<0.2.4",
+                  "product": {
+                     "name": "HTTP-Message-Signature greater than or equal 0.2.1 and less than 0.2.4",
+                     "product_id": "CSAFPID-0001",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/HTTP-Message-Signature"
+                     }
+                  }
+               },
+               {
+                  "category": "product_version_range",
+                  "name": "vers:cpan/>=0.2.4",
+                  "product": {
+                     "name": "HTTP-Message-Signature greater than or equal 0.2.4",
+                     "product_id": "CSAFPID-0002",
+                     "product_identification_helper": {
+                        "purl": "pkg:cpan/HTTP-Message-Signature"
+                     }
+                  }
+               }
+            ],
+            "category": "product_name",
+            "name": "HTTP-Message-Signature"
+         }
+      ]
+   },
+   "vulnerabilities": [
+      {
+         "cve": "CVE-2026-154241",
+         "cwe": {
+            "id": "CWE-294",
+            "name": "Authentication Bypass by Capture-replay"
+         },
+         "notes": [
+            {
+               "category": "description",
+               "text": "HTTP::Message::Signature versions from 0.2.1 before 0.2.4 for Perl accept an expired signature when its label is not the first in the Signature-Input header.\n\nHTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).\n\ncheck_signature reads the expires parameter from the first Signature-Input member, not from the member for the label being verified. A client can place a member without an expires parameter in front of an expired signature, and the expiry test passes.\n\nAn attacker holding a captured signed request can replay it after its signature has expired.",
+               "title": "Vulnerability Description"
+            }
+         ],
+         "product_status": {
+            "fixed": [
+               "CSAFPID-0002"
+            ],
+            "known_affected": [
+               "CSAFPID-0001"
+            ]
+         },
+         "scores": [
+            {
+               "cvss_v3": {
+                  "baseScore": 7.5,
+                  "baseSeverity": "HIGH",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+                  "version": "3.1"
+               },
+               "products": [
+                  "CSAFPID-0001"
+               ]
+            }
+         ]
+      }
+   ]
+}
